@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-03-17
+## Generated 2020-03-18
 
 ## Table of Contents
 
@@ -15,6 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.4.6 (2020-01-21)](https://github.com/cyberark/conjur/releases/tag/v1.4.6)
 - [cyberark/conjur-cli v6.1.0 (2018-04-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0)
 - [cyberark/conjur-cli v6.2.1 (2019-05-22)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.1)
+- [cyberark/conjur-api-dotnet v1.4.0 (2018-07-05)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0)
 - [cyberark/conjur-api-go v0.6.0 (2019-03-04)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.0)
 - [cyberark/conjur-api-java v2.0.0 (2018-07-12)](https://github.com/cyberark/conjur-api-java/releases/tag/v2.0.0)
 - [cyberark/conjur-api-python3 v0.0.5 (2019-12-06)](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.0.5)
@@ -27,6 +28,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker v1.1.1 (2020-01-29)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.1)
 - [cyberark/cloudfoundry-conjur-buildpack v2.1.2 (2019-10-28)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.2)
 - [cyberark/cloudfoundry-conjur-buildpack v2.1.3 (2020-01-29)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.3)
+- [cyberark/ansible-conjur-host-identity v0.3.1 (2019-02-27)](https://github.com/cyberark/ansible-conjur-host-identity/releases/tag/v0.3.1)
 - [cyberark/conjur-puppet v2.0.2 (2019-12-18)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2)
 - [cyberark/terraform-provider-conjur v0.2.0 (2018-08-31)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.2.0)
 - [cyberark/secretless-broker v1.5.2 (2020-02-24)](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2)
@@ -34,6 +36,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/summon-aws-secrets v0.3.0 (2019-03-06)](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.3.0)
 - [cyberark/summon-chefapi v0.1.1 (2015-12-09)](https://github.com/cyberark/summon-chefapi/releases/tag/v0.1.1)
 - [cyberark/summon-conjur v0.5.3 (2019-02-06)](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.3)
+- [cyberark/summon-keyring v0.2.1 (2015-06-29)](https://github.com/cyberark/summon-keyring/releases/tag/v0.2.1)
 - [cyberark/summon-s3 v0.2.0 (2017-11-22)](https://github.com/cyberark/summon-s3/releases/tag/v0.2.0)
 
 ## Unreleased Changes
@@ -57,6 +60,11 @@ from the id.
 
 #### Added
 - Pin to xdg gem v2.2.3 due to a [crashing CLI](https://github.com/cyberark/conjur-cli/issues/243).
+
+### [cyberark/conjur-api-dotnet v1.4.0](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0) (2018-07-05)
+
+#### Added
+- Add Role entity with all corresponding methods
 
 ### [cyberark/conjur-api-go v0.6.0](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.0) (2019-03-04)
 
@@ -162,6 +170,11 @@ names (e.g. version).
 - Go version for the conjur-env binary bumped to 1.13.6
 - Go dependencies updated for the conjur-env binary
 
+### [cyberark/ansible-conjur-host-identity v0.3.1](https://github.com/cyberark/ansible-conjur-host-identity/releases/tag/v0.3.1) (2019-02-27)
+
+#### Fixed
+- Fix final ansible-lint warnings that are fixable
+
 ### [cyberark/conjur-puppet v2.0.2](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2) (2019-12-18)
 
 #### Added
@@ -208,6 +221,8 @@ appropriately before pushing (#1149)
 - Newer goreleaser syntax is used to build artifacts
 - Fixed issues with spaces in variable IDs (via conjur-api-go version increase)
 - Fixed issues with homedir pathing (via conjur-api-go version increase)
+
+### [cyberark/summon-keyring v0.2.1](https://github.com/cyberark/summon-keyring/releases/tag/v0.2.1) (2015-06-29)
 
 ### [cyberark/summon-s3 v0.2.0](https://github.com/cyberark/summon-s3/releases/tag/v0.2.0) (2017-11-22)
 
