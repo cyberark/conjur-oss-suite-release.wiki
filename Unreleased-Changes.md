@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-03-18
+## Generated 2020-03-19
 
 ## Table of Contents
 
@@ -13,6 +13,7 @@ This file documents all changes that have not been released yet
 These are the component versions that have yet not been included in the Conjur OSS Suite:
 
 - [cyberark/conjur v1.4.6 (2020-01-21)](https://github.com/cyberark/conjur/releases/tag/v1.4.6)
+- [cyberark/conjur v1.4.7 (2020-03-12)](https://github.com/cyberark/conjur/releases/tag/v1.4.7)
 - [cyberark/conjur-cli v6.1.0 (2018-04-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0)
 - [cyberark/conjur-cli v6.2.1 (2019-05-22)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.1)
 - [cyberark/conjur-api-dotnet v1.4.0 (2018-07-05)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0)
@@ -50,6 +51,15 @@ as part of the OSS Suite:
 - K8s hosts' application identity is extracted from annotations or id. If it is
 defined in annotations it will taken from there and if not, it will be taken
 from the id.
+
+### [cyberark/conjur v1.4.7](https://github.com/cyberark/conjur/releases/tag/v1.4.7) (2020-03-12)
+
+#### Changed
+- Improved flows and rules around user creation
+- Kubernetes authenticator now returns 403 on unpermitted hosts instead of a 401
+
+#### Fixed
+- Updated broken links on server status page (#1341)
 
 ### [cyberark/conjur-cli v6.1.0](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0) (2018-04-09)
 
