@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-03-19
+## Generated 2020-03-20
 
 ## Table of Contents
 
@@ -55,8 +55,9 @@ from the id.
 ### [cyberark/conjur v1.4.7](https://github.com/cyberark/conjur/releases/tag/v1.4.7) (2020-03-12)
 
 #### Changed
-- Improved flows and rules around user creation
-- Kubernetes authenticator now returns 403 on unpermitted hosts instead of a 401
+- Improved flows and rules around user creation (#1272)
+- Kubernetes authenticator now returns 403 on unpermitted hosts instead of a 401 (#1283)
+- Conjur hosts can authenticate with authn-k8s from anywhere in the policy branch (#1189)
 
 #### Fixed
 - Updated broken links on server status page (#1341)
