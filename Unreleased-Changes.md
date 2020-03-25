@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-03-24
+## Generated 2020-03-25
 
 ## Table of Contents
 
@@ -14,6 +14,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur v1.4.6 (2020-01-21)](https://github.com/cyberark/conjur/releases/tag/v1.4.6)
 - [cyberark/conjur v1.4.7 (2020-03-12)](https://github.com/cyberark/conjur/releases/tag/v1.4.7)
+- [cyberark/conjur v1.5.0 (2020-03-23)](https://github.com/cyberark/conjur/releases/tag/v1.5.0)
+- [cyberark/conjur-oss-helm-chart v1.3.8 (2019-12-20)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8)
 - [cyberark/conjur-cli v6.1.0 (2018-04-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0)
 - [cyberark/conjur-cli v6.2.1 (2019-05-22)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.1)
 - [cyberark/conjur-api-dotnet v1.4.0 (2018-07-05)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0)
@@ -61,6 +63,33 @@ from the id.
 
 #### Fixed
 - Updated broken links on server status page (#1341)
+
+### [cyberark/conjur v1.5.0](https://github.com/cyberark/conjur/releases/tag/v1.5.0) (2020-03-23)
+
+#### Added
+- Hosts can authenticate from Azure VMs using an Azure access token. See
+[design](design/authn_azure/authn_azure_solution_design.md) for details
+([conjurinc/appliance#927](https://github.com/conjurinc/appliance/issues/927)).
+
+#### Changed
+- Lock rotators to prevent multiple rotations from incurring simultaneously.
+
+#### Fixed
+- Fix support for using deployment as K8s authentication resource type for Kubernetes >= 1.16
+([#1440](https://github.com/cyberark/conjur/issues/1440))
+
+### [cyberark/conjur-oss-helm-chart v1.3.8](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8) (2019-12-20)
+
+#### Added
+- Added basic instructions on how to package the chart
+- Added gitleaks config to repo
+
+#### Changed
+- Updated deployments to be able to run on Kubernetes 1.16+
+- Updated e2e scripts to support newest helm (v.1.3.8)
+
+#### Removed
+- Removed GitLab pipeline (it wasn't working anyways)
 
 ### [cyberark/conjur-cli v6.1.0](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0) (2018-04-09)
 
