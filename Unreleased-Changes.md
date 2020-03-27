@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-03-26
+## Generated 2020-03-27
 
 ## Table of Contents
 
@@ -15,6 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.4.6 (2020-01-21)](https://github.com/cyberark/conjur/releases/tag/v1.4.6)
 - [cyberark/conjur v1.4.7 (2020-03-12)](https://github.com/cyberark/conjur/releases/tag/v1.4.7)
 - [cyberark/conjur v1.5.0 (2020-03-23)](https://github.com/cyberark/conjur/releases/tag/v1.5.0)
+- [cyberark/conjur v1.5.1 (2020-03-25)](https://github.com/cyberark/conjur/releases/tag/v1.5.1)
 - [cyberark/conjur-oss-helm-chart v1.3.8 (2019-12-20)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8)
 - [cyberark/conjur-cli v6.1.0 (2018-04-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0)
 - [cyberark/conjur-cli v6.2.1 (2019-05-22)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.1)
@@ -77,6 +78,12 @@ from the id.
 #### Fixed
 - Fix support for using deployment as K8s authentication resource type for Kubernetes >= 1.16
 ([#1440](https://github.com/cyberark/conjur/issues/1440))
+
+### [cyberark/conjur v1.5.1](https://github.com/cyberark/conjur/releases/tag/v1.5.1) (2020-03-25)
+
+#### Fixed
+- Status page details section now displays the Conjur version number
+[cyberark/conjur#1438](https://github.com/cyberark/conjur/issues/1438).
 
 ### [cyberark/conjur-oss-helm-chart v1.3.8](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8) (2019-12-20)
 
