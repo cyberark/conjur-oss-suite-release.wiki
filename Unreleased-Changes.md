@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-03-27
+## Generated 2020-03-28
 
 ## Table of Contents
 
@@ -16,32 +16,55 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.4.7 (2020-03-12)](https://github.com/cyberark/conjur/releases/tag/v1.4.7)
 - [cyberark/conjur v1.5.0 (2020-03-23)](https://github.com/cyberark/conjur/releases/tag/v1.5.0)
 - [cyberark/conjur v1.5.1 (2020-03-25)](https://github.com/cyberark/conjur/releases/tag/v1.5.1)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.5.1...HEAD)
 - [cyberark/conjur-oss-helm-chart v1.3.8 (2019-12-20)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8)
+- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 - [cyberark/conjur-cli v6.1.0 (2018-04-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0)
 - [cyberark/conjur-cli v6.2.1 (2019-05-22)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.1)
+- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.1...HEAD)
 - [cyberark/conjur-api-dotnet v1.4.0 (2018-07-05)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0)
+- [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v1.4.0...HEAD)
 - [cyberark/conjur-api-go v0.6.0 (2019-03-04)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.0)
+- [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.0...HEAD)
 - [cyberark/conjur-api-java v2.0.0 (2018-07-12)](https://github.com/cyberark/conjur-api-java/releases/tag/v2.0.0)
+- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v2.0.0...HEAD)
 - [cyberark/conjur-api-python3 v0.0.5 (2019-12-06)](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.0.5)
+- [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
 - [cyberark/conjur-api-ruby v5.3.1 (2018-09-24)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.1)
+- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.1...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.16.0 (2020-01-21)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.16.0)
 - [cyberark/conjur-authn-k8s-client v0.16.1 (2020-02-18)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.16.1)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.16.1...HEAD)
 - [cyberark/secrets-provider-for-k8s v0.3.0 (2019-12-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.3.0)
 - [cyberark/secrets-provider-for-k8s v0.4.0 (2020-01-23)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v0.4.0...HEAD)
 - [cyberark/conjur-service-broker v1.1.0 (2019-05-01)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.0)
 - [cyberark/conjur-service-broker v1.1.1 (2020-01-29)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.1)
+- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.1.1...HEAD)
 - [cyberark/cloudfoundry-conjur-buildpack v2.1.2 (2019-10-28)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.2)
 - [cyberark/cloudfoundry-conjur-buildpack v2.1.3 (2020-01-29)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.3)
+- [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.1.3...HEAD)
 - [cyberark/ansible-conjur-host-identity v0.3.1 (2019-02-27)](https://github.com/cyberark/ansible-conjur-host-identity/releases/tag/v0.3.1)
+- [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.1...HEAD)
+- [cyberark/conjur-credentials-plugin @HEAD](https://github.com/cyberark/conjur-credentials-plugin/compare/v0.8.0...HEAD)
 - [cyberark/conjur-puppet v2.0.2 (2019-12-18)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2)
+- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
 - [cyberark/terraform-provider-conjur v0.2.0 (2018-08-31)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.2.0)
+- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.2.0...HEAD)
 - [cyberark/secretless-broker v1.5.2 (2020-02-24)](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2)
+- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.5.2...HEAD)
 - [cyberark/summon v0.8.1 (2020-03-02)](https://github.com/cyberark/summon/releases/tag/v0.8.1)
+- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.1...HEAD)
 - [cyberark/summon-aws-secrets v0.3.0 (2019-03-06)](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.3.0)
+- [cyberark/summon-aws-secrets @HEAD](https://github.com/cyberark/summon-aws-secrets/compare/v0.3.0...HEAD)
 - [cyberark/summon-chefapi v0.1.1 (2015-12-09)](https://github.com/cyberark/summon-chefapi/releases/tag/v0.1.1)
+- [cyberark/summon-chefapi @HEAD](https://github.com/cyberark/summon-chefapi/compare/v0.1.1...HEAD)
 - [cyberark/summon-conjur v0.5.3 (2019-02-06)](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.3)
+- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.3...HEAD)
 - [cyberark/summon-keyring v0.2.1 (2015-06-29)](https://github.com/cyberark/summon-keyring/releases/tag/v0.2.1)
+- [cyberark/summon-keyring @HEAD](https://github.com/cyberark/summon-keyring/compare/v0.2.1...HEAD)
 - [cyberark/summon-s3 v0.2.0 (2017-11-22)](https://github.com/cyberark/summon-s3/releases/tag/v0.2.0)
+- [cyberark/summon-s3 @HEAD](https://github.com/cyberark/summon-s3/compare/v0.2.0...HEAD)
 
 ## Unreleased Changes
 
