@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-02
+## Generated 2020-04-03
 
 ## Table of Contents
 
@@ -21,7 +21,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 - [cyberark/conjur-cli v6.1.0 (2018-04-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0)
 - [cyberark/conjur-cli v6.2.1 (2019-05-22)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.1)
-- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.1...HEAD)
+- [cyberark/conjur-cli v6.2.2 (2020-04-02)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.2)
 - [cyberark/conjur-api-dotnet v1.4.0 (2018-07-05)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v1.4.0...HEAD)
 - [cyberark/conjur-api-go v0.6.0 (2019-03-04)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.0)
@@ -130,6 +130,19 @@ from the id.
 
 #### Added
 - Pin to xdg gem v2.2.3 due to a [crashing CLI](https://github.com/cyberark/conjur-cli/issues/243).
+
+### [cyberark/conjur-cli v6.2.2](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.2) (2020-04-02)
+
+#### Changed
+- Docker image updated to flatten to a single layer and reduce the image
+size ([cyberark/conjur-cli#253](https://github.com/cyberark/conjur-cli/issues/253))
+
+#### Fixed
+- CLI image is only updated in DockerHub when the project has a new tag
+([cyberark/conjur-cli#270](https://github.com/cyberark/conjur-cli/issues/270))
+
+#### Security
+- Update rake for CVE-2020-8130 ([cyberark/conjur-cli#263](https://github.com/cyberark/conjur-cli/issues/263))
 
 ### [cyberark/conjur-api-dotnet v1.4.0](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0) (2018-07-05)
 
