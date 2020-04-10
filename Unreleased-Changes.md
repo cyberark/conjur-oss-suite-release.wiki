@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-09
+## Generated 2020-04-10
 
 ## Table of Contents
 
@@ -19,6 +19,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.5.1...HEAD)
 - [cyberark/conjur-oss-helm-chart v1.3.8 (2019-12-20)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
+- [cyberark/conjur-google-cloud-marketplace v1.2.0 (2018-12-06)](https://github.com/cyberark/conjur-google-cloud-marketplace/releases/tag/v1.2.0)
+- [cyberark/conjur-google-cloud-marketplace @HEAD](https://github.com/cyberark/conjur-google-cloud-marketplace/compare/v1.2.0...HEAD)
 - [cyberark/conjur-cli v6.1.0 (2018-04-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0)
 - [cyberark/conjur-cli v6.2.1 (2019-05-22)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.1)
 - [cyberark/conjur-cli v6.2.2 (2020-04-02)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.2)
@@ -120,6 +122,11 @@ from the id.
 
 #### Removed
 - Removed GitLab pipeline (it wasn't working anyways)
+
+### [cyberark/conjur-google-cloud-marketplace v1.2.0](https://github.com/cyberark/conjur-google-cloud-marketplace/releases/tag/v1.2.0) (2018-12-06)
+
+#### Changed
+- Authenticators parameter was added to configuration UI. See [conjur-oss Helm chart configuration](https://github.com/cyberark/conjur-oss-helm-chart/tree/master/conjur-oss#configuration).
 
 ### [cyberark/conjur-cli v6.1.0](https://github.com/cyberark/conjur-cli/releases/tag/v6.1.0) (2018-04-09)
 
