@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-13
+## Generated 2020-04-14
 
 ## Table of Contents
 
@@ -37,6 +37,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-authn-k8s-client v0.16.0 (2020-01-21)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.16.0)
 - [cyberark/conjur-authn-k8s-client v0.16.1 (2020-02-18)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.16.1)
 - [cyberark/conjur-authn-k8s-client v0.17.0 (2020-04-07)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.17.0)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.17.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v0.3.0 (2019-12-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.3.0)
 - [cyberark/secrets-provider-for-k8s v0.4.0 (2020-01-23)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v0.4.0...HEAD)
@@ -204,7 +205,7 @@ keepachangelog standard (#82)
 ### [cyberark/conjur-authn-k8s-client v0.17.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.17.0) (2020-04-07)
 
 #### Added
-- Added ability for authn client to print its version upon startup (#93)
+- Authenticator client prints its version upon startup (#93)
 
 ### [cyberark/secrets-provider-for-k8s v0.3.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.3.0) (2019-12-26)
 
