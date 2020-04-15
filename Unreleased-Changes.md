@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-14
+## Generated 2020-04-15
 
 ## Table of Contents
 
@@ -53,7 +53,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.2 (2019-12-18)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
 - [cyberark/terraform-provider-conjur v0.2.0 (2018-08-31)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.2.0)
-- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.2.0...HEAD)
+- [cyberark/terraform-provider-conjur v0.3.0 (2020-04-13)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.0)
 - [cyberark/secretless-broker v1.5.2 (2020-02-24)](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2)
 - [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.5.2...HEAD)
 - [cyberark/summon v0.8.1 (2020-03-02)](https://github.com/cyberark/summon/releases/tag/v0.8.1)
@@ -280,6 +280,13 @@ names (e.g. version).
 
 #### Added
 - Homebrew installer, see [https://github.com/cyberark/terraform-provider-conjur#homebrew-macos](https://github.com/cyberark/terraform-provider-conjur#homebrew-macos) for instructions.
+
+### [cyberark/terraform-provider-conjur v0.3.0](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.0) (2020-04-13)
+
+#### Changed
+- Converted to Go modules
+- Updated build to use official Goreleaser image
+- Code now builds against Terraform v0.12
 
 ### [cyberark/secretless-broker v1.5.2](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2) (2020-02-24)
 
