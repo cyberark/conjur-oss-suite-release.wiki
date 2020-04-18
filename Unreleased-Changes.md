@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-17
+## Generated 2020-04-18
 
 ## Table of Contents
 
@@ -14,11 +14,13 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur v1.5.1 (2020-03-25)](https://github.com/cyberark/conjur/releases/tag/v1.5.1)
 - [cyberark/conjur v1.6.0 (2020-04-14)](https://github.com/cyberark/conjur/releases/tag/v1.6.0)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.6.0...HEAD)
 - [cyberark/conjur-oss-helm-chart v1.3.8 (2019-12-20)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 - [cyberark/conjur-google-cloud-marketplace v1.2.0 (2018-12-06)](https://github.com/cyberark/conjur-google-cloud-marketplace/releases/tag/v1.2.0)
 - [cyberark/conjur-google-cloud-marketplace @HEAD](https://github.com/cyberark/conjur-google-cloud-marketplace/compare/v1.2.0...HEAD)
 - [cyberark/conjur-cli v6.2.2 (2020-04-02)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.2)
+- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.2...HEAD)
 - [cyberark/conjur-api-dotnet v1.4.0 (2018-07-05)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v1.4.0...HEAD)
 - [cyberark/conjur-api-go v0.6.0 (2019-03-04)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.0)
@@ -43,6 +45,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.2 (2019-12-18)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
 - [cyberark/terraform-provider-conjur v0.3.0 (2020-04-13)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.0)
+- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.3.0...HEAD)
 - [cyberark/secretless-broker v1.5.2 (2020-02-24)](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2)
 - [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.5.2...HEAD)
 - [cyberark/summon v0.8.1 (2020-03-02)](https://github.com/cyberark/summon/releases/tag/v0.8.1)
@@ -143,6 +146,9 @@ size ([cyberark/conjur-cli#253](https://github.com/cyberark/conjur-cli/issues/25
 
 #### Added
 - Authenticator client prints its version upon startup (#93)
+
+#### Changed
+- The project now uses goboring/golang as its base image to be FIPS compliant
 
 ### [cyberark/secrets-provider-for-k8s v0.4.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0) (2020-01-23)
 
