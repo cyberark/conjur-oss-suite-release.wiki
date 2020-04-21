@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-20
+## Generated 2020-04-21
 
 ## Table of Contents
 
@@ -44,8 +44,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-credentials-plugin @HEAD](https://github.com/cyberark/conjur-credentials-plugin/compare/v0.8.0...HEAD)
 - [cyberark/conjur-puppet v2.0.2 (2019-12-18)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
-- [cyberark/terraform-provider-conjur v0.3.0 (2020-04-13)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.0)
-- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.3.0...HEAD)
+- [cyberark/terraform-provider-conjur v0.3.1 (2020-04-20)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.1)
+- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.3.1...HEAD)
 - [cyberark/secretless-broker v1.5.2 (2020-02-24)](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2)
 - [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.5.2...HEAD)
 - [cyberark/summon v0.8.1 (2020-03-02)](https://github.com/cyberark/summon/releases/tag/v0.8.1)
@@ -191,12 +191,12 @@ names (e.g. version).
 #### Added
 - Update support contact info in README
 
-### [cyberark/terraform-provider-conjur v0.3.0](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.0) (2020-04-13)
+### [cyberark/terraform-provider-conjur v0.3.1](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.1) (2020-04-20)
 
-#### Changed
-- Converted to Go modules
-- Updated build to use official Goreleaser image
-- Code now builds against Terraform v0.12
+#### Fixed
+- Each brew recipe binary now includes the provider version [#47](https://github.com/cyberark/terraform-provider-conjur/issues/47)
+- Updated output binary file names to include version suffix so that the
+version command returns the correct version [#30](https://github.com/cyberark/terraform-provider-conjur/issues/30)
 
 ### [cyberark/secretless-broker v1.5.2](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2) (2020-02-24)
 
