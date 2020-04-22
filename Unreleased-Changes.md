@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-21
+## Generated 2020-04-22
 
 ## Table of Contents
 
@@ -32,7 +32,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-ruby v5.3.1 (2018-09-24)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.1)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.1...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.17.0 (2020-04-07)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.17.0)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.17.0...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.18.0 (2020-04-21)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.0)
 - [cyberark/secrets-provider-for-k8s v0.4.0 (2020-01-23)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v0.4.0...HEAD)
 - [cyberark/conjur-service-broker v1.1.1 (2020-01-29)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.1)
@@ -147,8 +147,19 @@ size ([cyberark/conjur-cli#253](https://github.com/cyberark/conjur-cli/issues/25
 #### Added
 - Authenticator client prints its version upon startup (#93)
 
+### [cyberark/conjur-authn-k8s-client v0.18.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.0) (2020-04-21)
+
+#### Added
+- Design for making project FIPS compliant to support users that require it -
+[design](design/fips-compliance.md), [cyberark/conjur-authn-k8s-client#106](https://github.com/cyberark/conjur-authn-k8s-client/issues/106)
+
 #### Changed
 - The project now uses goboring/golang as its base image to be FIPS compliant
+[cyberark/conjur-authn-k8s-client#113](https://github.com/cyberark/conjur-authn-k8s-client/issues/113)
+- The authenticator-client now runs as a limited user in the Docker image
+instead of as root, which is best practice and better follows the principle of
+least privilege
+([cyberark/conjur-authn-k8s-client#111](https://github.com/cyberark/conjur-authn-k8s-client/pull/111))
 
 ### [cyberark/secrets-provider-for-k8s v0.4.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0) (2020-01-23)
 
