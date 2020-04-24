@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-23
+## Generated 2020-04-24
 
 ## Table of Contents
 
@@ -33,6 +33,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.1...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.17.0 (2020-04-07)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.17.0)
 - [cyberark/conjur-authn-k8s-client v0.18.0 (2020-04-21)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.0)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v0.4.0 (2020-01-23)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v0.4.0...HEAD)
 - [cyberark/conjur-service-broker v1.1.1 (2020-01-29)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.1)
