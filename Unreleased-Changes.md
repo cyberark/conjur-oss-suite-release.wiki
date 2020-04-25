@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-24
+## Generated 2020-04-25
 
 ## Table of Contents
 
@@ -218,6 +218,8 @@ version command returns the correct version [#30](https://github.com/cyberark/te
 #### Fixed
 - Updated RH image push to ensure we're logged into the RH container registry
 appropriately before pushing (#1149)
+- Fixed a stack overflow issue when running multiple multiple connections to an MsSQL
+server consecutively
 
 ### [cyberark/summon v0.8.1](https://github.com/cyberark/summon/releases/tag/v0.8.1) (2020-03-02)
 
