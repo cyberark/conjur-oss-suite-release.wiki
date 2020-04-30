@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-29
+## Generated 2020-04-30
 
 ## Table of Contents
 
@@ -46,7 +46,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.2 (2019-12-18)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
 - [cyberark/terraform-provider-conjur v0.3.1 (2020-04-20)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.1)
-- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.3.1...HEAD)
+- [cyberark/terraform-provider-conjur v0.4.0 (2020-04-29)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.4.0)
 - [cyberark/secretless-broker v1.5.2 (2020-02-24)](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2)
 - [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.5.2...HEAD)
 - [cyberark/summon v0.8.1 (2020-03-02)](https://github.com/cyberark/summon/releases/tag/v0.8.1)
@@ -209,6 +209,12 @@ names (e.g. version).
 - Each brew recipe binary now includes the provider version [#47](https://github.com/cyberark/terraform-provider-conjur/issues/47)
 - Updated output binary file names to include version suffix so that the
 version command returns the correct version [#30](https://github.com/cyberark/terraform-provider-conjur/issues/30)
+
+### [cyberark/terraform-provider-conjur v0.4.0](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.4.0) (2020-04-29)
+
+#### Added
+- You can now specify account, appliance_url, ssl_cert, and ssl_cert_path values
+directly in the .tf provider config [#29](https://github.com/cyberark/terraform-provider-conjur/issues/29)
 
 ### [cyberark/secretless-broker v1.5.2](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2) (2020-02-24)
 
