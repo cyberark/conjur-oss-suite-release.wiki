@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-04-30
+## Generated 2020-05-01
 
 ## Table of Contents
 
@@ -12,6 +12,8 @@ This file documents all changes that have not been released yet
 
 These are the component versions that have yet not been included in the Conjur OSS Suite:
 
+### Conjur Server
+
 - [cyberark/conjur v1.5.1 (2020-03-25)](https://github.com/cyberark/conjur/releases/tag/v1.5.1)
 - [cyberark/conjur v1.6.0 (2020-04-14)](https://github.com/cyberark/conjur/releases/tag/v1.6.0)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.6.0...HEAD)
@@ -19,18 +21,23 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 - [cyberark/conjur-google-cloud-marketplace v1.2.0 (2018-12-06)](https://github.com/cyberark/conjur-google-cloud-marketplace/releases/tag/v1.2.0)
 - [cyberark/conjur-google-cloud-marketplace @HEAD](https://github.com/cyberark/conjur-google-cloud-marketplace/compare/v1.2.0...HEAD)
+
+### Conjur SDK
+
 - [cyberark/conjur-cli v6.2.2 (2020-04-02)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.2)
 - [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.2...HEAD)
 - [cyberark/conjur-api-dotnet v1.4.0 (2018-07-05)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v1.4.0...HEAD)
 - [cyberark/conjur-api-go v0.6.0 (2019-03-04)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.0)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.0...HEAD)
-- [cyberark/conjur-api-java v2.0.0 (2018-07-12)](https://github.com/cyberark/conjur-api-java/releases/tag/v2.0.0)
-- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v2.0.0...HEAD)
+- [cyberark/conjur-api-java v2.2.0 (2020-04-30)](https://github.com/cyberark/conjur-api-java/releases/tag/v2.2.0)
 - [cyberark/conjur-api-python3 v0.0.5 (2019-12-06)](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.0.5)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
 - [cyberark/conjur-api-ruby v5.3.1 (2018-09-24)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.1)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.1...HEAD)
+
+### Platform Integrations
+
 - [cyberark/conjur-authn-k8s-client v0.17.0 (2020-04-07)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.17.0)
 - [cyberark/conjur-authn-k8s-client v0.18.0 (2020-04-21)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.0)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.0...HEAD)
@@ -40,6 +47,9 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.1.1...HEAD)
 - [cyberark/cloudfoundry-conjur-buildpack v2.1.3 (2020-01-29)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.3)
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.1.3...HEAD)
+
+### DevOps Tools
+
 - [cyberark/ansible-conjur-host-identity v0.3.1 (2019-02-27)](https://github.com/cyberark/ansible-conjur-host-identity/releases/tag/v0.3.1)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.1...HEAD)
 - [cyberark/conjur-credentials-plugin @HEAD](https://github.com/cyberark/conjur-credentials-plugin/compare/v0.8.0...HEAD)
@@ -47,8 +57,14 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
 - [cyberark/terraform-provider-conjur v0.3.1 (2020-04-20)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.3.1)
 - [cyberark/terraform-provider-conjur v0.4.0 (2020-04-29)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.4.0)
+
+### Secretless Broker
+
 - [cyberark/secretless-broker v1.5.2 (2020-02-24)](https://github.com/cyberark/secretless-broker/releases/tag/v1.5.2)
 - [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.5.2...HEAD)
+
+### Summon
+
 - [cyberark/summon v0.8.1 (2020-03-02)](https://github.com/cyberark/summon/releases/tag/v0.8.1)
 - [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.1...HEAD)
 - [cyberark/summon-aws-secrets v0.3.0 (2019-03-06)](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.3.0)
@@ -124,14 +140,24 @@ size ([cyberark/conjur-cli#253](https://github.com/cyberark/conjur-cli/issues/25
 - Converted to Golang 1.12
 - Started using os.UserHomeDir() built-in instead of go-homedir module
 
-### [cyberark/conjur-api-java v2.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v2.0.0) (2018-07-12)
+### [cyberark/conjur-api-java v2.2.0](https://github.com/cyberark/conjur-api-java/releases/tag/v2.2.0) (2020-04-30)
 
 #### Added
-- License updated to Apache v2 - [PR #8](https://github.com/cyberark/conjur-api-java/pull/8)
+- Enabled supplying alternative authentication URLs when instantiating the client,
+which allows clients to use alternative Conjur authentication methods such as
+authn-iam and authn-oidc. ([cyberark/conjur-api-java#40](https://github.com/cyberark/conjur-api-java/issues/40))
+- Maven pom.xml file includes fat jar creation to allow easy incorporation of
+this client ([PR cyberark/conjur-api-java#47](https://github.com/cyberark/conjur-api-java/issues/47))
 
-#### Changed
-- Authn tokens now use the new Conjur 5 format - [PR #21](https://github.com/cyberark/conjur-api-java/pull/21)
-- Configuration change. When using environment variables, use CONJUR_AUTHN_LOGIN and CONJUR_AUTHN_API_KEY now instead of CONJUR_CREDENTIALS - [https://github.com/cyberark/conjur-api-java/commit/60344308fc48cb5380c626e612b91e1e720c03fb](https://github.com/cyberark/conjur-api-java/commit/60344308fc48cb5380c626e612b91e1e720c03fb)
+#### Fixed
+- Updated code so that properties will be retrieved from system properties, and
+if not found will then be retrieved from environment variables. ([cyberark/conjur-api-java#17](https://github.com/cyberark/conjur-api-java/issues/17))
+- If a mandatory property (CONJUR_ACCOUNT, CONJUR_APPLIANCE_URL) is not provided
+a more verbose exception message will be thrown instead of a NullPointerException.
+([cyberark/conjur-api-java#41](https://github.com/cyberark/conjur-api-java/issues/41))
+- Improved error handling for missing / undefined env properties that are
+mandatory for proper system functioning.
+([PR cyberark/conjur-api-java#47](https://github.com/cyberark/conjur-api-java/issues/47))
 
 ### [cyberark/conjur-api-python3 v0.0.5](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.0.5) (2019-12-06)
 
@@ -266,4 +292,3 @@ server consecutively
 - Updated aws-sdk dependency to support IAM session credentials
 - Update session logic to support
 - Build binaries with Go 1.9 Docker containers
-
