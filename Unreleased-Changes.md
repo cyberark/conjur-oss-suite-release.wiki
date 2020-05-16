@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-05-15
+## Generated 2020-05-16
 
 ## Table of Contents
 
@@ -40,8 +40,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v0.4.0 (2020-01-23)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v0.4.0...HEAD)
-- [cyberark/conjur-service-broker v1.1.1 (2020-01-29)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.1)
-- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.1.1...HEAD)
+- [cyberark/conjur-service-broker v1.1.2 (2020-05-15)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.2)
+- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.1.2...HEAD)
 - [cyberark/cloudfoundry-conjur-buildpack v2.1.3 (2020-01-29)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.3)
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.1.3...HEAD)
 
@@ -168,17 +168,11 @@ least privilege
 - Using a new conjur-authn-k8s-client version that enables authentication of
 hosts that have their application identity defined in annotations.
 
-### [cyberark/conjur-service-broker v1.1.1](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.1) (2020-01-29)
+### [cyberark/conjur-service-broker v1.1.2](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.2) (2020-05-15)
 
-#### Added
-- Added open source acknowledgements file (NOTICES.txt)
-- Added daily build trigger to Jenkinsfile
-
-#### Changed
-- Bumped dependency versions (rack, puma, loofah, nokogiri, crass, rubyzip)
-- Updated license to standard format
-- Updated README instructions, including adding Java example
-- Updated CI tests to pull cluster info from Conjur using Summon
+#### Security
+- Removed unused development and test gems from main image ([#159](https://github.com/cyberark/conjur-service-broker/issues/159))
+- Removed unused development and test gems from ZIP artifact ([#167](https://github.com/cyberark/conjur-service-broker/issues/167))
 
 ### [cyberark/cloudfoundry-conjur-buildpack v2.1.3](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.3) (2020-01-29)
 
