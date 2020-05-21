@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-05-20
+## Generated 2020-05-21
 
 ## Table of Contents
 
@@ -17,41 +17,29 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.5.1 (2020-03-25)](https://github.com/cyberark/conjur/releases/tag/v1.5.1)
 - [cyberark/conjur v1.6.0 (2020-04-14)](https://github.com/cyberark/conjur/releases/tag/v1.6.0)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.6.0...HEAD)
-- [cyberark/conjur-oss-helm-chart v1.3.8 (2019-12-20)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 
 ### Conjur SDK
 
-- [cyberark/conjur-cli v6.2.2 (2020-04-02)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.2)
 - [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.2...HEAD)
-- [cyberark/conjur-api-dotnet v1.4.0 (2018-07-05)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v1.4.0...HEAD)
-- [cyberark/conjur-api-go v0.6.0 (2019-03-04)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.0)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.0...HEAD)
-- [cyberark/conjur-api-java v2.2.1 (2020-05-08)](https://github.com/cyberark/conjur-api-java/releases/tag/v2.2.1)
-- [cyberark/conjur-api-python3 v0.0.5 (2019-12-06)](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.0.5)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
-- [cyberark/conjur-api-ruby v5.3.1 (2018-09-24)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.1)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.1...HEAD)
 
 ### Platform Integrations
 
-- [cyberark/conjur-authn-k8s-client v0.18.0 (2020-04-21)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.0)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.0...HEAD)
-- [cyberark/secrets-provider-for-k8s v0.4.0 (2020-01-23)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v0.4.0...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.0.0 (2020-05-19)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.0.0)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.0.0...HEAD)
 - [cyberark/conjur-service-broker v1.1.2 (2020-05-15)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.2)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.1.2...HEAD)
-- [cyberark/cloudfoundry-conjur-buildpack v2.1.3 (2020-01-29)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.3)
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.1.3...HEAD)
 
 ### DevOps Tools
 
-- [cyberark/ansible-conjur-host-identity v0.3.1 (2019-02-27)](https://github.com/cyberark/ansible-conjur-host-identity/releases/tag/v0.3.1)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.1...HEAD)
-- [cyberark/conjur-puppet v2.0.2 (2019-12-18)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
-- [cyberark/terraform-provider-conjur v0.4.0 (2020-04-29)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.4.0)
 
 ### Secretless Broker
 
@@ -60,17 +48,11 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Summon
 
-- [cyberark/summon v0.8.1 (2020-03-02)](https://github.com/cyberark/summon/releases/tag/v0.8.1)
 - [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.1...HEAD)
-- [cyberark/summon-aws-secrets v0.3.0 (2019-03-06)](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.3.0)
 - [cyberark/summon-aws-secrets @HEAD](https://github.com/cyberark/summon-aws-secrets/compare/v0.3.0...HEAD)
-- [cyberark/summon-chefapi v0.1.1 (2015-12-09)](https://github.com/cyberark/summon-chefapi/releases/tag/v0.1.1)
 - [cyberark/summon-chefapi @HEAD](https://github.com/cyberark/summon-chefapi/compare/v0.1.1...HEAD)
-- [cyberark/summon-conjur v0.5.3 (2019-02-06)](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.3)
 - [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.3...HEAD)
-- [cyberark/summon-keyring v0.2.1 (2015-06-29)](https://github.com/cyberark/summon-keyring/releases/tag/v0.2.1)
 - [cyberark/summon-keyring @HEAD](https://github.com/cyberark/summon-keyring/compare/v0.2.1...HEAD)
-- [cyberark/summon-s3 v0.2.0 (2017-11-22)](https://github.com/cyberark/summon-s3/releases/tag/v0.2.0)
 - [cyberark/summon-s3 @HEAD](https://github.com/cyberark/summon-s3/compare/v0.2.0...HEAD)
 
 ## Unreleased Changes
@@ -93,115 +75,22 @@ as part of the OSS Suite:
 ensure the image includes all available vulnerability fixes in the base OS.
 - Upgrade from Rails 4 to Rails 5
 
-### [cyberark/conjur-oss-helm-chart v1.3.8](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v1.3.8) (2019-12-20)
-
-#### Added
-- Added basic instructions on how to package the chart
-- Added gitleaks config to repo
+### [cyberark/secrets-provider-for-k8s v1.0.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.0.0) (2020-05-19)
 
 #### Changed
-- Updated deployments to be able to run on Kubernetes 1.16+
-- Updated e2e scripts to support newest helm (v.1.3.8)
-
-#### Removed
-- Removed GitLab pipeline (it wasn't working anyways)
-
-### [cyberark/conjur-cli v6.2.2](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.2) (2020-04-02)
-
-#### Changed
-- Docker image updated to flatten to a single layer and reduce the image
-size ([cyberark/conjur-cli#253](https://github.com/cyberark/conjur-cli/issues/253))
+- Bumped the authn-k8s client version to 0.16.1
+[cyberark/conjur-authn-k8s-client#70](https://github.com/cyberark/conjur-authn-k8s-client/issues/70)
 
 #### Fixed
-- CLI image is only updated in DockerHub when the project has a new tag
-([cyberark/conjur-cli#270](https://github.com/cyberark/conjur-cli/issues/270))
-
-#### Security
-- Update rake for CVE-2020-8130 ([cyberark/conjur-cli#263](https://github.com/cyberark/conjur-cli/issues/263))
-
-### [cyberark/conjur-api-dotnet v1.4.0](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v1.4.0) (2018-07-05)
-
-#### Added
-- Add Role entity with all corresponding methods
-
-### [cyberark/conjur-api-go v0.6.0](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.0) (2019-03-04)
-
-#### Added
-- Converted to Golang 1.12
-- Started using os.UserHomeDir() built-in instead of go-homedir module
-
-### [cyberark/conjur-api-java v2.2.1](https://github.com/cyberark/conjur-api-java/releases/tag/v2.2.1) (2020-05-08)
-
-#### Fixed
-- README has been updated to reflect the correct/expected usage of this SDK ([#70](https://github.com/cyberark/conjur-api-java/issues/70),
-[#50](https://github.com/cyberark/conjur-api-java/issues/50),
-[#39](https://github.com/cyberark/conjur-api-java/issues/39),
-[#18](https://github.com/cyberark/conjur-api-java/issues/18))
-
-### [cyberark/conjur-api-python3 v0.0.5](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.0.5) (2019-12-06)
-
-#### Added
-- Added ability to delete policies [#23](https://github.com/cyberark/conjur-api-python3/issues/23)
-
-### [cyberark/conjur-api-ruby v5.3.1](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.1) (2018-09-24)
-
-#### Added
-- Updates URI path parameter escaping to consistently encode resource ids
-
-### [cyberark/conjur-authn-k8s-client v0.18.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.0) (2020-04-21)
-
-#### Added
-- Design for making project FIPS compliant to support users that require it -
-[design](design/fips-compliance.md), [cyberark/conjur-authn-k8s-client#106](https://github.com/cyberark/conjur-authn-k8s-client/issues/106)
-
-#### Changed
-- The project now uses goboring/golang as its base image to be FIPS compliant
-[cyberark/conjur-authn-k8s-client#113](https://github.com/cyberark/conjur-authn-k8s-client/issues/113)
-- The authenticator-client now runs as a limited user in the Docker image
-instead of as root, which is best practice and better follows the principle of
-least privilege
-([cyberark/conjur-authn-k8s-client#111](https://github.com/cyberark/conjur-authn-k8s-client/pull/111))
-
-### [cyberark/secrets-provider-for-k8s v0.4.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v0.4.0) (2020-01-23)
-
-#### Changed
-- Using a new conjur-authn-k8s-client version that enables authentication of
-hosts that have their application identity defined in annotations.
+- Fixed issue with providing complex Conjur secrets. The secrets-provider
+now updates k8s secrets using update instead of patch so the service-account
+needs to have that permission [cyberark/secrets-provider-for-k8s#79](https://github.com/cyberark/secrets-provider-for-k8s/issues/79)
 
 ### [cyberark/conjur-service-broker v1.1.2](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.2) (2020-05-15)
 
 #### Security
 - Removed unused development and test gems from main image ([#159](https://github.com/cyberark/conjur-service-broker/issues/159))
 - Removed unused development and test gems from ZIP artifact ([#167](https://github.com/cyberark/conjur-service-broker/issues/167))
-
-### [cyberark/cloudfoundry-conjur-buildpack v2.1.3](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.1.3) (2020-01-29)
-
-#### Added
-- Added a NOTICES.txt file for open source acknowledgements that is included
-in the release ZIP file
-
-#### Changed
-- The buildpack now properly reads Conjur credentials from VCAP_SERVICES when
-VCAP_SERVICES contains credentials for other services with the same field
-names (e.g. version).
-- Go version for the conjur-env binary bumped to 1.13.6
-- Go dependencies updated for the conjur-env binary
-
-### [cyberark/ansible-conjur-host-identity v0.3.1](https://github.com/cyberark/ansible-conjur-host-identity/releases/tag/v0.3.1) (2019-02-27)
-
-#### Fixed
-- Fix final ansible-lint warnings that are fixable
-
-### [cyberark/conjur-puppet v2.0.2](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.2) (2019-12-18)
-
-#### Added
-- Update support contact info in README
-
-### [cyberark/terraform-provider-conjur v0.4.0](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.4.0) (2020-04-29)
-
-#### Added
-- You can now specify account, appliance_url, ssl_cert, and ssl_cert_path values
-directly in the .tf provider config [#29](https://github.com/cyberark/terraform-provider-conjur/issues/29)
 
 ### [cyberark/secretless-broker v1.6.0](https://github.com/cyberark/secretless-broker/releases/tag/v1.6.0) (2020-05-04)
 
@@ -231,43 +120,3 @@ garbled in the logs. [PR #1192](https://github.com/cyberark/secretless-broker/pu
 - TCP connectors all automatically zeroize the connection credentials in memory
 after successfully opening a connection; previously, credentials were only
 zeroized in memory on error. [#1188](https://github.com/cyberark/secretless-broker/issues/1188)
-
-### [cyberark/summon v0.8.1](https://github.com/cyberark/summon/releases/tag/v0.8.1) (2020-03-02)
-
-#### Added
-- Added better errors for unknown tags found in the yaml
-- Added ability to set a default variable value with default='<value>' tag [#38](https://github.com/cyberark/summon/issues/38)
-
-#### Changed
-- Added ability to support empty variables [#124](https://github.com/cyberark/summon/issues/124)
-
-### [cyberark/summon-aws-secrets v0.3.0](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.3.0) (2019-03-06)
-
-#### Added
-- Converted to go modules
-- Added ability to use # as a delimiter for variable IDs
-
-### [cyberark/summon-chefapi v0.1.1](https://github.com/cyberark/summon-chefapi/releases/tag/v0.1.1) (2015-12-09)
-
-#### Added
-- Add option for skipping SSL verification, CHEF_SKIP_SSL
-
-### [cyberark/summon-conjur v0.5.3](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.3) (2019-02-06)
-
-#### Changed
-- Go modules are now used for dependency management
-- Newer goreleaser syntax is used to build artifacts
-- Fixed issues with spaces in variable IDs (via conjur-api-go version increase)
-- Fixed issues with homedir pathing (via conjur-api-go version increase)
-
-### [cyberark/summon-keyring v0.2.1](https://github.com/cyberark/summon-keyring/releases/tag/v0.2.1) (2015-06-29)
-
-### [cyberark/summon-s3 v0.2.0](https://github.com/cyberark/summon-s3/releases/tag/v0.2.0) (2017-11-22)
-
-#### Added
-- Added alpine linux binary distribution
-
-#### Changed
-- Updated aws-sdk dependency to support IAM session credentials
-- Update session logic to support
-- Build binaries with Go 1.9 Docker containers
