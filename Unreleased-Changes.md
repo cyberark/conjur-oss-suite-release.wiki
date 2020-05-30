@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-05-29
+## Generated 2020-05-30
 
 ## Table of Contents
 
@@ -16,7 +16,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur v1.5.1 (2020-03-25)](https://github.com/cyberark/conjur/releases/tag/v1.5.1)
 - [cyberark/conjur v1.6.0 (2020-04-14)](https://github.com/cyberark/conjur/releases/tag/v1.6.0)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.6.0...HEAD)
+- [cyberark/conjur v1.7.0 (2020-05-29)](https://github.com/cyberark/conjur/releases/tag/v1.7.0)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 
 ### Conjur SDK
@@ -74,6 +74,36 @@ as part of the OSS Suite:
 - Conjur image now performs a dist-upgrade as the first image build step to
 ensure the image includes all available vulnerability fixes in the base OS.
 - Upgrade from Rails 4 to Rails 5
+
+### [cyberark/conjur v1.7.0](https://github.com/cyberark/conjur/releases/tag/v1.7.0) (2020-05-29)
+
+#### Added
+- The Kubernetes authentication /inject-client-cert endpoint now generates
+an authentication audit event with the k8s-inject-client-cert operation
+([cyberark/conjur#1538](https://github.com/cyberark/conjur/issues/1538)).
+- Adds a CertMissingCNEntry error to improve visibility of Kubernetes authenticator failures ([cyberark/conjur#1278](cyberark/conjur/issues/1278)).
+- Logs the authenticator used when the authentication-container-name annotation is missing ([conjurinc/dap-support#69](https://github.com/conjurinc/dap-support/issues/69)) - [PR](https://github.com/cyberark/conjur/pull/1526).
+
+#### Changed
+- Updated the title of status page to Conjur Status from Conjur ([conjurinc/dap-support](https://github.com/conjurinc/dap-support/issues/75)) - [PR](https://github.com/cyberark/conjur/pull/1499).
+- Policy load API endpoints now default to the application/x-yaml content-type if no content type is provided in the request ([conjurinc/dap-support#74](https://github.com/conjurinc/dap-support/issues/74)) - [PR](https://github.com/cyberark/conjur/pull/1505).
+- ActiveSupport uses SHA1 instead of MD5 ([cyberark/conjur#1418](https://github.com/cyberark/conjur/issues/1418)).
+- Authentication audit events now use separate operations for authenticate,
+login, and validate-status workflows
+([cyberark/conjur#1054](https://github.com/cyberark/conjur/issues/1054)).
+- Authentication workflow checks origin before credentials to insure a request can authenticate before authenticating ([cyberark/conjur#1568](https://github.com/cyberark/conjur/issues/1568)).
+
+#### Fixed
+- The k8s authenticator correctly authenticates an app using the host ID to specify
+the k8s resource constraints and an annotation to specify the authenticator
+container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://github.com/cyberark/conjur/issues/1535), [conjurinc/dap-support#79](https://github.com/conjurinc/dap-support/issues/79)) - [PR](https://github.com/cyberark/conjur/pull/1499).
+- Fixed exception in conjurctl when loading policy ([conjurinc/dap-support#80](https://github.com/conjurinc/dap-support/issues/80)) - [PR](https://github.com/cyberark/conjur/pull/1510).
+
+#### Removed
+- Images are no longer published to Quay.io.
+
+#### Security
+- Upgraded Rails to v5.2.4.3 to resolve [CVE-2020-8164](https://groups.google.com/forum/#!topic/rubyonrails-security/f6ioe4sdpbY).
 
 ### [cyberark/secrets-provider-for-k8s v1.0.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.0.0) (2020-05-19)
 
