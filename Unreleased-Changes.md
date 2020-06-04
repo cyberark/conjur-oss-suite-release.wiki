@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-03
+## Generated 2020-06-04
 
 ## Table of Contents
 
@@ -17,7 +17,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.5.1 (2020-03-25)](https://github.com/cyberark/conjur/releases/tag/v1.5.1)
 - [cyberark/conjur v1.6.0 (2020-04-14)](https://github.com/cyberark/conjur/releases/tag/v1.6.0)
 - [cyberark/conjur v1.7.0 (2020-05-29)](https://github.com/cyberark/conjur/releases/tag/v1.7.0)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.7.0...HEAD)
+- [cyberark/conjur v1.7.1 (2020-06-03)](https://github.com/cyberark/conjur/releases/tag/v1.7.1)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 
 ### Conjur SDK
@@ -105,6 +105,14 @@ container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://gith
 
 #### Security
 - Upgraded Rails to v5.2.4.3 to resolve [CVE-2020-8164](https://groups.google.com/forum/#!topic/rubyonrails-security/f6ioe4sdpbY).
+
+### [cyberark/conjur v1.7.1](https://github.com/cyberark/conjur/releases/tag/v1.7.1) (2020-06-03)
+
+#### Added
+- Print version on server startup ([cyberark/conjur#1531](https://github.com/cyberark/conjur/issues/1531))
+
+#### Fixed
+- rake policy:load fails when loading policy ([cyberark/conjur#1581](https://github.com/cyberark/conjur/issues/1581))
 
 ### [cyberark/secrets-provider-for-k8s v1.0.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.0.0) (2020-05-19)
 
