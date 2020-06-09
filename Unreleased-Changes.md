@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-08
+## Generated 2020-06-09
 
 ## Table of Contents
 
@@ -18,7 +18,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.6.0 (2020-04-14)](https://github.com/cyberark/conjur/releases/tag/v1.6.0)
 - [cyberark/conjur v1.7.0 (2020-05-29)](https://github.com/cyberark/conjur/releases/tag/v1.7.0)
 - [cyberark/conjur v1.7.1 (2020-06-03)](https://github.com/cyberark/conjur/releases/tag/v1.7.1)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.7.1...HEAD)
+- [cyberark/conjur v1.7.2 (2020-06-08)](https://github.com/cyberark/conjur/releases/tag/v1.7.2)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 
 ### Conjur SDK
@@ -114,6 +114,14 @@ container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://gith
 
 #### Fixed
 - rake policy:load fails when loading policy ([cyberark/conjur#1581](https://github.com/cyberark/conjur/issues/1581))
+
+### [cyberark/conjur v1.7.2](https://github.com/cyberark/conjur/releases/tag/v1.7.2) (2020-06-08)
+
+#### Fixed
+- The Conjur version is now printed on server startup, after running conjurctl server
+([cyberark/conjur#1590](https://github.com/cyberark/conjur/pull/1590))
+- Raise proper error of an authn request with a non-existing user to the authn
+authenticator ([cyberark/conjur#1591](https://github.com/cyberark/conjur/pull/1591))
 
 ### [cyberark/secrets-provider-for-k8s v1.0.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.0.0) (2020-05-19)
 
