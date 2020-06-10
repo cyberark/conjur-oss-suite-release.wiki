@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-09
+## Generated 2020-06-10
 
 ## Table of Contents
 
@@ -24,8 +24,10 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur SDK
 
 - [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.2...HEAD)
-- [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v1.4.0...HEAD)
+- [cyberark/conjur-api-dotnet v2.0.0 (2020-06-10)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v2.0.0)
+- [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.0.0...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.0...HEAD)
+- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v2.2.1...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.1...HEAD)
 
@@ -122,6 +124,16 @@ container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://gith
 ([cyberark/conjur#1590](https://github.com/cyberark/conjur/pull/1590))
 - Raise proper error of an authn request with a non-existing user to the authn
 authenticator ([cyberark/conjur#1591](https://github.com/cyberark/conjur/pull/1591))
+
+### [cyberark/conjur-api-dotnet v2.0.0](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v2.0.0) (2020-06-10)
+
+#### Added
+- Conjur V5 API support ([cyberark/conjur-api-dotnet#43](https://github.com/cyberark/conjur-api-dotnet/issues/43))
+- Ability to control "limit" and "offset" for ListUsers() and ListVariables()
+
+#### Removed
+- Conjur V4 API support (see [v4 branch](https://github.com/cyberark/conjur-api-dotnet/tree/v4)
+for v4 API support)
 
 ### [cyberark/secrets-provider-for-k8s v1.0.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.0.0) (2020-05-19)
 
