@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-14
+## Generated 2020-06-15
 
 ## Table of Contents
 
@@ -107,9 +107,6 @@ container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://gith
 #### Removed
 - Images are no longer published to Quay.io.
 
-#### Security
-- Upgraded Rails to v5.2.4.3 to resolve [CVE-2020-8164](https://groups.google.com/forum/#!topic/rubyonrails-security/f6ioe4sdpbY).
-
 ### [cyberark/conjur v1.7.1](https://github.com/cyberark/conjur/releases/tag/v1.7.1) (2020-06-03)
 
 #### Added
@@ -119,6 +116,11 @@ container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://gith
 - rake policy:load fails when loading policy ([cyberark/conjur#1581](https://github.com/cyberark/conjur/issues/1581))
 
 ### [cyberark/conjur v1.7.2](https://github.com/cyberark/conjur/releases/tag/v1.7.2) (2020-06-08)
+
+#### Changed
+- Uses OpenSSL 1.0.2u to support FIPS compliance
+- Conjur can be configured to run in FIPS compliant or Non-FIPS compliant mode depending on requirements.
+FIPS Compliant mode is slightly slower then non-FIPS compliant
 
 #### Fixed
 - The Conjur version is now printed on server startup, after running conjurctl server
