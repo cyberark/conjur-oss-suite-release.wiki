@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-15
+## Generated 2020-06-16
 
 ## Table of Contents
 
@@ -45,6 +45,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.1...HEAD)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
+- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
 
@@ -116,11 +117,6 @@ container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://gith
 - rake policy:load fails when loading policy ([cyberark/conjur#1581](https://github.com/cyberark/conjur/issues/1581))
 
 ### [cyberark/conjur v1.7.2](https://github.com/cyberark/conjur/releases/tag/v1.7.2) (2020-06-08)
-
-#### Changed
-- Uses OpenSSL 1.0.2u to support FIPS compliance
-- Conjur can be configured to run in FIPS compliant or Non-FIPS compliant mode depending on requirements.
-FIPS Compliant mode is slightly slower then non-FIPS compliant
 
 #### Fixed
 - The Conjur version is now printed on server startup, after running conjurctl server
