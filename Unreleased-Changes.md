@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-16
+## Generated 2020-06-17
 
 ## Table of Contents
 
@@ -19,7 +19,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.7.0 (2020-05-29)](https://github.com/cyberark/conjur/releases/tag/v1.7.0)
 - [cyberark/conjur v1.7.1 (2020-06-03)](https://github.com/cyberark/conjur/releases/tag/v1.7.1)
 - [cyberark/conjur v1.7.2 (2020-06-08)](https://github.com/cyberark/conjur/releases/tag/v1.7.2)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.7.2...HEAD)
+- [cyberark/conjur v1.7.3 (2020-06-11)](https://github.com/cyberark/conjur/releases/tag/v1.7.3)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.7.3...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
 
 ### Conjur SDK
@@ -44,7 +45,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### DevOps Tools
 
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.1...HEAD)
-- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.2...HEAD)
+- [cyberark/conjur-puppet v2.0.3 (2020-05-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.3)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
@@ -124,6 +125,17 @@ container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://gith
 - Raise proper error of an authn request with a non-existing user to the authn
 authenticator ([cyberark/conjur#1591](https://github.com/cyberark/conjur/pull/1591))
 
+### [cyberark/conjur v1.7.3](https://github.com/cyberark/conjur/releases/tag/v1.7.3) (2020-06-11)
+
+#### Added
+- Password changes (PUT /authn/:account/password) now produce audit events with
+message ID password ([cyberark/conjur#1548](https://github.com/cyberark/conjur/issues/1548))
+
+#### Fixed
+- Host Factory Host creation no longer makes unecessary database queries, causing
+performance issues with large numbers of created hosts
+([cyberark/conjur#1605](https://github.com/cyberark/conjur/issues/1605))
+
 ### [cyberark/conjur-api-dotnet v2.0.0](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v2.0.0) (2020-06-10)
 
 #### Added
@@ -150,6 +162,13 @@ needs to have that permission [cyberark/secrets-provider-for-k8s#79](https://git
 #### Security
 - Removed unused development and test gems from main image ([#159](https://github.com/cyberark/conjur-service-broker/issues/159))
 - Removed unused development and test gems from ZIP artifact ([#167](https://github.com/cyberark/conjur-service-broker/issues/167))
+
+### [cyberark/conjur-puppet v2.0.3](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.3) (2020-05-10)
+
+#### Changed
+- We now encode the variable id before retrieving it from Conjur v5.
+Spaces are encoded into "%20" and slashes into "%2F"
+([cyberark/conjur-puppet#72](https://github.com/cyberark/conjur-puppet/issues/72))
 
 ### [cyberark/secretless-broker v1.6.0](https://github.com/cyberark/secretless-broker/releases/tag/v1.6.0) (2020-05-04)
 
