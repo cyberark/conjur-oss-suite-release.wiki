@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-17
+## Generated 2020-06-18
 
 ## Table of Contents
 
@@ -126,10 +126,6 @@ container name using the "authn-k8s" prefix ([cyberark/conjur#1535](https://gith
 authenticator ([cyberark/conjur#1591](https://github.com/cyberark/conjur/pull/1591))
 
 ### [cyberark/conjur v1.7.3](https://github.com/cyberark/conjur/releases/tag/v1.7.3) (2020-06-11)
-
-#### Added
-- Password changes (PUT /authn/:account/password) now produce audit events with
-message ID password ([cyberark/conjur#1548](https://github.com/cyberark/conjur/issues/1548))
 
 #### Fixed
 - Host Factory Host creation no longer makes unecessary database queries, causing
