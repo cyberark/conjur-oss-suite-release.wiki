@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-18
+## Generated 2020-06-19
 
 ## Table of Contents
 
@@ -21,7 +21,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.7.2 (2020-06-08)](https://github.com/cyberark/conjur/releases/tag/v1.7.2)
 - [cyberark/conjur v1.7.3 (2020-06-11)](https://github.com/cyberark/conjur/releases/tag/v1.7.3)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.7.3...HEAD)
-- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v1.3.8...HEAD)
+- [cyberark/conjur-oss-helm-chart v2.0.0 (2020-06-17)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.0)
 
 ### Conjur SDK
 
@@ -131,6 +131,28 @@ authenticator ([cyberark/conjur#1591](https://github.com/cyberark/conjur/pull/15
 - Host Factory Host creation no longer makes unecessary database queries, causing
 performance issues with large numbers of created hosts
 ([cyberark/conjur#1605](https://github.com/cyberark/conjur/issues/1605))
+
+### [cyberark/conjur-oss-helm-chart v2.0.0](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.0) (2020-06-17)
+
+#### Added
+- Adds password authentication for the backend Postgres database connection.
+- Adds TLS support between the Conjur pod and the Postgres pod.
+- Adds default auto-generation of the Postgres connection password and
+TLS certificate.
+- Conjur TLS CA signing certificate and signed certificate for Conjur
+- Postgres database TLS certificate and key
+- Postgres database TLS certificate and key
+- Adds mechanism for user to set their own TLS CA and signed certificates
+for Conjur.
+
+#### Changed
+- Pins default Conjur version to current stable release 1.5.
+- Sets default pullPolicy for Nginx and Postgres to Always.
+
+#### Fixed
+- Fixes an issue with the use of persistent volume store so that the
+Postgres database contents are preserved across pod resets
+and helm upgrades.
 
 ### [cyberark/conjur-api-dotnet v2.0.0](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v2.0.0) (2020-06-10)
 
