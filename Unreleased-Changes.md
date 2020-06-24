@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-23
+## Generated 2020-06-24
 
 ## Table of Contents
 
@@ -28,7 +28,9 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.2...HEAD)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.0.0...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.0...HEAD)
-- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v2.2.1...HEAD)
+- [cyberark/conjur-api-java v3.0.0 (2020-06-22)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0)
+- [cyberark/conjur-api-java v3.0.1 (2020-06-23)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.1)
+- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.1...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.1...HEAD)
 
@@ -126,6 +128,34 @@ authenticator ([cyberark/conjur#1591](https://github.com/cyberark/conjur/pull/15
 - Host Factory Host creation no longer makes unecessary database queries, causing
 performance issues with large numbers of created hosts
 ([cyberark/conjur#1605](https://github.com/cyberark/conjur/issues/1605))
+
+### [cyberark/conjur-api-java v3.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0) (2020-06-22)
+
+#### Added
+- Implemented [#74](https://github.com/cyberark/conjur-api-java/issues/74)
+- Updated code to enable adding custom javax.net.ssl.SSLContext to Conjur which
+enables us to set up a trust between application and Conjur server from Java
+code
+- README has been updated with example SSLContext setup and it's use in Conjur
+class constructors
+- Introduced [upgrade instructions](https://github.com/cyberark/conjur-api-java/UPGRADING.md) to provide instructions for
+upgrading to 3.0.0, or make use of published artifacts. These can be found in
+UPGRADING.md. ([cyberark/conjur-api-java#77](https://github.com/cyberark/conjur-api-java/issues/77))
+
+#### Changed
+- Revised package references from net.conjur.api to com.cyberark.conjur.api
+([cyberark/conjur-api-java#6](https://github.com/cyberark/conjur-api-java/issues/6))
+
+#### Fixed
+- Encode spaces to "%20" instead of "+". This encoding fixes an issue where Conjur
+variables that have spaces were not encoded correctly
+([https://github.com/cyberark/conjur-api-java#78](https://github.com/cyberark/conjur-api-java/issues/78))
+
+### [cyberark/conjur-api-java v3.0.1](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.1) (2020-06-23)
+
+#### Added
+- Additional information was added to the pom.xml to meet Maven Central
+publishing requirements for this project.
 
 ### [cyberark/conjur-puppet v2.0.3](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.3) (2020-05-10)
 
