@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-06-24
+## Generated 2020-06-25
 
 ## Table of Contents
 
@@ -52,7 +52,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Summon
 
-- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.1...HEAD)
+- [cyberark/summon v0.8.2 (2020-06-23)](https://github.com/cyberark/summon/releases/tag/v0.8.2)
+- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.2...HEAD)
 - [cyberark/summon-aws-secrets @HEAD](https://github.com/cyberark/summon-aws-secrets/compare/v0.3.0...HEAD)
 - [cyberark/summon-chefapi @HEAD](https://github.com/cyberark/summon-chefapi/compare/v0.1.1...HEAD)
 - [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.3...HEAD)
@@ -163,3 +164,10 @@ publishing requirements for this project.
 - We now encode the variable id before retrieving it from Conjur v5.
 Spaces are encoded into "%20" and slashes into "%2F"
 ([cyberark/conjur-puppet#72](https://github.com/cyberark/conjur-puppet/issues/72))
+
+### [cyberark/summon v0.8.2](https://github.com/cyberark/summon/releases/tag/v0.8.2) (2020-06-23)
+
+#### Added
+- Added --version-providers tag to display versions of providers
+- Added ability to search for secrets.yml going up, starting from the current working directory
+[#122](https://github.com/cyberark/summon/issues/122)
