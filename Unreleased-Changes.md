@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-07-15
+## Generated 2020-07-16
 
 ## Table of Contents
 
@@ -20,7 +20,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.7.1 (2020-06-03)](https://github.com/cyberark/conjur/releases/tag/v1.7.1)
 - [cyberark/conjur v1.7.2 (2020-06-08)](https://github.com/cyberark/conjur/releases/tag/v1.7.2)
 - [cyberark/conjur v1.7.3 (2020-06-11)](https://github.com/cyberark/conjur/releases/tag/v1.7.3)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.8.0...HEAD)
+- [cyberark/conjur v1.7.4 (2020-06-17)](https://github.com/cyberark/conjur/releases/tag/v1.7.4)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.8.1...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.0...HEAD)
 
 ### Conjur SDK
@@ -129,6 +130,16 @@ authenticator ([cyberark/conjur#1591](https://github.com/cyberark/conjur/pull/15
 - Host Factory Host creation no longer makes unecessary database queries, causing
 performance issues with large numbers of created hosts
 ([cyberark/conjur#1605](https://github.com/cyberark/conjur/issues/1605))
+
+### [cyberark/conjur v1.7.4](https://github.com/cyberark/conjur/releases/tag/v1.7.4) (2020-06-17)
+
+#### Fixed
+- The default content type for requests is now set at the beginning of the
+Rack middleware chain, so that the content type is available for
+subsequent middleware ([cyberark/conjur#1622](https://github.com/cyberark/conjur/issues/1622))
+- The default content type middleware now correctly checks for the
+absence of the Content-Type header
+([cyberark/conjur#1622](https://github.com/cyberark/conjur/issues/1622))
 
 ### [cyberark/conjur-api-java v3.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0) (2020-06-22)
 
