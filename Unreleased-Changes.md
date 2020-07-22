@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-07-21
+## Generated 2020-07-22
 
 ## Table of Contents
 
@@ -21,6 +21,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.7.2 (2020-06-08)](https://github.com/cyberark/conjur/releases/tag/v1.7.2)
 - [cyberark/conjur v1.7.3 (2020-06-11)](https://github.com/cyberark/conjur/releases/tag/v1.7.3)
 - [cyberark/conjur v1.7.4 (2020-06-17)](https://github.com/cyberark/conjur/releases/tag/v1.7.4)
+- [cyberark/conjur v1.8.0 (2020-07-10)](https://github.com/cyberark/conjur/releases/tag/v1.8.0)
+- [cyberark/conjur v1.8.1 (2020-07-14)](https://github.com/cyberark/conjur/releases/tag/v1.8.1)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.8.1...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.0...HEAD)
 
@@ -141,6 +143,43 @@ subsequent middleware ([cyberark/conjur#1622](https://github.com/cyberark/conjur
 absence of the Content-Type header
 ([cyberark/conjur#1622](https://github.com/cyberark/conjur/issues/1622))
 
+### [cyberark/conjur v1.8.0](https://github.com/cyberark/conjur/releases/tag/v1.8.0) (2020-07-10)
+
+#### Added
+- Password changes (PUT /authn/:account/password) now produce audit events with
+message ID password. [cyberark/conjur#1548](https://github.com/cyberark/conjur/issues/1548)
+- API key rotations (PUT /:authenticator/:account/api_key) now produce audit events with
+message ID api-key. [cyberark/conjur#1549](https://github.com/cyberark/conjur/issues/1549)
+- All audit events now contain the IP address of the client that initiated the
+API request (e.g. [client@43868 ip="172.24.0.5"]).
+[cyberark/conjur#1550](https://github.com/cyberark/conjur/issues/1550)
+- Print Conjur server FIPS mode status. [cyberark/conjur#1654](https://github.com/cyberark/conjur/issues/1654)
+
+#### Changed
+- Use OpenSSL 1.0.2u to support FIPS compliance.
+[cyberark/conjur#1527](https://github.com/cyberark/conjur/issues/1527)
+- Conjur can be configured to run in FIPS compliant or Non-FIPS compliant mode depending on requirements.
+FIPS Compliant mode is slightly slower then non-FIPS compliant.
+[cyberark/conjur#1527](https://github.com/cyberark/conjur/issues/1527)
+- Bump conjur-rack from 4.0.0 to 4.2.0 that consumes FIPS compliant slosilo.
+[cyberark/conjur#1527](https://github.com/cyberark/conjur/issues/1527)
+- Print login and authentication error to the log in INFO level.
+[cyberark/conjur#1377](https://github.com/cyberark/conjur/issues/1377)
+- Print proper message when user does not exist in authn or login request with
+default authenticator.
+[cyberark/conjur#1655](https://github.com/cyberark/conjur/issues/1655)
+
+#### Security
+- Updated rack to 2.2.3 to resolve CVE-2020-8184. [cyberark/conjur#1643](https://github.com/cyberark/conjur/pull/1643)
+
+### [cyberark/conjur v1.8.1](https://github.com/cyberark/conjur/releases/tag/v1.8.1) (2020-07-14)
+
+#### Fixed
+- Log the OpenSSL FIPS mode after Rails is initialized for both OSS and DAP.
+[cyberark/conjur#1684](https://github.com/cyberark/conjur/pull/1684)
+- Bump conjur-policy-parser so revoke (member) and deny (role)
+can correctly utilize relative paths. [cyberark/conjur-policy-parser#23](https://github.com/cyberark/conjur-policy-parser/pull/23)
+
 ### [cyberark/conjur-api-java v3.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0) (2020-06-22)
 
 #### Added
@@ -173,8 +212,8 @@ publishing requirements for this project.
 
 #### Changed
 - We now encode the variable id before retrieving it from Conjur v5.
-Spaces are encoded into "%20" and slashes into "%2F"
-([cyberark/conjur-puppet#72](https://github.com/cyberark/conjur-puppet/issues/72))
+Spaces are encoded into "%20" and slashes into "%2F".
+[cyberark/conjur-puppet#72](https://github.com/cyberark/conjur-puppet/issues/72)
 
 ### [cyberark/summon v0.8.2](https://github.com/cyberark/summon/releases/tag/v0.8.2) (2020-06-23)
 
