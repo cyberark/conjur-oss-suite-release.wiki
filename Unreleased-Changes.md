@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-07-28
+## Generated 2020-07-29
 
 ## Table of Contents
 
@@ -47,7 +47,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.1...HEAD)
 - [cyberark/conjur-puppet v2.0.3 (2020-05-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.3)
 - [cyberark/conjur-puppet v2.0.4 (2020-07-20)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.4)
-- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.4...HEAD)
+- [cyberark/conjur-puppet v2.0.5 (2020-07-28)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5)
+- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.5...HEAD)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
@@ -249,6 +250,22 @@ for Windows-based configuration and credential fetching.
 - Module no longer fails on the first run when using Conjur Host Factory tokens
 with Hiera.
 [cyberark/conjur-puppet#112](https://github.com/cyberark/conjur-puppet/issues/112)
+
+### [cyberark/conjur-puppet v2.0.5](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5) (2020-07-28)
+
+#### Added
+- Preliminary support for Puppet 6 with Linux agents, now including Ubuntu 18.04
+and 20.04, Debian 9 and 10, and Alpine 3.9.
+[Epic cyberark/conjur-puppet#20](https://github.com/cyberark/conjur-puppet/issues/20)
+
+#### Deprecated
+- Support for using the Conjur Puppet module with Conjur Enterprise v4 is now
+deprecated. Support will be removed in the next major release. The conjurize
+method of providing the Conjur Puppet module with its Conjur identity will
+also no longer be supported as of the next version.
+- Support for using the Conjur Puppet module with [Windows Server 2008](https://support.microsoft.com/en-us/lifecycle/search?alpha=Windows%20Server%202008)
+or [Debian 7](https://wiki.debian.org/DebianWheezy) agents, since both
+operating systems have now reached end of life.
 
 ### [cyberark/summon v0.8.2](https://github.com/cyberark/summon/releases/tag/v0.8.2) (2020-06-23)
 
