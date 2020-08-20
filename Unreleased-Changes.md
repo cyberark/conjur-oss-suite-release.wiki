@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-08-19
+## Generated 2020-08-20
 
 ## Table of Contents
 
@@ -48,7 +48,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.3 (2020-05-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.3)
 - [cyberark/conjur-puppet v2.0.4 (2020-07-20)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.4)
 - [cyberark/conjur-puppet v2.0.5 (2020-07-28)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5)
-- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.5...HEAD)
+- [cyberark/conjur-puppet v2.0.6 (2020-08-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.6)
+- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.6...HEAD)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
@@ -266,6 +267,20 @@ also no longer be supported as of the next version.
 - Support for using the Conjur Puppet module with [Windows Server 2008](https://support.microsoft.com/en-us/lifecycle/search?alpha=Windows%20Server%202008)
 or [Debian 7](https://wiki.debian.org/DebianWheezy) agents, since both
 operating systems have now reached end of life.
+
+### [cyberark/conjur-puppet v2.0.6](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.6) (2020-08-10)
+
+#### Deprecated
+- Support for using the Conjur Puppet module with Puppet v5 is now deprecated.
+Support will be removed in the next major release.
+[cyberark/conjur-puppet#180](https://github.com/cyberark/conjur-puppet/issues/180)
+- Support for configuring this module to exchange
+[host factory](https://docs.conjur.org/Latest/en/Content/Operations/Services/host_factory.html)
+tokens for Conjur host identities and API keys is now deprecated. You may still configure your
+systems to [create a host](https://docs.conjur.org/Latest/en/Content/Developer/Conjur_API_Create_Host.htm)
+using host factory, however, as long as you provide this module with the Conjur host identity
+and API key.
+[cyberark/conjur-puppet#180](https://github.com/cyberark/conjur-puppet/issues/180)
 
 ### [cyberark/summon v0.8.2](https://github.com/cyberark/summon/releases/tag/v0.8.2) (2020-06-23)
 
