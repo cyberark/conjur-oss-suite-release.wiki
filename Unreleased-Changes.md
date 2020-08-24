@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-08-23
+## Generated 2020-08-24
 
 ## Table of Contents
 
@@ -40,7 +40,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.0...HEAD)
-- [cyberark/secrets-provider-for-k8s v1.1.0 (2020-08-20)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.0)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.0.0...HEAD)
 
 ### DevOps Tools
 
@@ -210,19 +210,6 @@ variables that have spaces were not encoded correctly
 #### Added
 - Additional information was added to the pom.xml to meet Maven Central
 publishing requirements for this project.
-
-### [cyberark/secrets-provider-for-k8s v1.1.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.0) (2020-08-20)
-
-#### Added
-- Helm chart to deploy the Secrets Provider Job using Helm ([cyberark/secrets-provider-for-k8s#165](https://github.com/cyberark/secrets-provider-for-k8s/pulls/165))
-- CONTAINER_MODE support for application containers in addition to init containers ([cyberark/secrets-provider-for-k8s#179](https://github.com/cyberark/secrets-provider-for-k8s/pull/179))
-- Red Hat certified version of the secrets-provider-for-k8s image ([cyberark/secrets-provider-for-k8s#93](https://github.com/cyberark/secrets-provider-for-k8s/pull/93))
-
-#### Changed
-- The retry backoff for the Secrets Provider is now constant instead of exponential ([cyberark/secrets-provider-for-k8s#174](https://github.com/cyberark/secrets-provider-for-k8s/issues/174))
-- The secrets-provider-for-k8s now runs as a limited user in the Docker image
-instead of as root. This is considered a best security practice because it abides by the principle of least privilege
-[cyberark/secrets-provider-for-k8s#95](https://github.com/cyberark/secrets-provider-for-k8s/pull/95)
 
 ### [cyberark/conjur-puppet v2.0.3](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.3) (2020-05-10)
 
