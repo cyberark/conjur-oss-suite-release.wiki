@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-08-25
+## Generated 2020-08-26
 
 ## Table of Contents
 
@@ -49,7 +49,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.4 (2020-07-20)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.4)
 - [cyberark/conjur-puppet v2.0.5 (2020-07-28)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5)
 - [cyberark/conjur-puppet v2.0.6 (2020-08-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.6)
-- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v2.0.6...HEAD)
+- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.0.0-rc1...HEAD)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
