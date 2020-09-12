@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-11
+## Generated 2020-09-12
 
 ## Table of Contents
 
@@ -49,7 +49,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.4 (2020-07-20)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.4)
 - [cyberark/conjur-puppet v2.0.5 (2020-07-28)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5)
 - [cyberark/conjur-puppet v2.0.6 (2020-08-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.6)
-- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.0.0-rc1...HEAD)
+- [cyberark/conjur-puppet v3.0.0-rc3 (2020-09-11)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0-rc3)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
@@ -281,6 +281,13 @@ systems to [create a host](https://docs.conjur.org/Latest/en/Content/Developer/C
 using host factory, however, as long as you provide this module with the Conjur host identity
 and API key.
 [cyberark/conjur-puppet#180](https://github.com/cyberark/conjur-puppet/issues/180)
+
+### [cyberark/conjur-puppet v3.0.0-rc3](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0-rc3) (2020-09-11)
+
+#### Fixed
+- Release artifact excludes files that may be inadvertently added to the archive
+during builds.
+[cyberark/conjur-puppet#213](https://github.com/cyberark/conjur-puppet/issues/213)
 
 ### [cyberark/summon v0.8.2](https://github.com/cyberark/summon/releases/tag/v0.8.2) (2020-06-23)
 
