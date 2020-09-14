@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-13
+## Generated 2020-09-14
 
 ## Table of Contents
 
@@ -39,7 +39,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.0...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.18.1 (2020-09-13)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.0.0...HEAD)
 
 ### DevOps Tools
@@ -210,6 +210,20 @@ variables that have spaces were not encoded correctly
 #### Added
 - Additional information was added to the pom.xml to meet Maven Central
 publishing requirements for this project.
+
+### [cyberark/conjur-authn-k8s-client v0.18.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1) (2020-09-13)
+
+#### Changed
+- Wait slightly for the client certificate file to exist after login before
+raising an error.
+[cyberark/conjur-authn-k8s-client#119](https://github.com/cyberark/conjur-authn-k8s-client/issues/119)
+
+#### Fixed
+- Logs now correctly print only the Conjur identity without the policy branch prefix.
+([cyberark/conjur-authn-k8s-client#126](https://github.com/cyberark/conjur-authn-k8s-client/issues/126))
+- When authentication fails, the exponential backoff retry is correctly reset so
+that it will continue to attempt to authenticate until backoff is exhausted.
+([cyberark/conjur-authn-k8s-client#158](https://github.com/cyberark/conjur-authn-k8s-client/issues/158))
 
 ### [cyberark/conjur-puppet v2.0.3](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.3) (2020-05-10)
 
