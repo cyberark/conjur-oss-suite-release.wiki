@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-14
+## Generated 2020-09-15
 
 ## Table of Contents
 
@@ -40,6 +40,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-authn-k8s-client v0.18.1 (2020-09-13)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.1...HEAD)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.0.0...HEAD)
 
 ### DevOps Tools
@@ -54,7 +55,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.6.0...HEAD)
+- [cyberark/secretless-broker v1.7.0 (2020-09-11)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.0)
 
 ### Summon
 
@@ -302,6 +303,33 @@ and API key.
 - Release artifact excludes files that may be inadvertently added to the archive
 during builds.
 [cyberark/conjur-puppet#213](https://github.com/cyberark/conjur-puppet/issues/213)
+
+### [cyberark/secretless-broker v1.7.0](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.0) (2020-09-11)
+
+#### Added
+- Secretless and secretless-redhat containers now use Alpine 3.12 as their base
+image. [PR cyberark/secretless-broker#1296](https://github.com/cyberark/secretless-broker/pull/1296)
+- MySQL and PostgreSQL connectors support SSL host name verification with
+verify-full SSL mode. Also adds optional sslhost configuration parameter
+that is compared to the server's certificate SAN.
+[cyberark/secretless-broker#548](https://github.com/cyberark/secretless-broker/issues/548)
+- Generic HTTP connector now supports queryParam as a configurable section
+in the Secretless configuration file, under config. This allows the
+construction of a query string which can have credentials injected
+as needed.
+[cyberark/secretless-broker#1290](https://github.com/cyberark/secretless-broker/issues/1290)
+- Generic HTTP connector now supports oauth1 as a configurable section in the
+secretless configuration file, under config. This allows the construction of
+a header for an OAuth 1.0 request. The OAuth 1.0 feature currently only supports
+HMAC-SHA1, but there is an [issue](https://github.com/cyberark/secretless-broker/issues/1324)
+logged to support other hashing methods.
+[cyberark/secretless-broker#1297](https://github.com/cyberark/secretless-broker/issues/1297)
+- Many (20+) example generic connector configurations were added to the project,
+to demonstrate support for a broad set of popular APIs and to serve as an
+example for other APIs users may need to use Secretless with their apps.
+See [here](https://github.com/cyberark/secretless-broker/tree/master/examples/generic_connector_configs)
+for the full list of examples.
+[cyberark/secretless-broker#1248](https://github.com/cyberark/secretless-broker/issues/1248)
 
 ### [cyberark/summon v0.8.2](https://github.com/cyberark/summon/releases/tag/v0.8.2) (2020-06-23)
 
