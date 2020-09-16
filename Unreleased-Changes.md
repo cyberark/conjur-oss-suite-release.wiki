@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-15
+## Generated 2020-09-16
 
 ## Table of Contents
 
@@ -41,7 +41,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur-authn-k8s-client v0.18.1 (2020-09-13)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.1...HEAD)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.0.0...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.1.0 (2020-09-15)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.0)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.0...HEAD)
 
 ### DevOps Tools
 
@@ -51,6 +52,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.5 (2020-07-28)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5)
 - [cyberark/conjur-puppet v2.0.6 (2020-08-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.6)
 - [cyberark/conjur-puppet v3.0.0-rc3 (2020-09-11)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0-rc3)
+- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.0.0-rc3...HEAD)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
@@ -225,6 +227,21 @@ raising an error.
 - When authentication fails, the exponential backoff retry is correctly reset so
 that it will continue to attempt to authenticate until backoff is exhausted.
 ([cyberark/conjur-authn-k8s-client#158](https://github.com/cyberark/conjur-authn-k8s-client/issues/158))
+
+### [cyberark/secrets-provider-for-k8s v1.1.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.0) (2020-09-15)
+
+#### Added
+- Helm chart to deploy the Secrets Provider Job using Helm ([cyberark/secrets-provider-for-k8s#165](https://github.com/cyberark/secrets-provider-for-k8s/pulls/165))
+- CONTAINER_MODE support for application containers in addition to init containers ([cyberark/secrets-provider-for-k8s#179](https://github.com/cyberark/secrets-provider-for-k8s/pull/179))
+- Red Hat certified version of the secrets-provider-for-k8s image ([cyberark/secrets-provider-for-k8s#93](https://github.com/cyberark/secrets-provider-for-k8s/pull/93))
+
+#### Changed
+- Bumped the authn-k8s client version to 0.18.1
+[cyberark/conjur-authn-k8s-client#223](https://github.com/cyberark/conjur-authn-k8s-client/issues/223)
+- The retry backoff for the Secrets Provider is now constant instead of exponential ([cyberark/secrets-provider-for-k8s#174](https://github.com/cyberark/secrets-provider-for-k8s/issues/174))
+- The secrets-provider-for-k8s now runs as a limited user in the Docker image
+instead of as root. This is considered a best security practice because it abides by the principle of least privilege
+[cyberark/secrets-provider-for-k8s#95](https://github.com/cyberark/secrets-provider-for-k8s/pull/95)
 
 ### [cyberark/conjur-puppet v2.0.3](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.3) (2020-05-10)
 
