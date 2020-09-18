@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-17
+## Generated 2020-09-18
 
 ## Table of Contents
 
@@ -51,8 +51,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.4 (2020-07-20)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.4)
 - [cyberark/conjur-puppet v2.0.5 (2020-07-28)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5)
 - [cyberark/conjur-puppet v2.0.6 (2020-08-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.6)
-- [cyberark/conjur-puppet v3.0.0-rc3 (2020-09-11)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0-rc3)
-- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.0.0-rc3...HEAD)
+- [cyberark/conjur-puppet v3.0.0 (2020-09-17)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
@@ -314,12 +313,43 @@ using host factory, however, as long as you provide this module with the Conjur 
 and API key.
 [cyberark/conjur-puppet#180](https://github.com/cyberark/conjur-puppet/issues/180)
 
-### [cyberark/conjur-puppet v3.0.0-rc3](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0-rc3) (2020-09-11)
+### [cyberark/conjur-puppet v3.0.0](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0) (2020-09-17)
+
+#### Added
+- Secrets are now retrieved by the Puppet agent, instead of the server, using Puppet's
+[deferred function feature](https://puppet.com/docs/puppet/6.17/deferring_functions.html).
+This aligns with Puppet's documented best practices.
+[cyberark/conjur-puppet#13](https://github.com/cyberark/conjur-puppet/issues/13)
+- Module now follows Puppet development best practices and uses
+[PDK](https://puppet.com/docs/pdk/1.x/pdk.html) for linting, unit tests, and publishing.
+[cyberark/conjur-puppet#64](https://github.com/cyberark/conjur-puppet/issues/64)
+
+#### Changed
+- conjur::secret now must be used as a Deferred function. Method signature has
+changed as well, including providing of optional parameters as a Hash.
+[cyberark/conjur-puppet#13](https://github.com/cyberark/conjur-puppet/issues/13)
+[cyberark/conjur-puppet#184](https://github.com/cyberark/conjur-puppet/issues/184)
+- When Conjur configuration cannot be resolved on the agent, we now log a warning
+that this is potentially a result of misconfiguration.
+[cyberark/conjur-puppet#125](https://github.com/cyberark/conjur-puppet/issues/125)
+- This module now logs a warning if no certificates are parsed from the provided certificate
+string.
+[cyberark/conjur-puppet#115](https://github.com/cyberark/conjur-puppet/issues/115)
 
 #### Fixed
-- Release artifact excludes files that may be inadvertently added to the archive
-during builds.
-[cyberark/conjur-puppet#213](https://github.com/cyberark/conjur-puppet/issues/213)
+- Account names with special characters that require encoding (eg. +, , etc) are
+now properly escaped when variables are fetched from Conjur / DAP within the
+conjur::secret function.
+[cyberark/conjur-puppet#170](https://github.com/cyberark/conjur-puppet/issues/170)
+
+#### Removed
+- Support for using the Conjur Puppet module with Conjur Enterprise v4.
+[cyberark/conjur-puppet#66](https://github.com/cyberark/conjur-puppet/issues/66)
+- Support for using this module with Puppet v5.
+[cyberark/conjur-puppet#104](https://github.com/cyberark/conjur-puppet/issues/104)
+- Support for using host factory tokens, conjur class, cert_file parameter, and using
+server-side conjur class to pre-populate on-agent info.
+[cyberark/conjur-puppet#104](https://github.com/cyberark/conjur-puppet/issues/104)
 
 ### [cyberark/secretless-broker v1.7.0](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.0) (2020-09-11)
 
