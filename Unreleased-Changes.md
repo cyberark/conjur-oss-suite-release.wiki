@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-21
+## Generated 2020-09-22
 
 ## Table of Contents
 
@@ -61,7 +61,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/summon v0.8.2 (2020-06-23)](https://github.com/cyberark/summon/releases/tag/v0.8.2)
 - [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.2...HEAD)
-- [cyberark/summon-aws-secrets @HEAD](https://github.com/cyberark/summon-aws-secrets/compare/v0.3.0...HEAD)
+- [cyberark/summon-aws-secrets v0.4.0 (2020-09-11)](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.4.0)
+- [cyberark/summon-aws-secrets @HEAD](https://github.com/cyberark/summon-aws-secrets/compare/v0.4.0...HEAD)
 - [cyberark/summon-chefapi @HEAD](https://github.com/cyberark/summon-chefapi/compare/v0.1.1...HEAD)
 - [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.3...HEAD)
 - [cyberark/summon-keyring @HEAD](https://github.com/cyberark/summon-keyring/compare/v0.2.1...HEAD)
@@ -387,3 +388,16 @@ current working directory. This allows the secrets.yml file to be at any directo
 project, and it is no longer required to be in the current working directory if not specified
 with the -f flag.
 [#122](https://github.com/cyberark/summon/issues/122)
+
+### [cyberark/summon-aws-secrets v0.4.0](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.4.0) (2020-09-11)
+
+#### Changed
+- Update aws-sdk-go to v1.34.6 to enable using new environment variables that AWS supports, such as
+AWS_ROLE_ARN which is required for EKS.
+[PR cyberark/summon-aws-secrets#37](https://github.com/cyberark/summon-aws-secrets/pull/37)
+- Upgraded build/test images to use Golang 1.13 instead of 1.11.
+[cyberark/summon-aws-secrets#27](https://github.com/cyberark/summon-aws-secrets/issues/27)
+
+#### Fixed
+- Made installer script more robust to target environments.
+[cyberark/summon-aws-secrets#16](https://github.com/cyberark/summon-aws-secrets/issues/16)
