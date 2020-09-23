@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-22
+## Generated 2020-09-23
 
 ## Table of Contents
 
@@ -42,6 +42,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-authn-k8s-client v0.18.1 (2020-09-13)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.1...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.1.0 (2020-09-15)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.0)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.0...HEAD)
 
 ### DevOps Tools
 
@@ -51,6 +52,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.5 (2020-07-28)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5)
 - [cyberark/conjur-puppet v2.0.6 (2020-08-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.6)
 - [cyberark/conjur-puppet v3.0.0 (2020-09-17)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0)
+- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.0.0...HEAD)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
