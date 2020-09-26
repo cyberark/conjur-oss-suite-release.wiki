@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-25
+## Generated 2020-09-26
 
 ## Table of Contents
 
@@ -62,7 +62,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Summon
 
 - [cyberark/summon v0.8.2 (2020-06-23)](https://github.com/cyberark/summon/releases/tag/v0.8.2)
-- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.2...HEAD)
+- [cyberark/summon v0.8.3 (2020-09-25)](https://github.com/cyberark/summon/releases/tag/v0.8.3)
 - [cyberark/summon-aws-secrets v0.4.0 (2020-09-11)](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.4.0)
 - [cyberark/summon-aws-secrets @HEAD](https://github.com/cyberark/summon-aws-secrets/compare/v0.4.0...HEAD)
 - [cyberark/summon-chefapi @HEAD](https://github.com/cyberark/summon-chefapi/compare/v0.1.1...HEAD)
@@ -390,6 +390,19 @@ current working directory. This allows the secrets.yml file to be at any directo
 project, and it is no longer required to be in the current working directory if not specified
 with the -f flag.
 [#122](https://github.com/cyberark/summon/issues/122)
+
+### [cyberark/summon v0.8.3](https://github.com/cyberark/summon/releases/tag/v0.8.3) (2020-09-25)
+
+#### Added
+- Added preliminary support for building Solaris binaries.
+[cyberark/summon#173](https://github.com/cyberark/summon/issues/173)
+
+#### Fixed
+- Use of a path for a provider via --provider CLI flag or SUMMON_PROVIDER env
+variable on Windows with \ as path separators now correctly works.
+[cyberark/summon#167](https://github.com/cyberark/summon/issues/167)
+- Fixed handling of errors in the install script.
+[cyberark/summon#171](https://github.com/cyberark/summon/issues/171)
 
 ### [cyberark/summon-aws-secrets v0.4.0](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.4.0) (2020-09-11)
 
