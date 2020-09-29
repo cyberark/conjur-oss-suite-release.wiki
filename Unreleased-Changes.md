@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-09-28
+## Generated 2020-09-29
 
 ## Table of Contents
 
@@ -58,11 +58,13 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.0 (2020-09-11)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.0)
+- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.0...HEAD)
 
 ### Summon
 
 - [cyberark/summon v0.8.2 (2020-06-23)](https://github.com/cyberark/summon/releases/tag/v0.8.2)
 - [cyberark/summon v0.8.3 (2020-09-25)](https://github.com/cyberark/summon/releases/tag/v0.8.3)
+- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.3...HEAD)
 - [cyberark/summon-aws-secrets v0.4.0 (2020-09-11)](https://github.com/cyberark/summon-aws-secrets/releases/tag/v0.4.0)
 - [cyberark/summon-aws-secrets @HEAD](https://github.com/cyberark/summon-aws-secrets/compare/v0.4.0...HEAD)
 - [cyberark/summon-chefapi @HEAD](https://github.com/cyberark/summon-chefapi/compare/v0.1.1...HEAD)
