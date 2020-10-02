@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-01
+## Generated 2020-10-02
 
 ## Table of Contents
 
@@ -35,7 +35,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-java v3.0.1 (2020-06-23)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.1)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.1...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
-- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.1...HEAD)
+- [cyberark/conjur-api-ruby v5.3.2 (2018-09-24)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.2)
+- [cyberark/conjur-api-ruby v5.3.3 (2020-08-18)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.3)
 
 ### Platform Integrations
 
@@ -217,6 +218,19 @@ variables that have spaces were not encoded correctly
 - Additional information was added to the pom.xml to meet Maven Central
 publishing requirements for this project.
 
+### [cyberark/conjur-api-ruby v5.3.2](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.2) (2018-09-24)
+
+#### Added
+- Add Conjur::API.authenticator_list, Conjur::API.authenticator_enable, and
+`Conjur::API.authenticator_disable to inspect and manage authenticator status.
+
+### [cyberark/conjur-api-ruby v5.3.3](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.3) (2020-08-18)
+
+#### Changed
+- Release process is updated to ensure that the published Ruby Gem matches a tag in this repository,
+so that consumers of this gem can always reference the correct source code included in any given version.
+[cyberark/conjur-api-ruby](https://github.com/cyberark/conjur-api-ruby/issues/173)
+
 ### [cyberark/conjur-authn-k8s-client v0.18.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1) (2020-09-13)
 
 #### Changed
@@ -226,10 +240,10 @@ raising an error.
 
 #### Fixed
 - Logs now correctly print only the Conjur identity without the policy branch prefix.
-([cyberark/conjur-authn-k8s-client#126](https://github.com/cyberark/conjur-authn-k8s-client/issues/126))
+[cyberark/conjur-authn-k8s-client#126](https://github.com/cyberark/conjur-authn-k8s-client/issues/126)
 - When authentication fails, the exponential backoff retry is correctly reset so
 that it will continue to attempt to authenticate until backoff is exhausted.
-([cyberark/conjur-authn-k8s-client#158](https://github.com/cyberark/conjur-authn-k8s-client/issues/158))
+[cyberark/conjur-authn-k8s-client#158](https://github.com/cyberark/conjur-authn-k8s-client/issues/158)
 
 ### [cyberark/secrets-provider-for-k8s v1.1.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.0) (2020-09-15)
 
