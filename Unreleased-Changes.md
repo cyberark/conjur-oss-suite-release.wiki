@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-08
+## Generated 2020-10-09
 
 ## Table of Contents
 
@@ -41,7 +41,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-authn-k8s-client v0.18.1 (2020-09-13)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.18.1...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.19.0 (2020-10-08)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.0)
 - [cyberark/secrets-provider-for-k8s v1.1.0 (2020-09-15)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.0)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.0...HEAD)
 
@@ -244,6 +244,24 @@ raising an error.
 - When authentication fails, the exponential backoff retry is correctly reset so
 that it will continue to attempt to authenticate until backoff is exhausted.
 [cyberark/conjur-authn-k8s-client#158](https://github.com/cyberark/conjur-authn-k8s-client/issues/158)
+
+### [cyberark/conjur-authn-k8s-client v0.19.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.0) (2020-10-08)
+
+#### Added
+- Users can set the DEBUG environment variable to run the client in debug mode and view more log messages.
+[cyberark/conjur-authn-k8s-client#134](https://github.com/cyberark/conjur-authn-k8s-client/issues/134)
+- Errors in the certificate injection process on login are now printed to the client logs.
+[cyberark/conjur-authn-k8s-client#/170](https://github.com/cyberark/conjur-authn-k8s-client/issues/170)
+
+#### Changed
+- Detailed logs moved from Info to Debug log level to decrease verbosity of log messages.
+[cyberark/conjur-authn-k8s-client#134](https://github.com/cyberark/conjur-authn-k8s-client/issues/134)
+- Log level suffix was removed from log identifiers (e.g. CAKC001**E** -> CAKC001). To
+avoid conflicts, some log identifiers had to be changed. See [log_messages.go](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/pkg/log/log_messages.go)
+for updated log identifiers.
+[cyberark/conjur-authn-k8s-client#134](https://github.com/cyberark/conjur-authn-k8s-client/issues/134)
+- Log messages now show microseconds, for clarity and easier troubleshooting.
+[cyberark/conjur-authn-k8s-client#164](https://github.com/cyberark/conjur-authn-k8s-client/issues/164)
 
 ### [cyberark/secrets-provider-for-k8s v1.1.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.0) (2020-09-15)
 
