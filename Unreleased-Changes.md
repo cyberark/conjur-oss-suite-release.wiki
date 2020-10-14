@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-13
+## Generated 2020-10-14
 
 ## Table of Contents
 
@@ -53,7 +53,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-puppet v2.0.5 (2020-07-28)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.5)
 - [cyberark/conjur-puppet v2.0.6 (2020-08-10)](https://github.com/cyberark/conjur-puppet/releases/tag/v2.0.6)
 - [cyberark/conjur-puppet v3.0.0 (2020-09-17)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.0.0)
-- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.0.0...HEAD)
+- [cyberark/conjur-puppet v3.1.0 (2020-10-08)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.0)
+- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
 ### Secretless Broker
@@ -386,6 +387,23 @@ conjur::secret function.
 - Support for using host factory tokens, conjur class, cert_file parameter, and using
 server-side conjur class to pre-populate on-agent info.
 [cyberark/conjur-puppet#104](https://github.com/cyberark/conjur-puppet/issues/104)
+
+### [cyberark/conjur-puppet v3.1.0](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.0) (2020-10-08)
+
+#### Added
+- Module now fully supports the use of cert_file parameter, which accepts the path to the PEM-encoded
+x509 CA certificate chain for Conjur. Users can supply the module with certificate path in cert_file OR
+with certificate contents in ssl_certificate.
+[cyberark/conjur-puppet#105](https://github.com/cyberark/conjur-puppet/issues/105)
+
+#### Changed
+- Conjur server errors now have better descriptions.
+[cyberark/conjur-puppet#241](https://github.com/cyberark/conjur-puppet/issues/241)
+- If authn_api_key is not wrapped in Sensitive class, we now raise a descriptive
+error as to why we cannot proceed.
+[cyberark/conjur-puppet#232](https://github.com/cyberark/conjur-puppet/issues/232)
+- Warnings are now logged whenever this module attempts to use a non-HTTPS endpoint.
+[cyberark/conjur-puppet#144](https://github.com/cyberark/conjur-puppet/issues/144)
 
 ### [cyberark/secretless-broker v1.7.0](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.0) (2020-09-11)
 
