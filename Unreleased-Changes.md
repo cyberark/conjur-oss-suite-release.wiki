@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-16
+## Generated 2020-10-17
 
 ## Table of Contents
 
@@ -23,7 +23,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.7.4 (2020-06-17)](https://github.com/cyberark/conjur/releases/tag/v1.7.4)
 - [cyberark/conjur v1.8.0 (2020-07-10)](https://github.com/cyberark/conjur/releases/tag/v1.8.0)
 - [cyberark/conjur v1.8.1 (2020-07-14)](https://github.com/cyberark/conjur/releases/tag/v1.8.1)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.8.1...HEAD)
+- [cyberark/conjur v1.9.0 (2020-08-31)](https://github.com/cyberark/conjur/releases/tag/v1.9.0)
+- [cyberark/conjur v1.10.0 (2020-10-16)](https://github.com/cyberark/conjur/releases/tag/v1.10.0)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.0...HEAD)
 
 ### Conjur SDK
@@ -190,6 +191,65 @@ default authenticator.
 [cyberark/conjur#1684](https://github.com/cyberark/conjur/pull/1684)
 - Bump conjur-policy-parser so revoke (member) and deny (role)
 can correctly utilize relative paths. [cyberark/conjur-policy-parser#23](https://github.com/cyberark/conjur-policy-parser/pull/23)
+
+### [cyberark/conjur v1.9.0](https://github.com/cyberark/conjur/releases/tag/v1.9.0) (2020-08-31)
+
+#### Added
+- Hosts can authenticate from Google Compute Engines (GCE) using a GCE instance
+identity token. See [design](design/authenticators/authn_gcp/authn_gcp_solution_design.md)
+for details ([cyberark/conjur#1711](https://github.com/cyberark/conjur/issues/1711)).
+- New /whoami API endpoint for improved supportability and debugging for access
+tokens and client IP address determination. [cyberark/conjur#1697](https://github.com/cyberark/conjur/issues/1697)
+- TRUSTED_PROXIES is validated at Conjur startup to ensure that it contains
+valid IP addresses and/or address ranges in CIDR notation.
+[cyberark/conjur#1727](https://github.com/cyberark/conjur/issues/1727)
+- The /authenticate endpoint now returns a text/plain base64 encoded access token
+if the Accept-Encoding request header includes base64.
+[cyberark/conjur#151](https://github.com/cyberark/conjur/issues/151)
+
+#### Changed
+- The Conjur server request logs now records the same IP address used by audit
+logs and network authentication filters with the restricted_to attribute.
+[cyberark/conjur#1719](https://github.com/cyberark/conjur/issues/1719)
+- Conjur now only trusts 127.0.0.1 to send the X-Forwarded-For header by
+default. Additional trusted IP addresses may be added with the TRUSTED_PROXIES
+environment variable. [cyberark/conjur#1725](https://github.com/cyberark/conjur/issues/1725)
+- Invalid CIDR notation in restricted_to now returns a policy validation
+error, rather than an internal server error.
+[cyberark/conjur#1763](https://github.com/cyberark/conjur/issues/1763)
+
+#### Fixed
+- The TRUSTED_PROXIES environment variable now works correctly again after the
+Rails 5 upgrade. This is to indicate trusted proxy IP addresses when using the
+X-Forwarded-For HTTP header to identity the true client IP address of a request.
+[cyberark/conjur#1689](https://github.com/cyberark/conjur/issues/1689)
+- A new database migration step updates the fingerprints in slosilo. The FIPS compliance
+update in v1.8.0 caused the previous fingerprints to be invalid.
+[cyberark/conjur#1584](https://github.com/cyberark/conjur/issues/1584)
+
+#### Security
+- Replaces string comparison with Secure Compare to prevent timing attacks against
+the API authentication endpoint. [Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-c7x2-6g4j-327p)
+- Roles can no longer rotate their own API key using only an access token.
+[Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-qhjf-g9gm-64jq)
+
+### [cyberark/conjur v1.10.0](https://github.com/cyberark/conjur/releases/tag/v1.10.0) (2020-10-16)
+
+#### Added
+- [Documentation](./UPGRADING.md) explaining how to upgrade a Conjur server deployed in a
+Docker Compose environment. [cyberark/conjur#1528](https://github.com/cyberark/conjur/issues/1528), [cyberark/conjur#1584](https://github.com/cyberark/conjur/issues/1584)
+- When Conjur starts, we now convert blank environment variables to nil. This ensures we treat empty environment values as
+if the environment variable is not present, rather than attempting to use the empty string value. [cyberark/conjur#1841](https://github.com/cyberark/conjur/issues/1841)
+
+#### Changed
+- The "inject_client_cert" request now returns 202 Accepted instead of 200 OK to
+indicate that the cert injection has started but not necessarily completed.
+[cyberark/conjur#1848](https://github.com/cyberark/conjur/issues/1848)
+
+#### Fixed
+- Conjur now verifies that Kubernetes Authenticator variables exist and have value before retrieving them so that a
+proper error will be raised if they aren't.
+[cyberark/conjur#1315](https://github.com/cyberark/conjur/issues/1315)
 
 ### [cyberark/conjur-api-java v3.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0) (2020-06-22)
 
