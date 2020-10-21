@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-20
+## Generated 2020-10-21
 
 ## Table of Contents
 
@@ -210,6 +210,9 @@ if the Accept-Encoding request header includes base64.
 [cyberark/conjur#151](https://github.com/cyberark/conjur/issues/151)
 
 #### Changed
+- The "inject_client_cert" request now returns 202 Accepted instead of 200 OK to
+indicate that the cert injection has started but not necessarily completed.
+[cyberark/conjur#1848](https://github.com/cyberark/conjur/issues/1848)
 - The Conjur server request logs now records the same IP address used by audit
 logs and network authentication filters with the restricted_to attribute.
 [cyberark/conjur#1719](https://github.com/cyberark/conjur/issues/1719)
@@ -256,7 +259,8 @@ proper error will be raised if they aren't.
 ### [cyberark/conjur-api-java v3.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0) (2020-06-22)
 
 #### Added
-- Implemented [#74](https://github.com/cyberark/conjur-api-java/issues/74)
+- Enabled setting custom SSLContext for TLS connection to Conjur server.
+[cyberark/conjur-api-java#74](https://github.com/cyberark/conjur-api-java/issues/74)
 - Updated code to enable adding custom javax.net.ssl.SSLContext to Conjur which
 enables us to set up a trust between application and Conjur server from Java
 code
