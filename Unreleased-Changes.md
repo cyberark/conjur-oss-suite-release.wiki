@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-23
+## Generated 2020-10-24
 
 ## Table of Contents
 
@@ -63,7 +63,8 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.0 (2020-09-11)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.0)
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.0...HEAD)
+- [cyberark/secretless-broker v1.7.1 (2020-10-20)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.1)
+- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.1...HEAD)
 
 ### Summon
 
@@ -235,8 +236,8 @@ update in v1.8.0 caused the previous fingerprints to be invalid.
 #### Security
 - Replaces string comparison with Secure Compare to prevent timing attacks against
 the API authentication endpoint. [Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-c7x2-6g4j-327p)
-- Roles can no longer rotate their own API key using only an access token.
-[Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-qhjf-g9gm-64jq)
+- Roles must use basic authentication to rotate their own API key, and can no longer
+rotate their API key using only an access token. [Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-qhjf-g9gm-64jq)
 
 ### [cyberark/conjur v1.10.0](https://github.com/cyberark/conjur/releases/tag/v1.10.0) (2020-10-16)
 
@@ -497,6 +498,21 @@ example for other APIs users may need to use Secretless with their apps.
 See [here](https://github.com/cyberark/secretless-broker/tree/master/examples/generic_connector_configs)
 for the full list of examples.
 [cyberark/secretless-broker#1248](https://github.com/cyberark/secretless-broker/issues/1248)
+
+### [cyberark/secretless-broker v1.7.1](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.1) (2020-10-20)
+
+#### Added
+- The vault provider now supports loading secrets from the KV Version 2 secret
+engine. Reference a secret in Vault using the right path and a field
+navigation in the Secretless configuration.
+[cyberark/secretless-broker#1331](https://github.com/cyberark/secretless-broker/issues/1331)
+
+#### Changed
+- Update k8s authenticator client version to
+[0.19.0](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/CHANGELOG.md#0190---2020-10-08),
+which adds some fixes around cert injection failure (see also changes in
+[0.18.1](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/CHANGELOG.md#0181---2020-09-13)).
+[cyberark/secretless-broker#1352](https://github.com/cyberark/secretless-broker/pull/1352)
 
 ### [cyberark/summon v0.8.2](https://github.com/cyberark/summon/releases/tag/v0.8.2) (2020-06-23)
 
