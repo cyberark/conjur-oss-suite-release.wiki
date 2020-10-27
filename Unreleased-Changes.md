@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-26
+## Generated 2020-10-27
 
 ## Table of Contents
 
@@ -22,7 +22,6 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.7.3 (2020-06-11)](https://github.com/cyberark/conjur/releases/tag/v1.7.3)
 - [cyberark/conjur v1.7.4 (2020-06-17)](https://github.com/cyberark/conjur/releases/tag/v1.7.4)
 - [cyberark/conjur v1.8.0 (2020-07-10)](https://github.com/cyberark/conjur/releases/tag/v1.8.0)
-- [cyberark/conjur v1.8.1 (2020-07-14)](https://github.com/cyberark/conjur/releases/tag/v1.8.1)
 - [cyberark/conjur v1.9.0 (2020-08-31)](https://github.com/cyberark/conjur/releases/tag/v1.9.0)
 - [cyberark/conjur v1.10.0 (2020-10-16)](https://github.com/cyberark/conjur/releases/tag/v1.10.0)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.10.0...HEAD)
@@ -186,14 +185,6 @@ default authenticator.
 
 #### Security
 - Updated rack to 2.2.3 to resolve CVE-2020-8184. [cyberark/conjur#1643](https://github.com/cyberark/conjur/pull/1643)
-
-### [cyberark/conjur v1.8.1](https://github.com/cyberark/conjur/releases/tag/v1.8.1) (2020-07-14)
-
-#### Fixed
-- Log the OpenSSL FIPS mode after Rails is initialized for both OSS and DAP.
-[cyberark/conjur#1684](https://github.com/cyberark/conjur/pull/1684)
-- Bump conjur-policy-parser so revoke (member) and deny (role)
-can correctly utilize relative paths. [cyberark/conjur-policy-parser#23](https://github.com/cyberark/conjur-policy-parser/pull/23)
 
 ### [cyberark/conjur v1.9.0](https://github.com/cyberark/conjur/releases/tag/v1.9.0) (2020-08-31)
 
