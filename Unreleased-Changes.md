@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-28
+## Generated 2020-10-29
 
 ## Table of Contents
 
@@ -34,10 +34,12 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.0...HEAD)
 - [cyberark/conjur-api-java v3.0.0 (2020-06-22)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0)
 - [cyberark/conjur-api-java v3.0.1 (2020-06-23)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.1)
-- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.1...HEAD)
+- [cyberark/conjur-api-java v3.0.2 (2020-10-28)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.2)
+- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
 - [cyberark/conjur-api-ruby v5.3.2 (2018-09-24)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.2)
 - [cyberark/conjur-api-ruby v5.3.3 (2020-08-18)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.3)
+- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.3...HEAD)
 
 ### Platform Integrations
 
@@ -251,31 +253,33 @@ proper error will be raised if they aren't.
 ### [cyberark/conjur-api-java v3.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0) (2020-06-22)
 
 #### Added
-- Enabled setting custom SSLContext for TLS connection to Conjur server.
+- Enabled setting custom javax.net.ssl.SSLContext for TLS connection to Conjur server,
+which enables users to set up trust between the app and Conjur directly from the Java code.
 [cyberark/conjur-api-java#74](https://github.com/cyberark/conjur-api-java/issues/74)
-- Updated code to enable adding custom javax.net.ssl.SSLContext to Conjur which
-enables us to set up a trust between application and Conjur server from Java
-code
-- README has been updated with example SSLContext setup and it's use in Conjur
-class constructors
 - Introduced [upgrade instructions](https://github.com/cyberark/conjur-api-java/UPGRADING.md) to provide instructions for
 upgrading to 3.0.0, or make use of published artifacts. These can be found in
-UPGRADING.md. ([cyberark/conjur-api-java#77](https://github.com/cyberark/conjur-api-java/issues/77))
+UPGRADING.md. [cyberark/conjur-api-java#77](https://github.com/cyberark/conjur-api-java/issues/77)
 
 #### Changed
-- Revised package references from net.conjur.api to com.cyberark.conjur.api
-([cyberark/conjur-api-java#6](https://github.com/cyberark/conjur-api-java/issues/6))
+- Package renamed from net.conjur.api to com.cyberark.conjur.api.
+[cyberark/conjur-api-java#6](https://github.com/cyberark/conjur-api-java/issues/6)
 
 #### Fixed
 - Encode spaces to "%20" instead of "+". This encoding fixes an issue where Conjur
-variables that have spaces were not encoded correctly
-([https://github.com/cyberark/conjur-api-java#78](https://github.com/cyberark/conjur-api-java/issues/78))
+variables that have spaces were not encoded correctly.
+[https://github.com/cyberark/conjur-api-java#78](https://github.com/cyberark/conjur-api-java/issues/78)
 
 ### [cyberark/conjur-api-java v3.0.1](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.1) (2020-06-23)
 
 #### Added
 - Additional information was added to the pom.xml to meet Maven Central
-publishing requirements for this project.
+publishing requirements for this project. [PR cyberark/conjur-api-java#87](https://github.com/cyberark/conjur-api-java/pull/87)
+
+### [cyberark/conjur-api-java v3.0.2](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.2) (2020-10-28)
+
+#### Fixed
+- Multiple unused transitive dependencies, such as exec-maven-plugin, were removed.
+[cyberark/conjur-api-java#93](https://github.com/cyberark/conjur-api-java/issues/93)
 
 ### [cyberark/conjur-api-ruby v5.3.2](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.2) (2018-09-24)
 
@@ -288,7 +292,7 @@ publishing requirements for this project.
 #### Changed
 - Release process is updated to ensure that the published Ruby Gem matches a tag in this repository,
 so that consumers of this gem can always reference the correct source code included in any given version.
-[cyberark/conjur-api-ruby](https://github.com/cyberark/conjur-api-ruby/issues/173)
+[cyberark/conjur-api-ruby#173](https://github.com/cyberark/conjur-api-ruby/issues/173)
 
 ### [cyberark/conjur-authn-k8s-client v0.18.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1) (2020-09-13)
 
