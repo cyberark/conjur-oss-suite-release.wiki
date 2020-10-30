@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-29
+## Generated 2020-10-30
 
 ## Table of Contents
 
@@ -39,7 +39,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
 - [cyberark/conjur-api-ruby v5.3.2 (2018-09-24)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.2)
 - [cyberark/conjur-api-ruby v5.3.3 (2020-08-18)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.3)
-- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.3...HEAD)
+- [cyberark/conjur-api-ruby v5.3.4 (2020-10-29)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.4)
 
 ### Platform Integrations
 
@@ -293,6 +293,17 @@ publishing requirements for this project. [PR cyberark/conjur-api-java#87](https
 - Release process is updated to ensure that the published Ruby Gem matches a tag in this repository,
 so that consumers of this gem can always reference the correct source code included in any given version.
 [cyberark/conjur-api-ruby#173](https://github.com/cyberark/conjur-api-ruby/issues/173)
+
+### [cyberark/conjur-api-ruby v5.3.4](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.4) (2020-10-29)
+
+#### Changed
+- When rotating the currently logged in user's/host's API key, we now explictily
+prevent use of resource(<own_id>).rotate_api_key for that action as the
+Conjur::API.rotate_api_key should be used instead for that. This change is a
+downstream enforcement of the stricter key rotation requirements on the server
+covered by [this](https://github.com/cyberark/conjur/security/advisories/GHSA-qhjf-g9gm-64jq)
+security bulletin.
+[cyberark/conjur-api-ruby#181](https://github.com/cyberark/conjur-api-ruby/issues/181)
 
 ### [cyberark/conjur-authn-k8s-client v0.18.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.18.1) (2020-09-13)
 
