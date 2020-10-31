@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-10-30
+## Generated 2020-10-31
 
 ## Table of Contents
 
@@ -40,6 +40,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-ruby v5.3.2 (2018-09-24)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.2)
 - [cyberark/conjur-api-ruby v5.3.3 (2020-08-18)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.3)
 - [cyberark/conjur-api-ruby v5.3.4 (2020-10-29)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.4)
+- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.4...HEAD)
 
 ### Platform Integrations
 
