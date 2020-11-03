@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-11-02
+## Generated 2020-11-03
 
 ## Table of Contents
 
@@ -25,7 +25,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.9.0 (2020-08-31)](https://github.com/cyberark/conjur/releases/tag/v1.9.0)
 - [cyberark/conjur v1.10.0 (2020-10-16)](https://github.com/cyberark/conjur/releases/tag/v1.10.0)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.10.0...HEAD)
-- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.0...HEAD)
+- [cyberark/conjur-oss-helm-chart v2.0.1 (2020-10-30)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.1)
 
 ### Conjur SDK
 
@@ -250,6 +250,26 @@ indicate that the cert injection has started but not necessarily completed.
 - Conjur now verifies that Kubernetes Authenticator variables exist and have value before retrieving them so that a
 proper error will be raised if they aren't.
 [cyberark/conjur#1315](https://github.com/cyberark/conjur/issues/1315)
+
+### [cyberark/conjur-oss-helm-chart v2.0.1](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.1) (2020-10-30)
+
+#### Added
+- CONJUR_LOG_LEVEL for the Conjur container can now be configured by setting the
+logLevel value, or updated using helm upgrade [cyberark/conjur-oss-helm-chart#77](https://github.com/cyberark/conjur-oss-helm-chart/issues/77)
+
+#### Changed
+- account now accepts two values, account.create, a boolean, and account.name, a string.
+These values allow you to configure the creation of a Conjur account on container startup, and
+the name of the account. [cyberark/conjur-oss-helm-chart#77](https://github.com/cyberark/conjur-oss-helm-chart/issues/78)
+
+#### Deprecated
+- rbac.createClusterRole        (defaulting to true)
+- rbac.createClusterRoleBinding (defaulting to false)
+and the use of RoleBindings will be recommended over using
+ClusterRoleBinding.
+- rbac.createClusterRoleBinding (defaulting to false)
+and the use of RoleBindings will be recommended over using
+ClusterRoleBinding.
 
 ### [cyberark/conjur-api-java v3.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0) (2020-06-22)
 
