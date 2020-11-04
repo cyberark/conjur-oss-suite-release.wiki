@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-11-03
+## Generated 2020-11-04
 
 ## Table of Contents
 
@@ -26,6 +26,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.10.0 (2020-10-16)](https://github.com/cyberark/conjur/releases/tag/v1.10.0)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.10.0...HEAD)
 - [cyberark/conjur-oss-helm-chart v2.0.1 (2020-10-30)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.1)
+- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.1...HEAD)
 
 ### Conjur SDK
 
@@ -263,23 +264,26 @@ These values allow you to configure the creation of a Conjur account on containe
 the name of the account. [cyberark/conjur-oss-helm-chart#77](https://github.com/cyberark/conjur-oss-helm-chart/issues/78)
 
 #### Deprecated
-- rbac.createClusterRole        (defaulting to true)
-- rbac.createClusterRoleBinding (defaulting to false)
-and the use of RoleBindings will be recommended over using
-ClusterRoleBinding.
-- rbac.createClusterRoleBinding (defaulting to false)
-and the use of RoleBindings will be recommended over using
-ClusterRoleBinding.
+- The rbac.create chart value is now deprecated. This value will be replaced in the next major
+release with two separate settings: rbac.createClusterRole (defaulting to true) and
+rbac.createClusterRoleBinding (defaulting to false). Though ClusterRole creation will continue
+to be supported, we recommend users migrate to using RoleBindings at application deploy time
+rather than relying on overprivileged ClusterRoleBindings.
 
 ### [cyberark/conjur-api-java v3.0.0](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.0) (2020-06-22)
 
 #### Added
+- The conjur-api-java is now available through Maven Central without needing to be
+built locally. Please see our [README.md](./README.md#using-maven-releases) for more
+information on how you can use our latest Maven releases in your project! Alternatively,
+check out [UPGRADING.md](./UPGRADING.md) to find out how to upgrade to 3.0.0
+through maven central. [cyberark/conjur-api-java#6](https://github.com/cyberark/conjur-api-java/issues/6)
 - Enabled setting custom javax.net.ssl.SSLContext for TLS connection to Conjur server,
 which enables users to set up trust between the app and Conjur directly from the Java code.
 [cyberark/conjur-api-java#74](https://github.com/cyberark/conjur-api-java/issues/74)
-- Introduced [upgrade instructions](https://github.com/cyberark/conjur-api-java/UPGRADING.md) to provide instructions for
-upgrading to 3.0.0, or make use of published artifacts. These can be found in
-UPGRADING.md. [cyberark/conjur-api-java#77](https://github.com/cyberark/conjur-api-java/issues/77)
+- Introduced [upgrade instructions](https://github.com/cyberark/conjur-api-java/UPGRADING.md)
+to provide instructions for upgrading to 3.0.0, or make use of published artifacts. These can be
+found in UPGRADING.md. [cyberark/conjur-api-java#77](https://github.com/cyberark/conjur-api-java/issues/77)
 
 #### Changed
 - Package renamed from net.conjur.api to com.cyberark.conjur.api.
@@ -288,19 +292,22 @@ UPGRADING.md. [cyberark/conjur-api-java#77](https://github.com/cyberark/conjur-a
 #### Fixed
 - Encode spaces to "%20" instead of "+". This encoding fixes an issue where Conjur
 variables that have spaces were not encoded correctly.
-[https://github.com/cyberark/conjur-api-java#78](https://github.com/cyberark/conjur-api-java/issues/78)
+[cyberark/conjur-api-java#78](https://github.com/cyberark/conjur-api-java/issues/78)
 
 ### [cyberark/conjur-api-java v3.0.1](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.1) (2020-06-23)
 
-#### Added
-- Additional information was added to the pom.xml to meet Maven Central
-publishing requirements for this project. [PR cyberark/conjur-api-java#87](https://github.com/cyberark/conjur-api-java/pull/87)
+#### Fixed
+- A minor syntax issue in the pom.xml did not meet the requirements for Maven Central
+publishing, preventing 3.0.0 from being released on Maven Central. This requirement
+has been added, and all versions from 3.0.1 onward will be released on Maven Central.
+[PR cyberark/conjur-api-java#86](https://github.com/cyberark/conjur-api-java/pull/86)
 
 ### [cyberark/conjur-api-java v3.0.2](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.2) (2020-10-28)
 
 #### Fixed
 - Multiple unused transitive dependencies, such as exec-maven-plugin, were removed.
-[cyberark/conjur-api-java#93](https://github.com/cyberark/conjur-api-java/issues/93)
+These could cause issues with downstream projects that had the conjur-api-java as
+a dependency [cyberark/conjur-api-java#93](https://github.com/cyberark/conjur-api-java/issues/93)
 
 ### [cyberark/conjur-api-ruby v5.3.2](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.2) (2018-09-24)
 
