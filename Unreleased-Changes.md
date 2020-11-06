@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-11-05
+## Generated 2020-11-06
 
 ## Table of Contents
 
@@ -23,7 +23,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.0.0...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.0...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
-- [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.0.5...HEAD)
+- [cyberark/conjur-api-python3 v0.1.1 (2020-11-05)](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.1.1)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.4...HEAD)
 
 ### Platform Integrations
@@ -52,6 +52,15 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-api-python3 v0.1.1](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.1.1) (2020-11-05)
+
+#### Added
+- Method whoamiis now availabe in both CLI and API (requires Conjur v1.9+).
+[cyberark/conjur-api-python3#68](https://github.com/cyberark/conjur-api-python3/pull/68)
+
+#### Changed
+- Removed references to enum.auto to support Python3.5 [#43](https://github.com/cyberark/conjur-api-python3/issues/43).
 
 ### [cyberark/conjur-authn-k8s-client v0.19.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.0) (2020-10-08)
 
