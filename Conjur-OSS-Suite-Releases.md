@@ -1,6 +1,25 @@
 ## Conjur OSS Suite Releases
 
-This page is used for tracking Conjur OSS Suite Releases, both upcoming and past. 
+This page is used for tracking Conjur OSS Suite Releases, both upcoming and past.
+
+In general, each release requires the following high-level steps:
+1. Begin to prep the release by reviewing releases since the last release, drafting an updated suite.yml file, reviewing unreleased changes, and creating a list of new tags needed / preparing any downstream fixes.
+1. Create any releases needed for this version based on the list created in step (1).
+1. Prepare summary "What's new" text for this version.
+1. Tag version and hand off to technical writers (TWs).
+1. Publish the release.
+
+We're aiming to:
+- Kick off step (1) mid-month
+- Complete step (4) by the beginning of the month, and
+- Release (step (5)) by the first week of each month.
+
+### Next planned release
+
+The rough dates for our next planned release are:
+- Kick off by November 13, 2020.
+- Hand off to TWs by December 4, 2020.
+- Release by December 7, 2020.
 
 ### Releases
 - [[v1.10.0+suite.1|v1.10.0-suite.1]]
