@@ -17,7 +17,7 @@ We're aiming to:
 ### Next planned release
 
 The rough dates for our next planned release are:
-- Kick off by November 13, 2020.
+- Kick off by November 24, 2020.
 - Hand off to TWs by December 4, 2020.
 - Release by December 7, 2020.
 
