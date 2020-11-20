@@ -22,6 +22,7 @@ The rough dates for our next planned release are:
 - Release by December 7, 2020.
 
 ### Releases
+- [[v1.11.1+suite.1|v1.11.1-suite.1]]
 - [[v1.10.0+suite.1|v1.10.0-suite.1]]
 
 ### Adding a new release
