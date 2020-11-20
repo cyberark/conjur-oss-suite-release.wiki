@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-11-19
+## Generated 2020-11-20
 
 ## Table of Contents
 
@@ -14,7 +14,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.10.0...HEAD)
+- [cyberark/conjur v1.11.0 (2020-11-06)](https://github.com/cyberark/conjur/releases/tag/v1.11.0)
+- [cyberark/conjur v1.11.1 (2020-11-19)](https://github.com/cyberark/conjur/releases/tag/v1.11.1)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.1...HEAD)
 
 ### Conjur SDK
@@ -53,6 +54,36 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.11.0](https://github.com/cyberark/conjur/releases/tag/v1.11.0) (2020-11-06)
+
+#### Added
+- GCP authenticator (authn-gcp) supports authenticating from Google Cloud Function (GCF)
+using a GCE instance identity token. See [design](design/authenticators/authn_gcp/authn_gcp_solution_design.md)
+for details. [cyberark/conjur#1804](https://github.com/cyberark/conjur/issues/1804)
+
+#### Changed
+- Conjur now raises an ExecCommandError error instead of a CertInstallationError
+error in case it failed to install the client certificate during authn-k8s.
+[cyberark/conjur#1860](https://github.com/cyberark/conjur/issues/1860)
+
+#### Fixed
+- Conjur now raises an Unauthorized error when a user attempts to rotate the API key of a
+nonexistent role. Previously, the operation would result in a successful rotation of the
+existing user's API key, with no indication that the target of the operation had changed.
+[cybeark/conjur#1914](https://github.com/cyberark/conjur/issues/1914)
+
+#### Security
+- Bumped Ruby version from 2.5.1 to 2.5.8 to address
+[CVE-2020-10663](https://nvd.nist.gov/vuln/detail/CVE-2020-10663).
+[cyberark/conjur#1906](https://github.com/cyberark/conjur/pull/1906)
+
+### [cyberark/conjur v1.11.1](https://github.com/cyberark/conjur/releases/tag/v1.11.1) (2020-11-19)
+
+#### Added
+- UBI-based Conjur image to support Conjur server running on OpenShift. Image
+will be published to RedHat Container Registry.
+[cyberark/conjur#1883](https://github.com/cyberark/conjur/issues/1883)
 
 ### [cyberark/conjur-api-python3 v0.1.1](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.1.1) (2020-11-05)
 
