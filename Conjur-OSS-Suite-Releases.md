@@ -16,7 +16,7 @@ We're aiming to:
 
 ### Next planned release
 
-The next played release is Dec 2020.  The target dates are as follows:
+The next planned release is Dec 2020.  The target dates are as follows:
 - Kick off by November 24, 2020.
 - Hand off to Technical Writers by December 4, 2020.
 - Release by December 7, 2020.
