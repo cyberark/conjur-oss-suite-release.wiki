@@ -1,6 +1,8 @@
 # Release {VERSION}
 
-## Release checklist
+## Release Checklist
+
+### Prepare New Release
 
 - [ ] Check the [Jenkins dashboard](https://jenkins.conjur.net/view/OSS%20Suite%20Components/) to ensure
       builds are green.
@@ -32,11 +34,19 @@
      ```
 
      PR link: [cyberark/conjur-oss-suite-release#{PR_NO}](https://github.com/cyberark/conjur-oss-suite-release/issues/{PR_NO}
+
+### Definition of Done & Release Notes
+
+- [ ] Conjur product owner reviews and approves the PR.  All changes are:
+   - [ ] Complete and usable by users
+   - [ ] Documented
 - [ ] Conjur product manager reviews the PR and adds "What's new" text in a comment.
 - [ ] PR is updated to include "What's new" text.
 - [ ] Conjur maintainer reviews and approves the PR, ensuring the PR checklist is complete for a release.
-- [ ] Conjur product owner reviews and approves the PR.
 - [ ] Conjur maintainer merges the PR and [creates a tag](https://github.com/cyberark/community/blob/master/Conjur/CONTRIBUTING.md#tagging).
 - [ ] Conjur maintainer copies the HTML release notes from the draft release to the docs issue.
+
+### Finalize Release
+
 - [ ] Technical writers publish the release notes.
 - [ ] Conjur maintainer publishes the draft GitHub release.
