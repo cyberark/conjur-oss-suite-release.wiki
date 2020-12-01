@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-11-30
+## Generated 2020-12-01
 
 ## Table of Contents
 
@@ -33,7 +33,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur-authn-k8s-client v0.19.0 (2020-10-08)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.0)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.19.0...HEAD)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.0...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.1.1 (2020-11-24)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.1)
 
 ### DevOps Tools
 
@@ -112,6 +112,26 @@ for updated log identifiers.
 [cyberark/conjur-authn-k8s-client#134](https://github.com/cyberark/conjur-authn-k8s-client/issues/134)
 - Log messages now show microseconds, for clarity and easier troubleshooting.
 [cyberark/conjur-authn-k8s-client#164](https://github.com/cyberark/conjur-authn-k8s-client/issues/164)
+
+### [cyberark/secrets-provider-for-k8s v1.1.1](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.1) (2020-11-24)
+
+#### Added
+- An edge tag is published for every successful master build.
+[cyberark/secrets-provider-for-k8s#234](https://github.com/cyberark/secrets-provider-for-k8s/pull/234)
+
+#### Changed
+- Uses logger from k8s authenticator client; its timestamp format contains milliseconds precision.
+[cyberark/secrets-provider-for-k8s#221](https://github.com/cyberark/secrets-provider-for-k8s/issues/221)
+- Update k8s authenticator client version to
+[0.19.0](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/CHANGELOG.md#0190---2020-10-08),
+which adds some fixes around cert injection failure (see also changes in
+[0.18.1](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/CHANGELOG.md#0181---2020-09-13)).
+[cyberark/secrets-provider-for-k8s#247](https://github.com/cyberark/secrets-provider-for-k8s/pull/247)
+
+#### Fixed
+- The version that is printed at the product's startup now includes the git commit
+hash instead of a hard-coded 'dev' string.
+[cyberark/secrets-provider-for-k8s#256](https://github.com/cyberark/secrets-provider-for-k8s/issues/256)
 
 ### [cyberark/secretless-broker v1.7.1](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.1) (2020-10-20)
 
