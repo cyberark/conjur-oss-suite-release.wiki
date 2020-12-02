@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-12-01
+## Generated 2020-12-02
 
 ## Table of Contents
 
@@ -34,6 +34,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-authn-k8s-client v0.19.0 (2020-10-08)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.0)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.19.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.1.1 (2020-11-24)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.1)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.1...HEAD)
 
 ### DevOps Tools
 
