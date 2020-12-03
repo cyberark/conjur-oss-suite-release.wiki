@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-12-02
+## Generated 2020-12-03
 
 ## Table of Contents
 
@@ -17,13 +17,13 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.11.0 (2020-11-06)](https://github.com/cyberark/conjur/releases/tag/v1.11.0)
 - [cyberark/conjur v1.11.1 (2020-11-19)](https://github.com/cyberark/conjur/releases/tag/v1.11.1)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.1...HEAD)
-- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.1...HEAD)
+- [cyberark/conjur-oss-helm-chart v2.0.2 (2020-12-02)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.2)
 
 ### Conjur SDK
 
 - [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.2...HEAD)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.0.0...HEAD)
-- [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.0...HEAD)
+- [cyberark/conjur-api-go v0.6.1 (2020-12-02)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.1)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 v0.1.1 (2020-11-05)](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.1.1)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.1.1...HEAD)
@@ -87,14 +87,33 @@ existing user's API key, with no indication that the target of the operation had
 will be published to RedHat Container Registry.
 [cyberark/conjur#1883](https://github.com/cyberark/conjur/issues/1883)
 
+### [cyberark/conjur-oss-helm-chart v2.0.2](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.2) (2020-12-02)
+
+#### Changed
+- Default Conjur version is upgraded from 1.5 to 1.11. Default Postgres
+version is upgraded from 10.12 to 10.14.
+[cyberark/conjur-oss-helm-chart#112](https://github.com/cyberark/conjur-oss-helm-chart/issues/112),
+[cyberark/conjur-oss-helm-chart#108](https://github.com/cyberark/conjur-oss-helm-chart/issues/108)
+- Image tag values must now include surrouding quotes when they are
+set in a values.yaml file. Arbitrary tag strings are allowed now
+(e.g. "latest" is allowable).
+[cyberark/conjur-oss-helm-chart#106](https://github.com/cyberark/conjur-oss-helm-chart/issues/106)
+
+### [cyberark/conjur-api-go v0.6.1](https://github.com/cyberark/conjur-api-go/releases/tag/v0.6.1) (2020-12-02)
+
+#### Changed
+- Errors from YAML parsing are now breaking and visible in logs.
+[cyberark/conjur-api-go#74](https://github.com/cyberark/conjur-api-go/issues/74)
+
 ### [cyberark/conjur-api-python3 v0.1.1](https://github.com/cyberark/conjur-api-python3/releases/tag/v0.1.1) (2020-11-05)
 
 #### Added
-- Method whoamiis now availabe in both CLI and API (requires Conjur v1.9+).
+- Method whoami is now available in both CLI and API (requires Conjur v1.9+).
 [cyberark/conjur-api-python3#68](https://github.com/cyberark/conjur-api-python3/pull/68)
 
 #### Changed
-- Removed references to enum.auto to support Python3.5 [#43](https://github.com/cyberark/conjur-api-python3/issues/43).
+- Removed references to enum.auto to support Python3.5
+[cyberark/conjur-api-python3#43](https://github.com/cyberark/conjur-api-python3/issues/43).
 
 ### [cyberark/conjur-authn-k8s-client v0.19.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.0) (2020-10-08)
 
