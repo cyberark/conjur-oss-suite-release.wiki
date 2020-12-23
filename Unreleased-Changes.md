@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-12-22
+## Generated 2020-12-23
 
 ## Table of Contents
 
@@ -19,7 +19,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur SDK
 
-- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.2...HEAD)
+- [cyberark/conjur-cli v6.2.3 (2020-12-22)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.3)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.0.0...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.1.1...HEAD)
@@ -49,3 +49,10 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-cli v6.2.3](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.3) (2020-12-22)
+
+#### Fixed
+- The Conjur CLI now raises a proper error when trying to rotate a non-existing
+user's API key.
+[cyberark/conjur#979](https://github.com/cyberark/conjur/issues/979)
