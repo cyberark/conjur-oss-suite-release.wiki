@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2020-12-29
+## Generated 2020-12-30
 
 ## Table of Contents
 
@@ -32,7 +32,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### DevOps Tools
 
-- [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.1...HEAD)
+- [cyberark/ansible-conjur-host-identity v0.3.2 (2020-12-29)](https://github.com/cyberark/ansible-conjur-host-identity/releases/tag/v0.3.2)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
 - [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
 
@@ -56,3 +56,23 @@ as part of the OSS Suite:
 - The Conjur CLI now raises a proper error when trying to rotate a non-existing
 user's API key.
 [cyberark/conjur#979](https://github.com/cyberark/conjur/issues/979)
+
+### [cyberark/ansible-conjur-host-identity v0.3.2](https://github.com/cyberark/ansible-conjur-host-identity/releases/tag/v0.3.2) (2020-12-29)
+
+#### Changed
+- Summon and Summon-Conjur default versions are updated to v0.8.3 and v0.5.3,
+respectively.
+[cyberark/ansible-conjur-host-identity#45](https://github.com/cyberark/ansible-conjur-host-identity/issues/45)
+- [Added retries](https://github.com/cyberark/ansible-conjur-host-identity/pull/32)
+to tasks/identity/Request identity from Conjur. This will increase the reliability
+of host factory requests without introducing any extra delay if the first request succeeds.
+
+#### Deprecated
+- Support for Ansible versions lower than 2.8 is removed in this release since
+these versions are already well past end of life. For Ansible 2.9+, we now
+recommend that users leverage the [Conjur Ansible collection](https://github.com/cyberark/ansible-conjur-collection)
+instead of this project.
+[cyberark/ansible-conjur-host-identity#45](https://github.com/cyberark/ansible-conjur-host-identity/issues/45)
+- Support for Conjur Enterprise v4 is deprecated in this release. It will be removed
+in the next release.
+[cyberark/ansible-conjur-host-identity#45](https://github.com/cyberark/ansible-conjur-host-identity/issues/45)
