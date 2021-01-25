@@ -18,8 +18,8 @@ We're aiming to:
 
 The next planned release v1.11.2-suite.1 is Feb 2021.  The target dates are as follows:
 - Kick off held Jan 25, 2025.
-- Hand off to Technical Writers by Feb X, 2021.
-- Release by Feb Y, 2021.
+- Hand off to Technical Writers by Feb 8, 2021.
+- Release by Feb 16, 2021.
 
 ### Releases
 - [[v1.11.2+suite.1|v1.11.2-suite.1]]
