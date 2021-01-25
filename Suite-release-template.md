@@ -19,7 +19,7 @@
 - [ ] Create a [docs issue](https://github.com/cyberark/conjur-docs/issues/new?assignees=&labels=doc%2FReleaseNotes%2C+doc%2FWhatsNew&template=release-notes-update.md&title=)
      to add a new OSS suite release.
 
-     Docs issue: [cyberark/conjur-docs#{ISSUE_NO}](https://github.com/cyberark/conjur-docs/issues/{ISSUE_NO}
+     Docs issue: [cyberark/conjur-docs#ISSUE_NO](https://github.com/cyberark/conjur-docs/issues/ISSUE_NO)
 - [ ] Create a PR to update the [suite.yml](https://github.com/cyberark/conjur-oss-suite-release/blob/master/suite.yml)
      to include updated versions. Include a draft of the markdown release notes by running the following
      command in your release branch:
@@ -33,7 +33,7 @@
        -o RELEASE_NOTES.md
      ```
 
-     PR link: [cyberark/conjur-oss-suite-release#{PR_NO}](https://github.com/cyberark/conjur-oss-suite-release/issues/{PR_NO}
+     PR link: [cyberark/conjur-oss-suite-release#PR_NO](https://github.com/cyberark/conjur-oss-suite-release/pull/PR_NO)
 
 ### Definition of Done & Release Notes
 
