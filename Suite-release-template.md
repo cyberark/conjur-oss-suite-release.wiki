@@ -1,5 +1,10 @@
 # Release {VERSION}
 
+The next planned release VERSION is MONTH YEAR.  The target dates are as follows:
+- Kick off held DATE.
+- Hand off to Technical Writers by DATE.
+- Release by DATE.
+
 ## Release Checklist
 
 ### Prepare New Release
