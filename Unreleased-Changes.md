@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-02-02
+## Generated 2021-02-03
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.1...HEAD)
+- [cyberark/conjur v1.11.2 (2021-02-02)](https://github.com/cyberark/conjur/releases/tag/v1.11.2)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.3...HEAD)
 
 ### Conjur SDK
@@ -50,3 +50,53 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.11.2](https://github.com/cyberark/conjur/releases/tag/v1.11.2) (2021-02-02)
+
+#### Added
+- New edge-tagged images are published to DockerHub on every master branch
+build.
+[cyberark/conjur#1617](https://github.com/cyberark/conjur/issues/1617)
+
+#### Changed
+- Conjur images are updated to use pinned versions of the public base images.
+Users can now determine exactly which dependencies in the
+[Conjur Base Image](https://github.com/cyberark/conjur-base-image) project
+are included in their Conjur image.
+[cyberark/conjur#1974](https://github.com/cyberark/conjur/issues/1974)
+- Messages for password change now have the field role instead of user under subject
+[cyberark/conjur#2014](https://github.com/cyberark/conjur/issues/2014)
+- When batch secret requests are sent with an Accept: base64 header, the secret
+values in the response will all be Base64-encoded. Sending requests with this
+header allows users to retrieve binary secrets encoded in Base64.
+[cyberark/conjur#1962](https://github.com/cyberark/conjur/issues/1962)
+- Conjur now verifies that the offset parameter is a valid integer value.
+The GET /resources request will fail if offset is not an integer greater
+than or equal to 0.
+[cyberark/conjur#1997](https://github.com/cyberark/conjur/issues/1997)
+
+#### Fixed
+- Requests with empty body and application/json Content-Type Header will now
+return 400 error instead of 500 error.
+[cyberark/conjur#1968](https://github.com/cyberark/conjur/issues/1968)
+- Policy loading no longer fails when attempting to update the annotation
+search index for a resource that no longer exists.
+[cyberark/conjur#1948](https://github.com/cyberark/conjur/issues/1948)
+- Audit engine routing now correctly matches URLs that include a period (.)
+in the resource ID.
+[cyberark/conjur#2001](https://github.com/cyberark/conjur/issues/2001)
+- Attempts to retrieve binary secret data in a batch request without using
+the Accept: base64 header now returns a message explaining that improper
+secret encoding is the cause of the 500 response.
+[cyberark/conjur#1962](https://github.com/cyberark/conjur/issues/1962)
+- GET /resources request with non-numeric delimiter (limit or offset) now
+returns Error 422 Unprocessable Entity instead of Error 500.
+[cyberark/conjur#1997](https://github.com/cyberark/conjur/issues/1997)
+- POST /host_factory_tokens request with invalid ip address or CIDR range of
+cidr parameter now returns Error 422 Unprocessable Entity instead of Error 500.
+[cyberark/conjur#2011](https://github.com/cyberark/conjur/issues/2011)
+
+#### Security
+- Kubernetes authenticator certificate injection process now performs certificate
+verification to prevent MitM attacks.
+[Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-hvhv-f953-rwmv)
