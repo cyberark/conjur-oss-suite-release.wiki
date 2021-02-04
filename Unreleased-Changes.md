@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-02-03
+## Generated 2021-02-04
 
 ## Table of Contents
 
@@ -15,6 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.11.2 (2021-02-02)](https://github.com/cyberark/conjur/releases/tag/v1.11.2)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.2...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.3...HEAD)
 
 ### Conjur SDK
@@ -28,7 +29,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.19.0...HEAD)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.1...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.1.2 (2020-01-29)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.2)
 
 ### DevOps Tools
 
@@ -76,6 +77,9 @@ than or equal to 0.
 [cyberark/conjur#1997](https://github.com/cyberark/conjur/issues/1997)
 
 #### Fixed
+- Conjur now raises a proper error if the service-id param is missing in an
+authentication request for the OIDC authenticator.
+[cyberark/conjur#2004](https://github.com/cyberark/conjur/issues/2004)
 - Requests with empty body and application/json Content-Type Header will now
 return 400 error instead of 500 error.
 [cyberark/conjur#1968](https://github.com/cyberark/conjur/issues/1968)
@@ -100,3 +104,23 @@ cidr parameter now returns Error 422 Unprocessable Entity instead of Error 500.
 - Kubernetes authenticator certificate injection process now performs certificate
 verification to prevent MitM attacks.
 [Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-hvhv-f953-rwmv)
+
+### [cyberark/secrets-provider-for-k8s v1.1.2](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.2) (2020-01-29)
+
+#### Added
+- Support for OpenShift 4.5.
+[cyberark/secrets-provider-for-k8s#265](https://github.com/cyberark/secrets-provider-for-k8s/issues/265)
+
+#### Deprecated
+- Support for OpenShift 3.9 and 3.10 is officially removed as of this release.
+[cyberark/secrets-provider-for-k8s#265](https://github.com/cyberark/secrets-provider-for-k8s/issues/265)
+
+#### Fixed
+- The Secrets Provider helm templates are updated to correctly refer to
+Release.Namespace instead of Release.namespace. Previously, the namespace
+value wasn't being interpolated correctly because its name is case sensitive.
+[cyberark/secrets-provider-for-k8s#290](https://github.com/cyberark/secrets-provider-for-k8s/issues/290)
+
+#### Security
+- Updated gogo/protobuf to v1.3.2 to address CVE-2021-3121.
+[cyberark/secrets-provider-for-k8s#285](https://github.com/cyberark/secrets-provider-for-k8s/pull/285)
