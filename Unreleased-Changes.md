@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-02-05
+## Generated 2021-02-06
 
 ## Table of Contents
 
@@ -40,7 +40,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.1...HEAD)
+- [cyberark/secretless-broker v1.7.2 (2020-02-05)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.2)
 
 ### Summon
 
@@ -124,3 +124,20 @@ value wasn't being interpolated correctly because its name is case sensitive.
 #### Security
 - Updated gogo/protobuf to v1.3.2 to address CVE-2021-3121.
 [cyberark/secrets-provider-for-k8s#285](https://github.com/cyberark/secrets-provider-for-k8s/pull/285)
+
+### [cyberark/secretless-broker v1.7.2](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.2) (2020-02-05)
+
+#### Added
+- Support for OpenShift 4.3 and 4.5.
+[conjurdemos/kubernetes-conjur-demo#122](https://github.com/conjurdemos/kubernetes-conjur-demo/issues/122)
+
+#### Deprecated
+- Support for OpenShift 3.9 and 3.10 is removed in this release.
+[conjurdemos/kubernetes-conjur-demo#122](https://github.com/conjurdemos/kubernetes-conjur-demo/issues/122)
+
+#### Fixed
+- Automatic endpoint discovery for the AWS connector was updated to address two
+bugs where (1) the request host header was not being updated to the discovered
+endpoint, and (2) the request modification was being done after signing the
+request which would result in a failing integrity check.
+[cyberark/secretless-broker#1369](https://github.com/cyberark/secretless-broker/issues/1369)
