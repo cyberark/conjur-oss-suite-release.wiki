@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-02-07
+## Generated 2021-02-08
 
 ## Table of Contents
 
@@ -65,8 +65,6 @@ Users can now determine exactly which dependencies in the
 [Conjur Base Image](https://github.com/cyberark/conjur-base-image) project
 are included in their Conjur image.
 [cyberark/conjur#1974](https://github.com/cyberark/conjur/issues/1974)
-- Messages for password change now have the field role instead of user under subject
-[cyberark/conjur#2014](https://github.com/cyberark/conjur/issues/2014)
 - When batch secret requests are sent with an Accept: base64 header, the secret
 values in the response will all be Base64-encoded. Sending requests with this
 header allows users to retrieve binary secrets encoded in Base64.
