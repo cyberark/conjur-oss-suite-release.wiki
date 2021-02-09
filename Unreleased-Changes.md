@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-02-08
+## Generated 2021-02-09
 
 ## Table of Contents
 
@@ -28,7 +28,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.19.0...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.19.1 (2021-02-08)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.1)
 - [cyberark/secrets-provider-for-k8s v1.1.2 (2020-01-29)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.2)
 
 ### DevOps Tools
@@ -41,6 +41,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.2 (2020-02-05)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.2)
+- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.2...HEAD)
 
 ### Summon
 
@@ -102,6 +103,19 @@ cidr parameter now returns Error 422 Unprocessable Entity instead of Error 500.
 - Kubernetes authenticator certificate injection process now performs certificate
 verification to prevent MitM attacks.
 [Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-hvhv-f953-rwmv)
+
+### [cyberark/conjur-authn-k8s-client v0.19.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.1) (2021-02-08)
+
+#### Changed
+- The Authenticate method now parses the authentication response and writes it
+to the token file, without the need to call ParseAuthenticationResponse.
+This change breaks the API.
+[cyberark/conjur-authn-k8s-client#180](https://github.com/cyberark/conjur-authn-k8s-client/issues/180)
+- The project Golang version is updated from the end-of-life v1.12 to the latest
+version v1.15.
+[cyberark/conjur-authn-k8s-client#206](https://github.com/cyberark/conjur-authn-k8s-client/issues/206)
+- Improve the error message raised when the username doesn't include the host/ prefix
+[cyberark/conjur-authn-k8s-client#212](https://github.com/cyberark/conjur-authn-k8s-client/pull/212)
 
 ### [cyberark/secrets-provider-for-k8s v1.1.2](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.2) (2020-01-29)
 
