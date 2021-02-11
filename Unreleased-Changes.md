@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-02-10
+## Generated 2021-02-11
 
 ## Table of Contents
 
@@ -21,7 +21,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur SDK
 
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.0.0...HEAD)
-- [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.6.1...HEAD)
+- [cyberark/conjur-api-go v0.7.0 (2021-02-10)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.7.0)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.1.1...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.4...HEAD)
@@ -30,6 +30,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur-authn-k8s-client v0.19.1 (2021-02-08)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.1)
 - [cyberark/secrets-provider-for-k8s v1.1.2 (2020-01-29)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.2)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.2...HEAD)
 
 ### DevOps Tools
 
@@ -66,9 +67,10 @@ Users can now determine exactly which dependencies in the
 [Conjur Base Image](https://github.com/cyberark/conjur-base-image) project
 are included in their Conjur image.
 [cyberark/conjur#1974](https://github.com/cyberark/conjur/issues/1974)
-- When batch secret requests are sent with an Accept: base64 header, the secret
-values in the response will all be Base64-encoded. Sending requests with this
-header allows users to retrieve binary secrets encoded in Base64.
+- When [batch secret retrieval](https://docs.conjur.org/Latest/en/Content/Developer/Conjur_API_Batch_Retrieve.htm)
+requests are sent with an Accept: base64 header, the secret values in
+the response will all be Base64-encoded. Sending requests with this header
+allows users to retrieve binary secrets encoded in Base64.
 [cyberark/conjur#1962](https://github.com/cyberark/conjur/issues/1962)
 - Conjur now verifies that the offset parameter is a valid integer value.
 The GET /resources request will fail if offset is not an integer greater
@@ -82,15 +84,18 @@ authentication request for the OIDC authenticator.
 - Requests with empty body and application/json Content-Type Header will now
 return 400 error instead of 500 error.
 [cyberark/conjur#1968](https://github.com/cyberark/conjur/issues/1968)
-- Policy loading no longer fails when attempting to update the annotation
-search index for a resource that no longer exists.
+- Users no longer receive 500 errors when loading policy after performing
+database backup and restore.
 [cyberark/conjur#1948](https://github.com/cyberark/conjur/issues/1948)
-- Audit engine routing now correctly matches URLs that include a period (.)
-in the resource ID.
+- The audit endpoint no longer incorrectly reports a 404 Not Found response
+when the resource ID used for retrieving audit events includes a period (.).
+With this change, the audit endpoint is now consistent with how other Conjur
+endpoints handle unencoded periods in resource IDs.
 [cyberark/conjur#2001](https://github.com/cyberark/conjur/issues/2001)
-- Attempts to retrieve binary secret data in a batch request without using
-the Accept: base64 header now returns a message explaining that improper
-secret encoding is the cause of the 500 response.
+- Attempts to retrieve binary secret data in a
+[batch secret retrieval request](https://docs.conjur.org/Latest/en/Content/Developer/Conjur_API_Batch_Retrieve.htm)
+without using the Accept: base64 header now returns a message with the 500
+response to explain that improper secret encoding is the cause of the error.
 [cyberark/conjur#1962](https://github.com/cyberark/conjur/issues/1962)
 - GET /resources request with non-numeric delimiter (limit or offset) now
 returns Error 422 Unprocessable Entity instead of Error 500.
@@ -103,6 +108,16 @@ cidr parameter now returns Error 422 Unprocessable Entity instead of Error 500.
 - Kubernetes authenticator certificate injection process now performs certificate
 verification to prevent MitM attacks.
 [Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-hvhv-f953-rwmv)
+
+### [cyberark/conjur-api-go v0.7.0](https://github.com/cyberark/conjur-api-go/releases/tag/v0.7.0) (2021-02-10)
+
+#### Added
+- RetrieveBatchSecretsSafe method which allows the user to specify use of the Accept: base64
+header in batch retrieval requests. This allows for the retrieval of binary secrets from Conjur.
+[cyberark/conjur-api-go#88](https://github.com/cyberark/conjur-api-go/issues/88)
+
+#### Changed
+- Updated Go versions to 1.15
 
 ### [cyberark/conjur-authn-k8s-client v0.19.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.1) (2021-02-08)
 
