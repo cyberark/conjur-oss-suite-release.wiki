@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-02-22
+## Generated 2021-02-23
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.2...HEAD)
+- [cyberark/conjur v1.11.3 (2021-02-22)](https://github.com/cyberark/conjur/releases/tag/v1.11.3)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.3...HEAD)
 
 ### Conjur SDK
@@ -53,6 +53,18 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.11.3](https://github.com/cyberark/conjur/releases/tag/v1.11.3) (2021-02-22)
+
+#### Changed
+- Conjur now raises a RoleNotFound error when trying to authenticate a
+non-existing host in authn-k8s.
+[cyberark/conjur#2046](https://github.com/cyberark/conjur/issues/2046)
+
+#### Fixed
+- Conjur now raises a new ServiceIdMissing error if the service-id param is
+missing in an authentication request for the OIDC authenticator.
+[cyberark/conjur#2004](https://github.com/cyberark/conjur/issues/2004)
 
 ### [cyberark/conjur-api-go v0.7.0](https://github.com/cyberark/conjur-api-go/releases/tag/v0.7.0) (2021-02-10)
 
