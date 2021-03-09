@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-03-08
+## Generated 2021-03-09
 
 ## Table of Contents
 
@@ -30,6 +30,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack v2.2.0 (2020-03-01)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.0)
+- [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.0...HEAD)
 - [cyberark/conjur-service-broker v1.1.5 (2021-03-01)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.1.5)
 - [cyberark/conjur-authn-k8s-client v0.19.1 (2021-02-08)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.19.1)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.19.1...HEAD)
