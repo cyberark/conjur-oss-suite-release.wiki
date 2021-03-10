@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-03-09
+## Generated 2021-03-10
 
 ## Table of Contents
 
@@ -15,7 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.11.3 (2021-02-22)](https://github.com/cyberark/conjur/releases/tag/v1.11.3)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.3...HEAD)
+- [cyberark/conjur v1.11.4 (2021-03-09)](https://github.com/cyberark/conjur/releases/tag/v1.11.4)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.3...HEAD)
 
 ### Conjur SDK
@@ -45,7 +45,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.2...HEAD)
+- [cyberark/secretless-broker v1.7.3 (2020-03-04)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.3)
 
 ### Summon
 
@@ -68,6 +68,12 @@ non-existing host in authn-k8s.
 - Conjur now raises a new ServiceIdMissing error if the service-id param is
 missing in an authentication request for the OIDC authenticator.
 [cyberark/conjur#2004](https://github.com/cyberark/conjur/issues/2004)
+
+### [cyberark/conjur v1.11.4](https://github.com/cyberark/conjur/releases/tag/v1.11.4) (2021-03-09)
+
+#### Security
+- Updated Rails to 5.2.4.5 to address CVE-2021-22880
+[cyberark/conjur#2056](https://github.com/cyberark/conjur/issues/2056)
 
 ### [cyberark/conjur-api-go v0.7.0](https://github.com/cyberark/conjur-api-go/releases/tag/v0.7.0) (2021-02-10)
 
@@ -141,3 +147,23 @@ version v1.15.
 [0.19.1](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/CHANGELOG.md#0191---2021-02-08),
 which streamlines the parsing of authentication responses, updates the
 project Golang version to v1.15, and improves error messaging.
+
+### [cyberark/secretless-broker v1.7.3](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.3) (2020-03-04)
+
+#### Changed
+- Update k8s authenticator client version to
+[0.19.1](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/CHANGELOG.md#0191---2021-02-08),
+which streamlines the parsing of authentication responses, updates the
+project Golang version to v1.15, and improves error messaging.
+
+#### Fixed
+- Secretless now sends a valid "SSL is not supported" response per the
+PostgreSQL protocol standard when a client attempts to open an SSL connection
+(i.e. when configured with SSL mode require or prefer) via the PostgreSQL
+connector. When the client is configured with SSL mode prefer, the updated
+response enables the client to downgrade to an insecure connection and
+continue. Previously, clients sending requests using either require or
+prefer SSL mode would receive a generic error from Secretless, which made it
+harder to determine the root cause of the problem and broke how prefer is
+expected to work.
+[cyberark/secretless-broker#1377](https://github.com/cyberark/secretless-broker/issues/1377)
