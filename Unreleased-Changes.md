@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-03-16
+## Generated 2021-03-17
 
 ## Table of Contents
 
@@ -46,7 +46,8 @@ These are the component versions that have yet not been included in the Conjur O
 ### Summon
 
 - [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.3...HEAD)
-- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.3...HEAD)
+- [cyberark/summon-conjur v0.5.4 (2021-03-16)](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.4)
+- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.4...HEAD)
 
 ## Unreleased Changes
 
@@ -58,3 +59,16 @@ as part of the OSS Suite:
 #### Security
 - Updated Rails to 5.2.4.5 to address CVE-2021-22880.
 [cyberark/conjur#2056](https://github.com/cyberark/conjur/issues/2056)
+
+### [cyberark/summon-conjur v0.5.4](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.4) (2021-03-16)
+
+#### Added
+- Update conjur-api-go dependency to v0.7.1.
+- Preliminary support for building Solaris binaries.
+[cyberark/summon-conjur#67](https://github.com/cyberark/summon-conjur/issues/67)
+
+#### Fixed
+- Verbose debug output with the -v flag, silently lost in v0.5.3 due to changes
+to the logging interface in
+[conjur-api-go](https://github.com/cyberark/conjur-api-go), is reintroduced.
+[cyberark/summon-conjur#77](https://github.com/cyberark/summon-conjur/issues/77)
