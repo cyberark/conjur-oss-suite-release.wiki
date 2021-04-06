@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-04-05
+## Generated 2021-04-06
 
 ## Table of Contents
 
@@ -15,7 +15,8 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.11.4 (2021-03-09)](https://github.com/cyberark/conjur/releases/tag/v1.11.4)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.4...HEAD)
+- [cyberark/conjur v1.11.5 (2021-04-05)](https://github.com/cyberark/conjur/releases/tag/v1.11.5)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.5...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.3...HEAD)
 
 ### Conjur SDK
@@ -60,6 +61,44 @@ as part of the OSS Suite:
 #### Security
 - Updated Rails to 5.2.4.5 to address CVE-2021-22880.
 [cyberark/conjur#2056](https://github.com/cyberark/conjur/issues/2056)
+
+### [cyberark/conjur v1.11.5](https://github.com/cyberark/conjur/releases/tag/v1.11.5) (2021-04-05)
+
+#### Added
+- conjurctl server and conjurctl account create allow the operator to specify
+the admin user's password via STDIN by providing the --password-from-stdin switch.
+[cyberark/conjur#2043](https://github.com/cyberark/conjur/issues/2043)
+- conjurctl account create now allows the operator to specify the account name via
+the --name flag. We recommend using this explicit flag when using the --password-from-stdin
+option so that commands are explicit and more readable.
+[cyberark/conjur#2043](https://github.com/cyberark/conjur/issues/2043)
+- /whoami API endpoint now produces audit events.
+[cyberark/conjur#2052](https://github.com/cyberark/conjur/issues/2052)
+- When a user checks permissions of a non-existing role or a non-existing resource,
+Conjur now audits a failure message.
+[cyberark/conjur#2059](https://github.com/cyberark/conjur/issues/2059)
+
+#### Changed
+- The secrets batch retrieval endpoint now refers to the Accept-Encoding
+header rather than Accept to determine the response encoding.
+[cyberark/conjur#2065](https://github.com/cyberark/conjur/pull/2065)
+- When trying to fetch a missing or empty secret, a proper error message is now
+returned.
+[cyberark/conjur#2023](https://github.com/cyberark/conjur/issues/2023)
+- Login and authentication error stack traces are printed to the log at the
+default INFO level. Previously, users had to restart their servers with
+CONJUR_LOG_LEVEL=debug to get meaningful log messages that diagnosed
+configuration or enablement errors; with this change, server logs will be
+clearer about login or authentication errors and will include minimal stack
+traces.
+[cyberark/conjur#2080](https://github.com/cyberark/conjur/issues/2080)
+- Conjur base image updated to v1.0.1.
+[PR cyberark/conjur#2088](https://github.com/cyberark/conjur/pull/2088)
+
+#### Fixed
+- Secrets batch request with blank variable names, now returns Error 422
+Unprocessable Entity.
+[cyberark/conjur#2083](https://github.com/cyberark/conjur/issues/2083)
 
 ### [cyberark/summon-conjur v0.5.4](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.4) (2021-03-16)
 
