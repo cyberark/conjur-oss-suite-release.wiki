@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-04-12
+## Generated 2021-04-13
 
 ## Table of Contents
 
@@ -17,7 +17,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.11.4 (2021-03-09)](https://github.com/cyberark/conjur/releases/tag/v1.11.4)
 - [cyberark/conjur v1.11.5 (2021-04-05)](https://github.com/cyberark/conjur/releases/tag/v1.11.5)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.5...HEAD)
-- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.3...HEAD)
+- [cyberark/conjur-oss-helm-chart v2.0.4 (2021-04-12)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.4)
+- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
 ### Conjur SDK
 
@@ -31,6 +32,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.0...HEAD)
+- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.1.5...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.19.1...HEAD)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.3...HEAD)
 
@@ -99,6 +101,20 @@ traces.
 - Secrets batch request with blank variable names, now returns Error 422
 Unprocessable Entity.
 [cyberark/conjur#2083](https://github.com/cyberark/conjur/issues/2083)
+
+### [cyberark/conjur-oss-helm-chart v2.0.4](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.4) (2021-04-12)
+
+#### Added
+- Support for deploying Conjur OSS to OpenShift 4.6. With the automated tests added in
+[conjurdemos/kubernetes-conjur-demo#110](https://github.com/conjurdemos/kubernetes-conjur-demo/issues/110),
+this helm chart now has [Trusted](https://github.com/cyberark/community/blob/master/Conjur/conventions/certification-levels.md#trusted)
+support for OpenShift.
+[cyberark/conjur-oss-helm-chart#140](https://github.com/cyberark/conjur-oss-helm-chart/issues/140)
+
+#### Changed
+- The default Postgres server version is incremented to 10.16 from 10.15. [Postgres 10.16](https://www.postgresql.org/docs/10/release-10-16.html)
+- The default Conjur version is incremented to 1.11.5.
+[cyberark/conjur-oss-helm-chart#149](https://github.com/cyberark/conjur-oss-helm-chart/issues/149)
 
 ### [cyberark/summon-conjur v0.5.4](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.4) (2021-03-16)
 
