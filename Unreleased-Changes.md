@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-04-13
+## Generated 2021-04-14
 
 ## Table of Contents
 
@@ -26,7 +26,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.0.0...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.7.1...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
-- [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v0.1.1...HEAD)
+- [cyberark/conjur-api-python3 v7.0.1 (2020-04-12)](https://github.com/cyberark/conjur-api-python3/releases/tag/v7.0.1)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.4...HEAD)
 
 ### Platform Integrations
@@ -115,6 +115,44 @@ support for OpenShift.
 - The default Postgres server version is incremented to 10.16 from 10.15. [Postgres 10.16](https://www.postgresql.org/docs/10/release-10-16.html)
 - The default Conjur version is incremented to 1.11.5.
 [cyberark/conjur-oss-helm-chart#149](https://github.com/cyberark/conjur-oss-helm-chart/issues/149)
+
+### [cyberark/conjur-api-python3 v7.0.1](https://github.com/cyberark/conjur-api-python3/releases/tag/v7.0.1) (2020-04-12)
+
+#### Added
+- The CLI has promoted to GA. The SDK still remains a community level project.
+- The host method 'rotate-api-key' is now available in CLI and SDK to manage hosts
+[cyberark/conjur-api-python3#101](https://github.com/cyberark/conjur-api-python3/issues/101)
+- The user methods 'rotate-api-key' and 'change-password' are now available in CLI and SDK to manage users
+[cyberark/conjur-api-python3#101](https://github.com/cyberark/conjur-api-python3/issues/101)
+- Previous versions of a variable/secret can now be retrieved. This is available in both CLI and SDK
+[cyberark/conjur-api-python3#151](https://github.com/cyberark/conjur-api-python3/issues/151)
+- The list flag constraints are now available in both CLI and SDK to filter resource results
+[cyberark/conjur-api-python3#128](https://github.com/cyberark/conjur-api-python3/issues/91)
+- The login\logout methods are now available in CLI to login and out of the CLI
+[cyberark/conjur-api-python3#128](https://github.com/cyberark/conjur-api-python3/issues/128)
+- The init method is now available in CLI to initialize the CLI with the Conjur server
+[cyberark/conjur-api-python3#89](https://github.com/cyberark/conjur-api-python3/issues/89)
+
+#### Changed
+- The CLI and SDK now use a system's native credential store to save credentials instead of a netrc file by default.
+If a store is not available, the credentials will be saved to the netrc as a fallback. [cyberark/conjur-api-python3#NO]()
+- The CLI/SDK package pushed to Pypi has changed from conjur-client to conjur. [cyberark/conjur-api-python3#NO]()
+- The .conjurrc parameters have been renamed from account to conjur_account and from appliance_url to conjur_url.
+Additionally, the plugins parameter has been removed. This is a breaking change for users who generate their own
+.conjurrc file for use in the SDK and will need to update accordingly.
+[cyberark/conjur-api-python3#206](https://github.com/cyberark/conjur-api-python3/issues/206)
+- Policy functions apply_policy_file and delete_policy_file have been replaced with load_policy_file and
+update_policy_file respectively. This is a breaking change and users who import the SDK will need to update
+these references in their projects [cyberark/conjur-api-python3#112](https://github.com/cyberark/conjur-api-python3/issues/112)
+- CLI command UX has been improved according to UX guidelines
+[cyberark/conjur-api-python3#132](https://github.com/cyberark/conjur-api-python3/issues/132)
+See [design guidelines](https://ljfz3b.axshare.com/#id=x8ktq8&p=conjur_help__init&g=1)
+- Update help screens according to [these guidelines](https://ljfz3b.axshare.com/#id=yokln4&p=conjur_main_help&g=1).
+[cyberark/conjur-api-python3#92](https://github.com/cyberark/conjur-api-python3/issues/92)
+- Directory structure has been refactored. See [design document](https://github.com/cyberark/conjur-api-python3/blob/master/design/general_refactorings.md) for more details.
+This is a breaking change. Users who import the SDK in their projects should change their import statement from
+from conjur.client import Client to from conjur.api import Client
+[cyberark/conjur-api-python3#121](https://github.com/cyberark/conjur-api-python3/issues/121)
 
 ### [cyberark/summon-conjur v0.5.4](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.4) (2021-03-16)
 
