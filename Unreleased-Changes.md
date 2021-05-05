@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-05-04
+## Generated 2021-05-05
 
 ## Table of Contents
 
@@ -25,7 +25,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.7.1...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v7.0.1...HEAD)
-- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.4...HEAD)
+- [cyberark/conjur-api-ruby v5.3.5 (2021-05-04)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.5)
+- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.5...HEAD)
 
 ### Platform Integrations
 
@@ -78,3 +79,17 @@ non-alpha-numeric passwords sent via stdin raised an error.
 - Upgrade github-pages in docs/Gemfile to resolve CVE-2021-28834 in kramdown dependency [cyberark/conjur#2099](https://github.com/cyberark/conjur/issues/2099)
 - Bump cyberark/ubi-ruby-fips from 1.0.1 to 1.0.2 to address CVE-2021-20305.
 [cyberark/conjur#2120](https://github.com/cyberark/conjur/issues/2120)
+
+### [cyberark/conjur-api-ruby v5.3.5](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.5) (2021-05-04)
+
+#### Added
+- Add rest_client_options option to Conjur.configuration. This allows users to
+configure the RestClient instance used by Conjur API to communicate with the Conjur
+server.
+[cyberark/conjur-api-ruby#188](https://github.com/cyberark/conjur-api-ruby/issues/188)
+
+#### Changed
+- Replace monkey patching RestClient::Request with defaults on Conjur.configuration.rest_client_options
+in order to limit the scope of the default :ssl_cert_store option only to inside
+Conjur API.
+[cyberark/conjur-api-ruby#188](https://github.com/cyberark/conjur-api-ruby/issues/188)
