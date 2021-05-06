@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-05-05
+## Generated 2021-05-06
 
 ## Table of Contents
 
@@ -48,7 +48,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Summon
 
-- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.3...HEAD)
+- [cyberark/summon v0.8.4 (2021-05-04)](https://github.com/cyberark/summon/releases/tag/v0.8.4)
 - [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.4...HEAD)
 
 ## Unreleased Changes
@@ -93,3 +93,9 @@ server.
 in order to limit the scope of the default :ssl_cert_store option only to inside
 Conjur API.
 [cyberark/conjur-api-ruby#188](https://github.com/cyberark/conjur-api-ruby/issues/188)
+
+### [cyberark/summon v0.8.4](https://github.com/cyberark/summon/releases/tag/v0.8.4) (2021-05-04)
+
+#### Added
+- Adds apk package to the release artefacts.
+[cyberark/summon#209](https://github.com/cyberark/summon/issues/209)
