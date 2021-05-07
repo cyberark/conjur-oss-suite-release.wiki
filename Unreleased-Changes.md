@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-05-06
+## Generated 2021-05-07
 
 ## Table of Contents
 
@@ -40,7 +40,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/ansible-conjur-collection @HEAD](https://github.com/cyberark/ansible-conjur-collection/compare/v1.1.0...HEAD)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
-- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.4.0...HEAD)
+- [cyberark/terraform-provider-conjur v0.5.0 (2021-05-06)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.5.0)
+- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.5.0...HEAD)
 
 ### Secretless Broker
 
@@ -93,6 +94,21 @@ server.
 in order to limit the scope of the default :ssl_cert_store option only to inside
 Conjur API.
 [cyberark/conjur-api-ruby#188](https://github.com/cyberark/conjur-api-ruby/issues/188)
+
+### [cyberark/terraform-provider-conjur v0.5.0](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.5.0) (2021-05-06)
+
+#### Added
+- Validated support with Terraform v0.15. Please note that in v0.15, behavior
+around [sensitive output values](https://www.terraform.io/upgrade-guides/0-15.html#sensitive-output-values)
+changed; with Terraform v0.15, you must mark output values with
+"sensitive: true" if its definition includes any Conjur-provided secret values.
+[cyberark/terraform-provider-conjur#76](https://github.com/cyberark/terraform-provider-conjur/issues/76)
+
+#### Changed
+- Plugin now uses the [Terraform Plugin SDK](https://github.com/hashicorp/terraform-plugin-sdk)
+instead of Terraform core as its plugin library. With this change, the Go
+version was also incremented to 1.15.
+[cyberark/terraform-provider-conjur#76](https://github.com/cyberark/terraform-provider-conjur/issues/76)
 
 ### [cyberark/summon v0.8.4](https://github.com/cyberark/summon/releases/tag/v0.8.4) (2021-05-04)
 
