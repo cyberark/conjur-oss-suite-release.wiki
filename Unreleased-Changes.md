@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-05-10
+## Generated 2021-05-11
 
 ## Table of Contents
 
@@ -74,7 +74,7 @@ of a 500 error when a secret with incompatible encoding is requested.
 #### Fixed
 - Fix bug where running conjurctl server or conjurctl account create with
 non-alpha-numeric passwords sent via stdin raised an error.
-[cyberark/conjur#2083](https://github.com/cyberark/conjur/issues/2083)
+[cyberark/conjur#2114](https://github.com/cyberark/conjur/issues/2114)
 
 #### Security
 - Upgrade github-pages in docs/Gemfile to resolve CVE-2021-28834 in kramdown dependency [cyberark/conjur#2099](https://github.com/cyberark/conjur/issues/2099)
