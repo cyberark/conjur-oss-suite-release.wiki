@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-05-26
+## Generated 2021-05-27
 
 ## Table of Contents
 
@@ -47,6 +47,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Summon
 
+- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.4...HEAD)
 - [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.4...HEAD)
 
 ## Unreleased Changes
