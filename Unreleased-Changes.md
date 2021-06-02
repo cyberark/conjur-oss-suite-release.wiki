@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-06-01
+## Generated 2021-06-02
 
 ## Table of Contents
 
@@ -48,9 +48,15 @@ These are the component versions that have yet not been included in the Conjur O
 ### Summon
 
 - [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.4...HEAD)
-- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.4...HEAD)
+- [cyberark/summon-conjur v0.5.5 (2021-06-01)](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5)
 
 ## Unreleased Changes
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/summon-conjur v0.5.5](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5) (2021-06-01)
+
+#### Security
+- Update golang.org/x/crypto to address CVE-2020-29652.
+[PR cyberark/summon-conjur#84](https://github.com/cyberark/summon-conjur/pull/84)
