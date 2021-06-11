@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-06-10
+## Generated 2021-06-11
 
 ## Table of Contents
 
@@ -14,7 +14,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.6...HEAD)
+- [cyberark/conjur v1.11.7 (2021-06-08)](https://github.com/cyberark/conjur/releases/tag/v1.11.7)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.7...HEAD)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.1.1...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
@@ -30,7 +31,8 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.0...HEAD)
-- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.1.5...HEAD)
+- [cyberark/conjur-service-broker v1.2.0 (2021-06-09)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.0)
+- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.0...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.19.1...HEAD)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.3...HEAD)
 
@@ -55,6 +57,62 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.11.7](https://github.com/cyberark/conjur/releases/tag/v1.11.7) (2021-06-08)
+
+#### Added
+- Enabled authenticators can now be configured via a configuration file, or the
+CONJUR_AUTHENTICATORS environment variable.
+[cyberark/conjur#2173](https://github.com/cyberark/conjur/issues/2173)
+- Trusted Proxies can now be configured with a configuration file or by setting
+the CONJUR_TRUSTED_PROXIES environment variable.
+[cyberark/conjur#2168](https://github.com/cyberark/conjur/issues/2168)
+- Added conjurctl configuration show command to print the Conjur configuration
+values and the sources they are loaded from.
+[cyberark/conjur#2169](https://github.com/cyberark/conjur/issues/2169)
+- Added conjurctl configuration apply command restart the Conjur process and
+pick up changes to the configuration file.
+[cyberark/conjur#2171](https://github.com/cyberark/conjur/issues/2171)
+
+#### Fixed
+- Fix bug where running conjurctl server or conjurctl account create with
+passwords that contain ,s sent via stdin raised an error.
+[cyberark/conjur#2159](https://github.com/cyberark/conjur/issues/2159)
+- Update the default keepalive timeout for puma to be longer than most common proxy and load balancers.
+Previously, the load balancer in front of Conjur would commonly have a longer timeout than the
+server itself, which can lead to Conjur closing connections even as there are pending requests and
+the proxy returning 502 errors to the client.
+[PR cyberark/conjur#2191](https://github.com/cyberark/conjur/pull/2191)
+
+#### Security
+- Upgrade bindata to 2.4.10 to resolve Unspecified Issue reported by JFrog Xray
+[cyberark/conjur#2257](https://github.com/cyberark/conjur/issues/2257)
+- Upgrade Rails to 5.2.5 to resolve CVE-2021-22885
+[cyberark/conjur#2149](https://github.com/cyberark/conjur/issues/2149)
+- Upgrade Nokogiri to 1.11.5 to resolve
+[GHSA-7rrm-v45f-jp64](https://github.com/advisories/GHSA-7rrm-v45f-jp64).
+- Upgrade Puma to 4.3.8 to resolve
+[CVE-2021-29509](https://nvd.nist.gov/vuln/detail/CVE-2021-29509).
+- Upgrade Bundler to 2.2.18 to resolve
+[CVE-2020-36327](https://nvd.nist.gov/vuln/detail/CVE-2020-36327).
+
+### [cyberark/conjur-service-broker v1.2.0](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.0) (2021-06-09)
+
+#### Added
+- Service Broker API spec 2.15 and above provide organization_name and space_name.
+If these are available, they are added as annotations on the organization and space policies
+that are created in Conjur. Note that this requires Conjur Open Source v1.3.7+ and Conjur
+Enterprise (formerly Dynamic Access Provider) v11.3.0+; prior to these versions, Conjur
+did not support adding annotations to policy resources.
+[cyberark/conjur-service-broker#238](https://github.com/cyberark/conjur-service-broker/issues/238)
+
+#### Security
+- Updated puma to 5.3.1 to resolve GHSA-q28m-8xjw-8vr5
+[cyberark/conjur-service-broker#246](https://github.com/cyberark/conjur-service-broker/issues/246)
+- Updated nokogiri to 1.11.5 to resolve GHSA-7rrm-v45f-jp64
+[cyberark/conjur-service-broker#246](https://github.com/cyberark/conjur-service-broker/issues/246)
+- Updated rails packages (activesupport, railties, actionview) to 5.2.4.6 to resolve CVE-2021-22885
+[cyberark/conjur-service-broker#241](https://github.com/cyberark/conjur-service-broker/issues/241)
 
 ### [cyberark/summon-conjur v0.5.5](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5) (2021-06-01)
 
