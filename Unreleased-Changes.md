@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-06-16
+## Generated 2021-06-17
 
 ## Table of Contents
 
@@ -33,7 +33,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.0...HEAD)
 - [cyberark/conjur-service-broker v1.2.0 (2021-06-09)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.0)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.0...HEAD)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.19.1...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.20.0 (2021-06-16)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.20.0)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.20.0...HEAD)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.3...HEAD)
 
 ### DevOps Tools
@@ -111,6 +112,22 @@ did not support adding annotations to policy resources.
 [cyberark/conjur-service-broker#246](https://github.com/cyberark/conjur-service-broker/issues/246)
 - Updated rails packages (activesupport, railties, actionview) to 5.2.4.6 to resolve CVE-2021-22885
 [cyberark/conjur-service-broker#241](https://github.com/cyberark/conjur-service-broker/issues/241)
+
+### [cyberark/conjur-authn-k8s-client v0.20.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.20.0) (2021-06-16)
+
+#### Changed
+- The CAKC048 log message now shows the release version for release builds
+and no longer includes the git commit hash in the log output.
+[cyberark/conjur-authn-k8s-client#196](https://github.com/cyberark/conjur-authn-k8s-client/issues/196)
+- RH base image is now ubi8/ubi instead of rhel7/rhel.
+[cyberark/conjur-authn-k8s-client#324](https://github.com/cyberark/conjur-authn-k8s-client/pull/324)
+
+#### Fixed
+- Fixes bug in error handling within the VerifyFileExists method that resulted in a
+panic when the error from os.Stat was not ErrNotExist. The fix includes introducing
+the CAKC058 error and log message for a file permissions error and theCAKC059 error
+and log message for when the path to a file exists but is not a regular file.
+[cyberark/conjur-authn-k8s-client#252](https://github.com/cyberark/conjur-authn-k8s-client/issues/252)
 
 ### [cyberark/summon-conjur v0.5.5](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5) (2021-06-01)
 
