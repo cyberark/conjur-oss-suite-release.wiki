@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-06-24
+## Generated 2021-06-25
 
 ## Table of Contents
 
@@ -30,7 +30,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
-- [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.0...HEAD)
+- [cyberark/cloudfoundry-conjur-buildpack v2.2.1 (2020-06-24)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.1)
 - [cyberark/conjur-service-broker v1.2.0 (2021-06-09)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.0)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.0...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.20.0 (2021-06-16)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.20.0)
@@ -94,6 +94,15 @@ the proxy returning 502 errors to the client.
 [CVE-2021-29509](https://nvd.nist.gov/vuln/detail/CVE-2021-29509).
 - Upgrade Bundler to 2.2.18 to resolve
 [CVE-2020-36327](https://nvd.nist.gov/vuln/detail/CVE-2020-36327).
+
+### [cyberark/cloudfoundry-conjur-buildpack v2.2.1](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.1) (2020-06-24)
+
+#### Fixed
+- Fixed scrambled error messages (e.g. with invalid line numbers) that were
+generated whenever the Cloudfoundry Buildpack encountered errors while
+parsing environment variable settings after retrieving secrets variables
+from Conjur.
+[cyberark/cloudfoundry-conjur-buildpack#120](https://github.com/cyberark/cloudfoundry-conjur-buildpack/issues/120)
 
 ### [cyberark/conjur-service-broker v1.2.0](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.0) (2021-06-09)
 
