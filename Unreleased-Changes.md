@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-06-25
+## Generated 2021-06-26
 
 ## Table of Contents
 
@@ -15,7 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.11.7 (2021-06-08)](https://github.com/cyberark/conjur/releases/tag/v1.11.7)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.11.7...HEAD)
+- [cyberark/conjur v1.12.0 (2021-06-25)](https://github.com/cyberark/conjur/releases/tag/v1.12.0)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.1.1...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
@@ -34,7 +34,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker v1.2.0 (2021-06-09)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.0)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.0...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.20.0 (2021-06-16)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.20.0)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.20.0...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.21.0 (2021-06-25)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.21.0)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.3...HEAD)
 
 ### DevOps Tools
@@ -95,6 +95,24 @@ the proxy returning 502 errors to the client.
 - Upgrade Bundler to 2.2.18 to resolve
 [CVE-2020-36327](https://nvd.nist.gov/vuln/detail/CVE-2020-36327).
 
+### [cyberark/conjur v1.12.0](https://github.com/cyberark/conjur/releases/tag/v1.12.0) (2021-06-25)
+
+#### Added
+- The JWT Authenticator (authn-jwt) supports authenticating third-party vendors that utilize JWT.
+See [design](https://github.com/cyberark/conjur/blob/master/design/authenticators/authn_jwt/authn_jwt_solution_design.md)
+
+#### Changed
+- Parsing a Conjur config with invalid YAML content now outputs a more user
+friendly error message without a stack trace.
+[cyberark/conjur#2256](https://github.com/cyberark/conjur/issues/2256)
+- Set the Puma process explicitly to reliably restart the correct process
+when the Conjur configuration is reloaded.
+[cyberark/conjur#2291](https://github.com/cyberark/conjur/pull/2291)
+
+#### Security
+- Upgrade bindata to 2.4.10 to resolve Unspecified Issue reported by JFrog Xray
+[cyberark/conjur#2257](https://github.com/cyberark/conjur/issues/2257)
+
 ### [cyberark/cloudfoundry-conjur-buildpack v2.2.1](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.1) (2020-06-24)
 
 #### Fixed
@@ -137,6 +155,15 @@ panic when the error from os.Stat was not ErrNotExist. The fix includes introduc
 the CAKC058 error and log message for a file permissions error and theCAKC059 error
 and log message for when the path to a file exists but is not a regular file.
 [cyberark/conjur-authn-k8s-client#252](https://github.com/cyberark/conjur-authn-k8s-client/issues/252)
+
+### [cyberark/conjur-authn-k8s-client v0.21.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.21.0) (2021-06-25)
+
+#### Added
+- Introduces the conjur-config-cluster-prep and conjur-config-namespace-prep Helm charts.
+Together these charts simplify the deployment of Conjur-authenticated applications as part of
+the [Simplified Client Configuration](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/design/simple-client-configuration.md) feature.
+[cyberark/conjur-authn-k8s-client#232](https://github.com/cyberark/conjur-authn-k8s-client/issues/232)
+[cyberark/conjur-authn-k8s-client#249](https://github.com/cyberark/conjur-authn-k8s-client/issues/249)
 
 ### [cyberark/summon-conjur v0.5.5](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5) (2021-06-01)
 
