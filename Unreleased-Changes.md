@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-06-30
+## Generated 2021-07-01
 
 ## Table of Contents
 
@@ -36,7 +36,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.0...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.20.0 (2021-06-16)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.20.0)
 - [cyberark/conjur-authn-k8s-client v0.21.0 (2021-06-25)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.21.0)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.3...HEAD)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.21.0...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.1.4 (2021-06-30)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.4)
 
 ### DevOps Tools
 
@@ -47,7 +48,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.3...HEAD)
+- [cyberark/secretless-broker v1.7.4 (2021-06-30)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.4)
 
 ### Summon
 
@@ -101,6 +102,10 @@ the proxy returning 502 errors to the client.
 #### Added
 - The JWT Authenticator (authn-jwt) supports authenticating third-party vendors that utilize JWT.
 See [design](https://github.com/cyberark/conjur/blob/master/design/authenticators/authn_jwt/authn_jwt_solution_design.md)
+- Set MAX_REQUESTS_PER_CONNECTION to infinity and introduced an
+environment variable to allow users to set their own value,
+see PR for further information:
+[cyberark/conjur#2282](https://github.com/cyberark/conjur/issues/2282)
 
 #### Changed
 - Parsing a Conjur config with invalid YAML content now outputs a more user
@@ -165,6 +170,18 @@ Together these charts simplify the deployment of Conjur-authenticated applicatio
 the [Simplified Client Configuration](https://github.com/cyberark/conjur-authn-k8s-client/blob/master/design/simple-client-configuration.md) feature.
 [cyberark/conjur-authn-k8s-client#232](https://github.com/cyberark/conjur-authn-k8s-client/issues/232)
 [cyberark/conjur-authn-k8s-client#249](https://github.com/cyberark/conjur-authn-k8s-client/issues/249)
+
+### [cyberark/secrets-provider-for-k8s v1.1.4](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.4) (2021-06-30)
+
+#### Changed
+- Update RH base image to ubi8/ubi instead of rhel7/rhel.
+[PR cyberark/secrets-provider-for-k8s#328](https://github.com/cyberark/secrets-provider-for-k8s/pull/328)
+
+### [cyberark/secretless-broker v1.7.4](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.4) (2021-06-30)
+
+#### Changed
+- Update RH base image to ubi8/ubi instead of rhel7/rhel.
+[PR cyberark/secretless-broker#1411](https://github.com/cyberark/secretless-broker/pull/1411)
 
 ### [cyberark/summon-conjur v0.5.5](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5) (2021-06-01)
 
