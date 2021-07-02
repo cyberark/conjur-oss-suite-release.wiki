@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-07-01
+## Generated 2021-07-02
 
 ## Table of Contents
 
@@ -22,7 +22,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur SDK
 
-- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.3...HEAD)
+- [cyberark/conjur-cli v6.2.4 (2021-07-01)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.4)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.0.0...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.7.1...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
@@ -118,6 +118,12 @@ when the Conjur configuration is reloaded.
 #### Security
 - Upgrade bindata to 2.4.10 to resolve Unspecified Issue reported by JFrog Xray
 [cyberark/conjur#2257](https://github.com/cyberark/conjur/issues/2257)
+
+### [cyberark/conjur-cli v6.2.4](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.4) (2021-07-01)
+
+#### Changed
+- Upgraded conjur-api dependency to 5.3.5.
+[cyberark/conjur-cli#310](https://github.com/cyberark/conjur-cli/issues/310)
 
 ### [cyberark/cloudfoundry-conjur-buildpack v2.2.1](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.1) (2020-06-24)
 
