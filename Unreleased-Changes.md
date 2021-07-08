@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-07-07
+## Generated 2021-07-08
 
 ## Table of Contents
 
@@ -49,6 +49,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.4 (2021-06-30)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.4)
+- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.4...HEAD)
 
 ### Summon
 
