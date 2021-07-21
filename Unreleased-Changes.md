@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-07-20
+## Generated 2021-07-21
 
 ## Table of Contents
 
@@ -50,7 +50,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Summon
 
-- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.8.4...HEAD)
+- [cyberark/summon v0.9.0 (2021-07-19)](https://github.com/cyberark/summon/releases/tag/v0.9.0)
+- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.9.0...HEAD)
 - [cyberark/summon-conjur v0.5.5 (2021-06-01)](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5)
 - [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.5...HEAD)
 
@@ -116,6 +117,17 @@ did not support adding annotations to policy resources.
 #### Changed
 - Update RH base image to ubi8/ubi instead of rhel7/rhel.
 [PR cyberark/secretless-broker#1411](https://github.com/cyberark/secretless-broker/pull/1411)
+
+### [cyberark/summon v0.9.0](https://github.com/cyberark/summon/releases/tag/v0.9.0) (2021-07-19)
+
+#### Added
+- Build for Apple M1 silicon.
+[cyberark/summon#216](https://github.com/cyberark/summon/issues/216)
+
+#### Fixed
+- Default provider path can be overridden via the SUMMON_PROVIDER_PATH environment variable,
+resolving an issue where providers cannot be found when installed via homebrew in a non-default location.
+[cyberark/summon#213](https://github.com/cyberark/summon/issues/213)
 
 ### [cyberark/summon-conjur v0.5.5](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5) (2021-06-01)
 
