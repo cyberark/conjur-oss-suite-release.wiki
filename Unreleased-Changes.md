@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-07-29
+## Generated 2021-07-30
 
 ## Table of Contents
 
@@ -15,7 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.12.0 (2021-06-25)](https://github.com/cyberark/conjur/releases/tag/v1.12.0)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.12.0...HEAD)
+- [cyberark/conjur v1.13.0 (2021-07-29)](https://github.com/cyberark/conjur/releases/tag/v1.13.0)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.1.1...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
@@ -81,6 +81,24 @@ when the Conjur configuration is reloaded.
 #### Security
 - Upgrade bindata to 2.4.10 to resolve Unspecified Issue reported by JFrog Xray
 [cyberark/conjur#2257](https://github.com/cyberark/conjur/issues/2257)
+
+### [cyberark/conjur v1.13.0](https://github.com/cyberark/conjur/releases/tag/v1.13.0) (2021-07-29)
+
+#### Added
+- Added enforced claims support to JWT generic vendor configuration. [ONYX-10520](https://ca-il-jira.il.cyber-ark.com:8443/browse/ONYX-10520)
+- Added claims mapping support to JWT generic vendor configuration. [ONYX-10850](https://ca-il-jira.il.cyber-ark.com:8443/browse/ONYX-10850)
+- Added audience check to JWT generic vendor configuration. [ONYX-10512](https://ca-il-jira.il.cyber-ark.com:8443/browse/ONYX-10512)
+
+#### Security
+- Bump cyberark/ubi-ruby-fips from 1.0.3 to 1.0.4 to address CVE-2021-33910.
+[cyberark/conjur#2333](https://github.com/cyberark/conjur/issues/2333)
+- Upgraded addressable in ./Gemfile.lock and ./docs/Gemfile.lock to 2.8.0 to resolve
+GHSA-jxhc-q857-3j6g [cyberark/conjur#2311](https://github.com/cyberark/conjur/pull/2311)
+- Previously, OIDC authentication requests that included a user ID in the URL
+path would return a Conjur access token without requiring a valid OIDC token
+in the request. OIDC authentication requests that attempt to include a user ID
+in the URL path now return a 404 Not Found response.
+[Security Bulletin](https://github.com/cyberark/conjur/security/advisories/GHSA-6xj8-59gr-4jp3)
 
 ### [cyberark/conjur-cli v6.2.4](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.4) (2021-07-01)
 
