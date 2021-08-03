@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-08-02
+## Generated 2021-08-03
 
 ## Table of Contents
 
@@ -32,7 +32,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-service-broker v1.2.0 (2021-06-09)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.0)
-- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.0...HEAD)
+- [cyberark/conjur-service-broker v1.2.1 (2021-08-02)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.1)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.21.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.1.4 (2021-06-30)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.4)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.4...HEAD)
@@ -126,6 +126,15 @@ did not support adding annotations to policy resources.
 [cyberark/conjur-service-broker#246](https://github.com/cyberark/conjur-service-broker/issues/246)
 - Updated rails packages (activesupport, railties, actionview) to 5.2.4.6 to resolve CVE-2021-22885
 [cyberark/conjur-service-broker#241](https://github.com/cyberark/conjur-service-broker/issues/241)
+
+### [cyberark/conjur-service-broker v1.2.1](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.1) (2021-08-02)
+
+#### Fixed
+- The service broker's ./manifest.yml now explicitly specifies a pinned version of the Ruby Buildpack,
+[ruby-buildpack.git#v1.8.37](https://github.com/cloudfoundry/ruby-buildpack/releases/tag/v1.8.37),
+to ensure the pinned Ruby version in the Gemfile is available when the the service broker is deployed
+onto TAS foundation.
+[cyberark/conjur-service-broker#254](https://github.com/cyberark/conjur-service-broker/issues/254)
 
 ### [cyberark/secrets-provider-for-k8s v1.1.4](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.4) (2021-06-30)
 
