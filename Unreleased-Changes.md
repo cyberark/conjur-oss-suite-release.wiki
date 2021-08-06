@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-08-05
+## Generated 2021-08-06
 
 ## Table of Contents
 
@@ -47,7 +47,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.4 (2021-06-30)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.4)
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.4...HEAD)
+- [cyberark/secretless-broker v1.7.5 (2021-08-04)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.5)
 
 ### Summon
 
@@ -147,6 +147,14 @@ onto TAS foundation.
 #### Changed
 - Update RH base image to ubi8/ubi instead of rhel7/rhel.
 [PR cyberark/secretless-broker#1411](https://github.com/cyberark/secretless-broker/pull/1411)
+
+### [cyberark/secretless-broker v1.7.5](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.5) (2021-08-04)
+
+#### Security
+- Updated addressable to 2.8.0 in docs/Gemfile.lock to resolve GHSA-jxhc-q857-3j6g
+[cyberark/secretless-broker#1418](https://github.com/cyberark/secretless-broker/pull/1418)
+- Updated github.com/gogo/protobuf to 1.3.2 to resolve CVE-2021-3121
+[cyberark/secretless-broker#1418](https://github.com/cyberark/secretless-broker/pull/1418)
 
 ### [cyberark/summon v0.9.0](https://github.com/cyberark/summon/releases/tag/v0.9.0) (2021-07-19)
 
