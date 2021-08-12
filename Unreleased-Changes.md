@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-08-11
+## Generated 2021-08-12
 
 ## Table of Contents
 
@@ -54,7 +54,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/summon v0.9.0 (2021-07-19)](https://github.com/cyberark/summon/releases/tag/v0.9.0)
 - [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.9.0...HEAD)
 - [cyberark/summon-conjur v0.5.5 (2021-06-01)](https://github.com/cyberark/summon-conjur/releases/tag/v0.5.5)
-- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.5.5...HEAD)
+- [cyberark/summon-conjur v0.6.0 (2021-08-11)](https://github.com/cyberark/summon-conjur/releases/tag/v0.6.0)
 
 ## Unreleased Changes
 
@@ -172,3 +172,9 @@ resolving an issue where providers cannot be found when installed via homebrew i
 #### Security
 - Update golang.org/x/crypto to address CVE-2020-29652.
 [PR cyberark/summon-conjur#84](https://github.com/cyberark/summon-conjur/pull/84)
+
+### [cyberark/summon-conjur v0.6.0](https://github.com/cyberark/summon-conjur/releases/tag/v0.6.0) (2021-08-11)
+
+#### Added
+- Build for Apple M1 silicon.
+[cyberark/summon-conjur#88](https://github.com/cyberark/summon-conjur/issues/88)
