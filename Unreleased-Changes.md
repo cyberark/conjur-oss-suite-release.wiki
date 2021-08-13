@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-08-12
+## Generated 2021-08-13
 
 ## Table of Contents
 
@@ -42,7 +42,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/ansible-conjur-collection @HEAD](https://github.com/cyberark/ansible-conjur-collection/compare/v1.1.0...HEAD)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
-- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.5.0...HEAD)
+- [cyberark/terraform-provider-conjur v0.6.0 (2021-08-12)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.0)
 
 ### Secretless Broker
 
@@ -141,6 +141,12 @@ onto TAS foundation.
 #### Changed
 - Update RH base image to ubi8/ubi instead of rhel7/rhel.
 [PR cyberark/secrets-provider-for-k8s#328](https://github.com/cyberark/secrets-provider-for-k8s/pull/328)
+
+### [cyberark/terraform-provider-conjur v0.6.0](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.0) (2021-08-12)
+
+#### Added
+- Build for Apple M1 silicon.
+[cyberark/terraform-provider-conjur#84](https://github.com/cyberark/terraform-provider-conjur/issues/84)
 
 ### [cyberark/secretless-broker v1.7.4](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.4) (2021-06-30)
 
