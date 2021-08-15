@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-08-14
+## Generated 2021-08-15
 
 ## Table of Contents
 
@@ -35,7 +35,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker v1.2.1 (2021-08-02)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.1)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.21.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.1.4 (2021-06-30)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.4)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.4...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.1.5 (2021-08-13)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.5)
 
 ### DevOps Tools
 
@@ -141,6 +141,21 @@ onto TAS foundation.
 #### Changed
 - Update RH base image to ubi8/ubi instead of rhel7/rhel.
 [PR cyberark/secrets-provider-for-k8s#328](https://github.com/cyberark/secrets-provider-for-k8s/pull/328)
+
+### [cyberark/secrets-provider-for-k8s v1.1.5](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.5) (2021-08-13)
+
+#### Added
+- Adds Helm chart option to use an independently installed Conjur Connect
+ConfigMap instead of configuring Conjur connection parameters via environment
+variables.
+[cyberark/secrets-provider-for-k8s#349](https://github.com/cyberark/secrets-provider-for-k8s/pull/349)
+- Adds Helm chart option to explicitly set the Secrets Provider Job name.
+[cyberark/secrets-provider-for-k8s#352](https://github.com/cyberark/secrets-provider-for-k8s/pull/352)
+
+#### Security
+- Upgrades base Alpine image used for Secrets Provider container image to
+v3.14 to resolve CVE-2021-36159.
+[cyberark/secrets-provider-for-k8s#354](https://github.com/cyberark/secrets-provider-for-k8s/pull/354)
 
 ### [cyberark/terraform-provider-conjur v0.6.0](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.0) (2021-08-12)
 
