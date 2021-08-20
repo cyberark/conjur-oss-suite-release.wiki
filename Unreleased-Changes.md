@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-08-19
+## Generated 2021-08-20
 
 ## Table of Contents
 
@@ -28,6 +28,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
+- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.1...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.21.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.1.5 (2021-08-13)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.5)
 
@@ -39,6 +40,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
+- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.5...HEAD)
 
 ### Summon
 
