@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-09-02
+## Generated 2021-09-03
 
 ## Table of Contents
 
@@ -38,6 +38,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/ansible-conjur-collection @HEAD](https://github.com/cyberark/ansible-conjur-collection/compare/v1.1.0...HEAD)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
+- [cyberark/terraform-provider-conjur v0.6.1 (2021-09-02)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.1)
+- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.6.2...HEAD)
 
 ### Secretless Broker
 
@@ -66,3 +68,8 @@ variables.
 - Upgrades base Alpine image used for Secrets Provider container image to
 v3.14 to resolve CVE-2021-36159.
 [cyberark/secrets-provider-for-k8s#354](https://github.com/cyberark/secrets-provider-for-k8s/pull/354)
+
+### [cyberark/terraform-provider-conjur v0.6.1](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.1) (2021-09-02)
+
+#### Changed
+- Archive format changed to support publishing to registry.terraform.io
