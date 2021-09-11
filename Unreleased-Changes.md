@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-09-10
+## Generated 2021-09-11
 
 ## Table of Contents
 
@@ -22,7 +22,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur-api-dotnet v2.1.0 (2021-09-08)](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v2.1.0)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.0...HEAD)
-- [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.7.1...HEAD)
+- [cyberark/conjur-api-go v0.8.0 (2021-09-10)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.8.0)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v7.0.1...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.5...HEAD)
@@ -59,6 +59,18 @@ as part of the OSS Suite:
 
 #### Added
 - Add parameter to the function Policy::LoadPolicy() to allow a different load method other than POST. POST being the default value. Currently Conjur supports POST, PUT and PATCH
+
+### [cyberark/conjur-api-go v0.8.0](https://github.com/cyberark/conjur-api-go/releases/tag/v0.8.0) (2021-09-10)
+
+#### Added
+- New check in RetrieveBatchSecretSafe method which will return an error if the Content-Type header
+is not set in the response (this indicates Conjur is out of date with the client).
+[cyberark/conjur-api-go#104](https://github.com/cyberark/conjur-api-go/issues/104)
+
+#### Changed
+- RetrieveBatchSecretsSafe method is updated to use the Accept-Encoding header
+instead of Accept, consistent with [recent updates on the Conjur server](https://github.com/cyberark/conjur/pull/2065).
+[cyberark/conjur-api-go#99](https://github.com/cyberark/conjur-api-go/issues/99)
 
 ### [cyberark/secrets-provider-for-k8s v1.1.5](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.5) (2021-08-13)
 
