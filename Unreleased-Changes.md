@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-09-13
+## Generated 2021-09-14
 
 ## Table of Contents
 
@@ -15,7 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.13.0...HEAD)
-- [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.1.1...HEAD)
+- [cyberark/conjur-openapi-spec v5.2.0 (2021-09-08)](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.2.0)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
 ### Conjur SDK
@@ -30,7 +30,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.1...HEAD)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.21.0...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.21.1 (2021-09-09)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.21.1)
 - [cyberark/secrets-provider-for-k8s v1.1.5 (2021-08-13)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.5)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.5...HEAD)
 
@@ -44,7 +44,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.5...HEAD)
+- [cyberark/secretless-broker v1.7.6 (2021-09-10)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.6)
 
 ### Summon
 
@@ -54,6 +54,30 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-openapi-spec v5.2.0](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.2.0) (2021-09-08)
+
+#### Added
+- New JWT authenticator endpoints have been added to the spec.
+[cyberark/conjur-openapi-spec#193](https://github.com/cyberark/conjur-openapi-spec/pull/193)
+
+#### Changed
+- Consolidate bin/integration_test and bin/test_enterprise into bin/test_integration.
+Renamed bin/api_test to bin/test_api_contract and bin/start to bin/dev to maintain
+repository- and company-wide script convention.
+[cyberark/conjur-openapi-spec#166](https://github.com/cyberark/conjur-openapi-spec/issues/166)
+- Remove Bad Gateway error code from authn-oidc error codes following [cyberark/conjur#2360](https://github.com/cyberark/conjur/pull/2360)
+[cyberark/conjur-openapi-spec#204](https://github.com/cyberark/conjur-openapi-spec/pull/204)
+
+#### Fixed
+- Request body details for secret creation so all clients can properly set secrets. This changes
+the MIME type of the request body to application/octet-stream in place of text plain,
+allowing for proper binary secrets in clients (format: binary is broken in some clients).
+[cyberark/conjur-openapi-spec#187](https://github.com/cyberark/conjur-openapi-spec/pull/187)
+- Authentication methods not requiring any API authentication (conjurAuth, basicAuth, etc) now
+specify an empty list as the security field ensuring utilities dont assume all authentication
+types are valid.
+[cyberark/conjur-openapi-spec#196](https://github.com/cyberark/conjur-openapi-spec/pull/196)
 
 ### [cyberark/conjur-api-dotnet v2.1.0](https://github.com/cyberark/conjur-api-dotnet/releases/tag/v2.1.0) (2021-09-08)
 
@@ -71,6 +95,14 @@ is not set in the response (this indicates Conjur is out of date with the client
 - RetrieveBatchSecretsSafe method is updated to use the Accept-Encoding header
 instead of Accept, consistent with [recent updates on the Conjur server](https://github.com/cyberark/conjur/pull/2065).
 [cyberark/conjur-api-go#99](https://github.com/cyberark/conjur-api-go/issues/99)
+
+### [cyberark/conjur-authn-k8s-client v0.21.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.21.1) (2021-09-09)
+
+#### Security
+- Upgrades Openssl in Alpine to resolve CVE-2021-3711.
+[cyberark/conjur-authn-k8s-client#392](https://github.com/cyberark/conjur-authn-k8s-client/issues/392)
+- Upgrades Alpine to v3.14 to resolve CVE-2021-36159.
+[cyberark/conjur-authn-k8s-client#374](https://github.com/cyberark/conjur-authn-k8s-client/issues/374)
 
 ### [cyberark/secrets-provider-for-k8s v1.1.5](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.5) (2021-08-13)
 
@@ -91,3 +123,9 @@ v3.14 to resolve CVE-2021-36159.
 
 #### Changed
 - Archive format changed to support publishing to registry.terraform.io
+
+### [cyberark/secretless-broker v1.7.6](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.6) (2021-09-10)
+
+#### Added
+- Secretless and secretless-redhat containers now use Alpine 3.14 as their base
+image. [PR cyberark/secretless-broker#1423](https://github.com/cyberark/secretless-broker/pull/1423)
