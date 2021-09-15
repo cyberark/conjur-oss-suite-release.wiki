@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-09-14
+## Generated 2021-09-15
 
 ## Table of Contents
 
@@ -14,7 +14,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.13.0...HEAD)
+- [cyberark/conjur v1.13.1 (2021-09-13)](https://github.com/cyberark/conjur/releases/tag/v1.13.1)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.13.1...HEAD)
 - [cyberark/conjur-openapi-spec v5.2.0 (2021-09-08)](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.2.0)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
@@ -54,6 +55,17 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.13.1](https://github.com/cyberark/conjur/releases/tag/v1.13.1) (2021-09-13)
+
+#### Changed
+- OIDC based authenticators no longer return Bad Gateway and Gateway Timeout http error codes.
+Unauthorised is returned instead.
+[cyberark/conjur#2360](https://github.com/cyberark/conjur/pull/2360)
+
+#### Fixed
+- Fix bug of cache not working in authn jwt. [cyberark/conjur#2353](https://github.com/cyberark/conjur/pull/2353)
+- Fix bug authn-jwt now appears in installed authenticators list of authenticators endpoint output. [cyberark/conjur#2365](https://github.com/cyberark/conjur/pull/2365)
 
 ### [cyberark/conjur-openapi-spec v5.2.0](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.2.0) (2021-09-08)
 
