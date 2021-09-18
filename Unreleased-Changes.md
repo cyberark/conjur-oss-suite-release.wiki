@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-09-17
+## Generated 2021-09-18
 
 ## Table of Contents
 
@@ -31,7 +31,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.1...HEAD)
-- [cyberark/conjur-authn-k8s-client v0.21.1 (2021-09-09)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.21.1)
+- [cyberark/conjur-authn-k8s-client v0.22.0 (2021-09-17)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.22.0)
 - [cyberark/secrets-provider-for-k8s v1.1.5 (2021-08-13)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.5)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.5...HEAD)
 
@@ -46,6 +46,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.6 (2021-09-10)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.6)
+- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.6...HEAD)
 
 ### Summon
 
@@ -108,7 +109,13 @@ is not set in the response (this indicates Conjur is out of date with the client
 instead of Accept, consistent with [recent updates on the Conjur server](https://github.com/cyberark/conjur/pull/2065).
 [cyberark/conjur-api-go#99](https://github.com/cyberark/conjur-api-go/issues/99)
 
-### [cyberark/conjur-authn-k8s-client v0.21.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.21.1) (2021-09-09)
+### [cyberark/conjur-authn-k8s-client v0.22.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.22.0) (2021-09-17)
+
+#### Added
+- Introduces the conjur-config-cluster-prep.yaml and conjur-config-namespace-prep.yaml raw Kubernetes manifests generated from their corresponding Helm charts. These manifests provide an alternative method of configuring a Kubernetes cluster for the deployment of Conjur-authenticated applications for users unable to use  Helm in their environment.
+[cyberark/conjur-authn-k8s-client#338](https://github.com/cyberark/conjur-authn-k8s-client/issues/338)
+- Added user-configurable Helm values for the names of resources created by the conjur-config-namespace-prep Helm chart
+[cyberark/conjur-authn-k8s-client#383](https://github.com/cyberark/conjur-authn-k8s-client/issues/383)
 
 #### Security
 - Upgrades Openssl in Alpine to resolve CVE-2021-3711.
