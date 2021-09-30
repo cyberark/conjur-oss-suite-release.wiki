@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-09-29
+## Generated 2021-09-30
 
 ## Table of Contents
 
@@ -19,6 +19,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur SDK
 
+- [cyberark/conjur-cli v6.2.5 (2021-09-29)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.5)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.0...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v7.0.1...HEAD)
@@ -49,3 +50,9 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-cli v6.2.5](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.5) (2021-09-29)
+
+#### Fixed
+- Upgraded highline dependency to fix deprecation warning.
+[cyberark/conjur-cli#330](https://github.com/cyberark/conjur-cli/pull/330)
