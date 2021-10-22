@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-10-21
+## Generated 2021-10-22
 
 ## Table of Contents
 
@@ -14,6 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
+- [cyberark/conjur v1.13.2 (2021-10-13)](https://github.com/cyberark/conjur/releases/tag/v1.13.2)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.13.2...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
@@ -50,6 +51,17 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.13.2](https://github.com/cyberark/conjur/releases/tag/v1.13.2) (2021-10-13)
+
+#### Security
+- GCP Authenticator: When defining the host using the instance-name annotation,
+you now need to define at least one additional annotation.
+[cyberark/ONYX-9442](https://ca-il-jira.il.cyber-ark.com:8443/browse/ONYX-9442)
+- Updated nokogiri to 1.12.5 in both Gemfile.lock and docs/Gemfile.lock to resolve
+[CVE-2021-41098](https://github.com/advisories/GHSA-2rr5-8q37-2w7h)
+[cyberark/conjur#2376](https://github.com/cyberark/conjur/pull/2376)
+[cyberark/conjur#2377](https://github.com/cyberark/conjur/pull/2377)
 
 ### [cyberark/conjur-cli v6.2.5](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.5) (2021-09-29)
 
