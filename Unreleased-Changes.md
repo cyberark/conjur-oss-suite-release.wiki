@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-10-27
+## Generated 2021-10-28
 
 ## Table of Contents
 
@@ -16,6 +16,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur v1.13.2 (2021-10-13)](https://github.com/cyberark/conjur/releases/tag/v1.13.2)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.13.2...HEAD)
+- [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.2.0...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
 ### Conjur SDK
