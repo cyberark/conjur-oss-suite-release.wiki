@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-10-29
+## Generated 2021-10-30
 
 ## Table of Contents
 
@@ -56,6 +56,9 @@ as part of the OSS Suite:
 ### [cyberark/conjur v1.13.2](https://github.com/cyberark/conjur/releases/tag/v1.13.2) (2021-10-13)
 
 #### Security
+- Updated puma to 5.5.1 to close
+[GHSA-48w2-rm65-62xx](https://github.com/puma/puma/security/advisories/GHSA-48w2-rm65-62xx).
+We were not vulnerable to this issue. [cyberark/conjur#2385](https://github.com/cyberark/conjur/pull/2385)
 - GCP Authenticator: When defining the host using the instance-name annotation,
 you now need to define at least one additional annotation.
 [cyberark/ONYX-9442](https://ca-il-jira.il.cyber-ark.com:8443/browse/ONYX-9442)
