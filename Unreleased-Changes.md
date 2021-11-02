@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-11-01
+## Generated 2021-11-02
 
 ## Table of Contents
 
@@ -22,6 +22,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur SDK
 
 - [cyberark/conjur-cli v6.2.5 (2021-09-29)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.5)
+- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/conjur-cli/compare/v6.2.5...HEAD)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.0...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v7.0.1...HEAD)
@@ -31,7 +32,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.1...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.22.0...HEAD)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.5...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.1.6 (2021-10-29)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.6)
 
 ### DevOps Tools
 
@@ -47,6 +48,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Summon
 
 - [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.9.0...HEAD)
+- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.6.0...HEAD)
 
 ## Unreleased Changes
 
@@ -72,3 +74,21 @@ you now need to define at least one additional annotation.
 #### Fixed
 - Upgraded highline dependency to fix deprecation warning.
 [cyberark/conjur-cli#330](https://github.com/cyberark/conjur-cli/pull/330)
+
+### [cyberark/secrets-provider-for-k8s v1.1.6](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.1.6) (2021-10-29)
+
+#### Added
+- Adds support for Secrets Provider M1 Push-to-File feature, Community release.
+[cyberark/secrets-provider-for-k8s#358](https://github.com/cyberark/secrets-provider-for-k8s/pull/358)
+[cyberark/secrets-provider-for-k8s#359](https://github.com/cyberark/secrets-provider-for-k8s/pull/359)
+[cyberark/secrets-provider-for-k8s#362](https://github.com/cyberark/secrets-provider-for-k8s/pull/362)
+[cyberark/secrets-provider-for-k8s#363](https://github.com/cyberark/secrets-provider-for-k8s/pull/363)
+[cyberark/secrets-provider-for-k8s#364](https://github.com/cyberark/secrets-provider-for-k8s/pull/364)
+[cyberark/secrets-provider-for-k8s#366](https://github.com/cyberark/secrets-provider-for-k8s/pull/366)
+[cyberark/secrets-provider-for-k8s#367](https://github.com/cyberark/secrets-provider-for-k8s/pull/367)
+[cyberark/secrets-provider-for-k8s#368](https://github.com/cyberark/secrets-provider-for-k8s/pull/368)
+[cyberark/secrets-provider-for-k8s#376](https://github.com/cyberark/secrets-provider-for-k8s/pull/376)
+[cyberark/secrets-provider-for-k8s#377](https://github.com/cyberark/secrets-provider-for-k8s/pull/377)
+[cyberark/secrets-provider-for-k8s#378](https://github.com/cyberark/secrets-provider-for-k8s/pull/378)
+- Support for OpenShift 4.8 has been added.
+[cyberark/secrets-provider-for-k8s#360](https://github.com/cyberark/secrets-provider-for-k8s/pull/360)
