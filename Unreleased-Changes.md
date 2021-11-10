@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-11-09
+## Generated 2021-11-10
 
 ## Table of Contents
 
@@ -15,7 +15,8 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.13.2 (2021-10-13)](https://github.com/cyberark/conjur/releases/tag/v1.13.2)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.13.2...HEAD)
+- [cyberark/conjur v1.14.1 (2021-11-05)](https://github.com/cyberark/conjur/releases/tag/v1.14.1)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.14.1...HEAD)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.2.0...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
@@ -71,6 +72,11 @@ you now need to define at least one additional annotation.
 [CVE-2021-41098](https://github.com/advisories/GHSA-2rr5-8q37-2w7h)
 [cyberark/conjur#2376](https://github.com/cyberark/conjur/pull/2376)
 [cyberark/conjur#2377](https://github.com/cyberark/conjur/pull/2377)
+
+### [cyberark/conjur v1.14.1](https://github.com/cyberark/conjur/releases/tag/v1.14.1) (2021-11-05)
+
+#### Fixed
+- Version bump to resolve build error on tagged master. [#2416](https://github.com/cyberark/conjur/pull/2416)
 
 ### [cyberark/conjur-cli v6.2.5](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.5) (2021-09-29)
 
