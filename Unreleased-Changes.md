@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-11-10
+## Generated 2021-11-11
 
 ## Table of Contents
 
@@ -47,7 +47,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.6...HEAD)
+- [cyberark/secretless-broker v1.7.8 (2021-11-09)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.8)
 
 ### Summon
 
@@ -101,3 +101,9 @@ you now need to define at least one additional annotation.
 [cyberark/secrets-provider-for-k8s#378](https://github.com/cyberark/secrets-provider-for-k8s/pull/378)
 - Support for OpenShift 4.8 has been added.
 [cyberark/secrets-provider-for-k8s#360](https://github.com/cyberark/secrets-provider-for-k8s/pull/360)
+
+### [cyberark/secretless-broker v1.7.8](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.8) (2021-11-09)
+
+#### Fixed
+- Version bump to resolve flakey test on tagged master.
+[cyberark/secretless-broker#1438](https://github.com/cyberark/secretless-broker/pull/1438)
