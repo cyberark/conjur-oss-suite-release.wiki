@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-11-23
+## Generated 2021-11-24
 
 ## Table of Contents
 
@@ -30,7 +30,8 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.1...HEAD)
-- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.1...HEAD)
+- [cyberark/conjur-service-broker v1.2.2 (2021-11-03)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.2)
+- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.2...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.22.0...HEAD)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.6...HEAD)
 
@@ -53,3 +54,10 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-service-broker v1.2.2](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.2) (2021-11-03)
+
+#### Security
+- Updated Nokogiri to 1.12.5-x86_64-darwin to resolve
+[CVE-2021-41098](https://github.com/advisories/GHSA-2rr5-8q37-2w7h)
+[cyberark/conjur-service-broker#257](https://github.com/cyberark/conjur-service-broker/pull/257)
