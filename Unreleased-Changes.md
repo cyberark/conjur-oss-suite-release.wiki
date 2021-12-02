@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-12-01
+## Generated 2021-12-02
 
 ## Table of Contents
 
@@ -33,7 +33,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker v1.2.2 (2021-11-03)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.2)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.2...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.22.0...HEAD)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.1.6...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.2.0 (2021-11-30)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.2.0)
 
 ### DevOps Tools
 
@@ -61,3 +61,18 @@ as part of the OSS Suite:
 - Updated Nokogiri to 1.12.5-x86_64-darwin to resolve
 [CVE-2021-41098](https://github.com/advisories/GHSA-2rr5-8q37-2w7h)
 [cyberark/conjur-service-broker#257](https://github.com/cyberark/conjur-service-broker/pull/257)
+
+### [cyberark/secrets-provider-for-k8s v1.2.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.2.0) (2021-11-30)
+
+#### Added
+- Adds validation for output filepaths and names in Push-to-File, requiring
+valid Linux filenames that are unique across all secret groups.
+[cyberark/secrets-provider-for-k8s#386](https://github.com/cyberark/secrets-provider-for-k8s/pull/386)
+- Adds support for Push-to-File annotation conjur.org/conjur-secrets-policy-path.{secret-group}.
+[cyberark/secrets-provider-for-k8s#392](https://github.com/cyberark/secrets-provider-for-k8s/pull/392)
+
+#### Changed
+- Push-to-File supports more intuitive output filepaths. Filepaths are
+no longer required to contain the hard-coded mount path /conjur/secrets, and
+can specify intermediate directories.
+[cyberark/secrets-provider-for-k8s#381](https://github.com/cyberark/secrets-provider-for-k8s/pull/381)
