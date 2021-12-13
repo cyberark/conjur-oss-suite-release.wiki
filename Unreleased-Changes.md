@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-12-12
+## Generated 2021-12-13
 
 ## Table of Contents
 
@@ -25,7 +25,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.8.0...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/conjur-api-python3/compare/v7.0.1...HEAD)
-- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.5...HEAD)
+- [cyberark/conjur-api-ruby v5.3.6 (2021-12-09)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.6)
 
 ### Platform Integrations
 
@@ -55,6 +55,12 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-api-ruby v5.3.6](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.6) (2021-12-09)
+
+#### Changed
+- Support ruby-3.0.2.
+[cyberark/conjur-api-ruby#197](https://github.com/cyberark/conjur-api-ruby/pull/197)
 
 ### [cyberark/conjur-service-broker v1.2.2](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.2) (2021-11-03)
 
