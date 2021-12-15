@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2021-12-14
+## Generated 2021-12-15
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.14.1...HEAD)
+- [cyberark/conjur v1.14.2 (2021-12-13)](https://github.com/cyberark/conjur/releases/tag/v1.14.2)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.2.0...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
@@ -56,6 +56,27 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.14.2](https://github.com/cyberark/conjur/releases/tag/v1.14.2) (2021-12-13)
+
+#### Changed
+- Failed Login now writes the error code in the log
+[#2424](https://github.com/cyberark/conjur/pull/2424)
+- Bump cyberark base images from 1.0.5 to 1.0.6
+[#2420](https://github.com/cyberark/conjur/pull/2420)
+- Bump cyberark base images from 1.0.4 to 1.0.5
+[#2418](https://github.com/cyberark/conjur/pull/2418)
+
+#### Fixed
+- Return 401 instead of 500 for invalid basic auth header.
+[#1990](https://github.com/cyberark/conjur/issues/1990)
+- Added check to stop hosts from setting passwords
+[#1920](https://github/cyberark/conjur/issues/1920)
+
+#### Security
+- Bump gems related to openid_connect stack for improving the certificate
+validation procedure during the OIDC keys discovery process
+[cyberark/ONYX-13304](https://ca-il-jira.il.cyber-ark.com:8443/browse/ONYX-13304)
 
 ### [cyberark/conjur-api-ruby v5.3.6](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.6) (2021-12-09)
 
