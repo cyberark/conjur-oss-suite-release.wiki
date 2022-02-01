@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-01-31
+## Generated 2022-02-01
 
 ## Table of Contents
 
@@ -27,7 +27,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/cyberark-conjur-cli/compare/v7.1.0...HEAD)
 - [cyberark/conjur-api-ruby v5.3.6 (2021-12-09)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.6)
-- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.6...HEAD)
+- [cyberark/conjur-api-ruby v5.3.7 (2021-12-28)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.7)
+- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.7...HEAD)
 
 ### Platform Integrations
 
@@ -78,6 +79,13 @@ as part of the OSS Suite:
 #### Changed
 - Support ruby-3.0.2.
 [cyberark/conjur-api-ruby#197](https://github.com/cyberark/conjur-api-ruby/pull/197)
+
+### [cyberark/conjur-api-ruby v5.3.7](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.7) (2021-12-28)
+
+#### Changed
+- Change addressable gem dependency.
+[cyberark/conjur-api-ruby#199](https://github.com/cyberark/conjur-api-ruby/pull/199)
+- Update to use automated release process
 
 ### [cyberark/cloudfoundry-conjur-buildpack v2.2.2](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.2) (2022-01-03)
 
