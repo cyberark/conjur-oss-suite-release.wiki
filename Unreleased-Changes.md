@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-02-01
+## Generated 2022-02-02
 
 ## Table of Contents
 
@@ -20,7 +20,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur SDK
 
-- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/cyberark-conjur-cli-docker-based/compare/v6.2.5...HEAD)
+- [cyberark/conjur-cli v6.2.6 (2022-01-31)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.6)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.0...HEAD)
 - [cyberark/conjur-api-go v0.8.1 (2021-12-16)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.8.1)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.8.1...HEAD)
@@ -65,6 +65,17 @@ as part of the OSS Suite:
 #### Added
 - Add new route for enabling authenticator with default service
 [cyberark/conjur-openapi-spec#215](https://github.com/cyberark/conjur-openapi-spec/pull/215)
+
+### [cyberark/conjur-cli v6.2.6](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.6) (2022-01-31)
+
+#### Changed
+- Allow activesupport >=6 as a dependency for ruby-3.0.2.
+[cyberark/conjur-cli#339](https://github.com/cyberark/conjur-cli/pull/339)
+- Add Ruby 3 tests in CI.
+- Set Ruby 3 as default.
+[cyberark/conjur-cli#344](https://github.com/cyberark/conjur-cli/pull/344)
+- Bump conjur-api-ruby gem.
+- Bump rake gem.
 
 ### [cyberark/conjur-api-go v0.8.1](https://github.com/cyberark/conjur-api-go/releases/tag/v0.8.1) (2021-12-16)
 
