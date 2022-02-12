@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-02-11
+## Generated 2022-02-12
 
 ## Table of Contents
 
@@ -33,8 +33,9 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack v2.2.2 (2022-01-03)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.2)
+- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.3...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.23.0 (2022-01-14)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.0)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.23.0...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.23.1 (2022-02-11)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.1)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.3.0...HEAD)
 
 ### DevOps Tools
@@ -125,6 +126,24 @@ Go package (e.g. Secretless and Secrets Provider for Kubernetes).
 #### Fixed
 - Allows the Conjur certificate path in the conjur-config-cluster-prep Helm chart to be set to
 any user specified directory. [cyberark/conjur-authn-k8s-client#434](https://github.com/cyberark/conjur-authn-k8s-client/pull/434)
+
+### [cyberark/conjur-authn-k8s-client v0.23.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.1) (2022-02-11)
+
+#### Added
+- Authenticator client logs request IP address after login error.
+[cyberark/conjur-authn-k8s-client#439](https://github.com/cyberark/conjur-authn-k8s-client/pull/439)
+
+#### Changed
+- If Cluster Prep Helm chart value authnK8s.clusterRole.create or
+authnK8s.serviceAccount.create is false, their corresponding name is no
+longer required, as these objects are not required for Authn-JWT.
+[cyberark/conjur-authn-k8s-client#445](https://github.com/cyberark/conjur-authn-k8s-client/pull/445)
+[cyberark/conjur-authn-k8s-client#452](https://github.com/cyberark/conjur-authn-k8s-client/pull/452)
+
+#### Fixed
+- Fixes bug in Namespace Prep Helm chart's conjur_connect_configmap.yaml,
+which silently accepted missing values from the referenced Golden ConfigMap.
+[cyberark/conjur-authn-k8s-client#447](https://github.com/cyberark/conjur-authn-k8s-client/pull/447)
 
 ### [cyberark/secretless-broker v1.7.9](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.9) (2022-01-14)
 
