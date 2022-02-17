@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-02-16
+## Generated 2022-02-17
 
 ## Table of Contents
 
@@ -36,7 +36,9 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.3...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.23.0 (2022-01-14)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.0)
 - [cyberark/conjur-authn-k8s-client v0.23.1 (2022-02-11)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.1)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.3.0...HEAD)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.23.1...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.4.0 (2022-02-15)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.0)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.0...HEAD)
 
 ### DevOps Tools
 
@@ -48,7 +50,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.9 (2022-01-14)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.9)
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.9...HEAD)
+- [cyberark/secretless-broker v1.7.10 (2022-02-15)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.10)
 
 ### Summon
 
@@ -145,15 +147,31 @@ longer required, as these objects are not required for Authn-JWT.
 which silently accepted missing values from the referenced Golden ConfigMap.
 [cyberark/conjur-authn-k8s-client#447](https://github.com/cyberark/conjur-authn-k8s-client/pull/447)
 
+### [cyberark/secrets-provider-for-k8s v1.4.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.0) (2022-02-15)
+
+#### Added
+- Adds support for Secrets Provider secrets rotation feature, Community release.
+[cyberark/secrets-provider-for-k8s#426](https://github.com/cyberark/secrets-provider-for-k8s/pull/426)
+[cyberark/secrets-provider-for-k8s#432](https://github.com/cyberark/secrets-provider-for-k8s/pull/432)
+- Adds support for Authn-JWT.
+[cyberark/secrets-provider-for-k8s#431](https://github.com/cyberark/secrets-provider-for-k8s/pull/431)
+[cyberark/secrets-provider-for-k8s#433](https://github.com/cyberark/secrets-provider-for-k8s/pull/433)
+
 ### [cyberark/secretless-broker v1.7.9](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.9) (2022-01-14)
 
 #### Changed
 - Use latest version of conjur-authn-k8s-client which supports JWT loging and tracing.
 [cyberark/secretless-broker#1446](https://github.com/cyberark/secretless-broker/pull/1446)
 
+### [cyberark/secretless-broker v1.7.10](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.10) (2022-02-15)
+
 #### Fixed
 - Postgres connector has been updated to propagate client options through Secretless to target server.
 [cyberark/secretless-broker#1444](https://github.com/cyberark/secretless-broker/pull/1444)
+
+#### Security
+- Updated github.com/containerd/containerd to resolve GHSA-5j5w-g665-5m35
+[cyberark/secretless-broker#1450](https://github.com/cyberark/secretless-broker/pull/1450)
 
 ### [cyberark/summon v0.9.1](https://github.com/cyberark/summon/releases/tag/v0.9.1) (2021-12-22)
 
