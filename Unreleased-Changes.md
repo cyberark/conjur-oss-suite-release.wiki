@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-02-23
+## Generated 2022-02-24
 
 ## Table of Contents
 
@@ -23,7 +23,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-cli v6.2.6 (2022-01-31)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.6)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.0...HEAD)
 - [cyberark/conjur-api-go v0.8.1 (2021-12-16)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.8.1)
-- [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.8.1...HEAD)
+- [cyberark/conjur-api-go v0.9.0 (2022-02-20)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.9.0)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.2...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/cyberark-conjur-cli/compare/v7.1.0...HEAD)
 - [cyberark/conjur-api-ruby v5.3.6 (2021-12-09)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.6)
@@ -87,6 +87,16 @@ as part of the OSS Suite:
 [cyberark/conjur-api-go#121](https://github.com/cyberark/conjur-api-go/pull/121)
 - Update Golang version to 1.16.
 [cyberark/conjur-api-go#117](https://github.com/cyberark/conjur-api-go/pull/117)
+
+### [cyberark/conjur-api-go v0.9.0](https://github.com/cyberark/conjur-api-go/releases/tag/v0.9.0) (2022-02-20)
+
+#### Added
+- New CONJUR_AUTHN_JWT_SERVICE_ID & JWT_TOKEN_PATH environment variables as configuration to support authn-jwt
+[cyberark/conjur-api-go#124](https://github.com/cyberark/conjur-api-go/pull/124)
+
+#### Changed
+- Update Dockerfile to use Go 1.17 base image
+[cyberark/conjur-api-go#126](https://github.com/cyberark/conjur-api-go/pull/126)
 
 ### [cyberark/conjur-api-ruby v5.3.6](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.3.6) (2021-12-09)
 
