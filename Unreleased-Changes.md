@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-02-25
+## Generated 2022-02-26
 
 ## Table of Contents
 
@@ -57,6 +57,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/summon v0.9.1 (2021-12-22)](https://github.com/cyberark/summon/releases/tag/v0.9.1)
 - [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.9.1...HEAD)
 - [cyberark/summon-conjur v0.6.1 (2021-12-31)](https://github.com/cyberark/summon-conjur/releases/tag/v0.6.1)
+- [cyberark/summon-conjur v0.6.2 (2022-02-25)](https://github.com/cyberark/summon-conjur/releases/tag/v0.6.2)
+- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.6.2...HEAD)
 
 ## Unreleased Changes
 
@@ -195,3 +197,9 @@ from github.com/codegangsta/cli
 #### Changed
 - Updated Golang to 1.17 and the Conjur API to 0.8.1
 [cyberark/summon-#96](https://github.com/cyberark/summon-conjur/pull/96/)
+
+### [cyberark/summon-conjur v0.6.2](https://github.com/cyberark/summon-conjur/releases/tag/v0.6.2) (2022-02-25)
+
+#### Changed
+- Updated Conjur API to 0.9.0 to support authn-JWT
+[cyberark/summon-conjur#99](https://github.com/cyberark/summon-conjur/pull/99/)
