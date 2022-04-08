@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-04-07
+## Generated 2022-04-08
 
 ## Table of Contents
 
@@ -14,7 +14,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.15.0...HEAD)
+- [cyberark/conjur v1.17.3 (2022-04-04)](https://github.com/cyberark/conjur/releases/tag/v1.17.3)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.17.3...HEAD)
 - [cyberark/conjur-openapi-spec v5.3.0 (2021-12-22)](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.3.0)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
@@ -67,6 +68,18 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.17.3](https://github.com/cyberark/conjur/releases/tag/v1.17.3) (2022-04-04)
+
+#### Changed
+- Fixed issue where an invalid content type sent by our .NET SDK was causing
+Conjur to error - but this wasn't the case before the Ruby 3 upgrade
+[#2525](https://github.com/cyberark/conjur/pull/2525)
+- Verify non user or host resources do not have credentials.
+
+#### Security
+- Updated KubeClient to 4.9.3 to resolve CVE-2022-0759
+[cyberark/conjur#2527](https://github.com/cyberark/conjur/pull/2527)
 
 ### [cyberark/conjur-openapi-spec v5.3.0](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.3.0) (2021-12-22)
 
