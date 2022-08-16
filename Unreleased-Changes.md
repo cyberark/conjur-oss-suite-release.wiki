@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-08-15
+## Generated 2022-08-16
 
 ## Table of Contents
 
@@ -16,7 +16,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur v1.17.7 (2022-06-29)](https://github.com/cyberark/conjur/releases/tag/v1.17.7)
 - [cyberark/conjur v1.18.0 (2022-08-01)](https://github.com/cyberark/conjur/releases/tag/v1.18.0)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.18.0...HEAD)
+- [cyberark/conjur v1.18.1 (2022-08-01)](https://github.com/cyberark/conjur/releases/tag/v1.18.1)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.18.1...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
 
 ### Conjur SDK
@@ -93,6 +94,14 @@ Gemfile.lock and in docs/Gemfile.lock)
 #### Security
 - Updated tzinfo to 1.2.10 to address CVE-2022-31163
 [cyberark/conjur#2610](https://github.com/cyberark/conjur/pull/2610)
+
+### [cyberark/conjur v1.18.1](https://github.com/cyberark/conjur/releases/tag/v1.18.1) (2022-08-01)
+
+#### Changed
+- Migrates OIDC Provider list to be accessable via an unauthentated
+endpoint. This is not a concern as logins using this endpoint already
+display the redirect endpoint on the login page.
+[cyberark/conjur#2625](https://github.com/cyberark/conjur/pull/2625)
 
 ### [cyberark/conjur-cli v6.2.6](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.6) (2022-01-31)
 
