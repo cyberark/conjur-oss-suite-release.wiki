@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-08-16
+## Generated 2022-08-17
 
 ## Table of Contents
 
@@ -26,15 +26,15 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-cli v6.2.7 (2022-05-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.7)
 - [cyberark/conjur-cli @HEAD](https://github.com/cyberark/cyberark-conjur-cli-docker-based/compare/v6.2.7...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/cyberark-conjur-cli/compare/v7.1.0...HEAD)
-- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.3.7...HEAD)
+- [cyberark/conjur-api-ruby v5.4.0 (2022-08-16)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.4.0)
 
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.4...HEAD)
-- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.5...HEAD)
+- [cyberark/conjur-service-broker v1.2.6 (2022-08-16)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.6)
 - [cyberark/conjur-authn-k8s-client v0.23.7 (2022-07-12)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.7)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.23.7...HEAD)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.3...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.4.4 (2022-07-12)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.4)
 
 ### DevOps Tools
 
@@ -119,9 +119,47 @@ display the redirect endpoint on the login page.
 #### Changed
 - Remove support for Ruby versions 2.5 and 2.6 [cyberark/cyberark-conjur-cli-docker-based#351](https://github.com/cyberark/cyberark-conjur-cli-docker-based/pull/351)
 
+### [cyberark/conjur-api-ruby v5.4.0](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.4.0) (2022-08-16)
+
+#### Added
+- Added support for OIDC V2 authentication endpoint.
+[cyberark/cojnur-api-ruby#207](https://github.com/cyberark/conjur-api-ruby/pull/207)
+- Added support for OIDC authenticator providers endpoint.
+[cyberark/cojnur-api-ruby#207](https://github.com/cyberark/conjur-api-ruby/pull/207)
+
+#### Changed
+- Remove support for Ruby versions <2.7 which are [end of life](https://endoflife.date/ruby).
+[cyberark/conjur-api-ruby#206](https://github.com/cyberark/conjur-api-ruby/pull/206)
+- Adding operation call to fetch authentication providers
+[cyberark/conjur-api-ruby#206](https://github.com/cyberark/conjur-api-ruby/pull/206)
+
+### [cyberark/conjur-service-broker v1.2.6](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.6) (2022-08-16)
+
+#### Security
+- Updated tzinfo to 1.2.10 in Gemfile.lock and test/integration/test-app/Gemfile.lock to
+resolve CVE-2022-31163
+[cyberark/conjur-service-broker#289](https://github.com/cyberark/conjur-service-broker/pull/289)
+- Updated rails-html-sanitizer to 1.4.3 to resolve CVE-2022-32209
+[cyberark/conjur-service-broker#288](https://github.com/cyberark/conjur-service-broker/pull/288)
+
 ### [cyberark/conjur-authn-k8s-client v0.23.7](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.7) (2022-07-12)
 
 #### Changed
 - Updated dev/Dockerfile.debug and removed bin/test-workflow/test-app-summon/Dockerfile.builder
 and bin/test-workflow/test-app-summon/Dockerfile.oc
 [cyberark/conjur-authn-k8s-client#480](https://github.com/cyberark/conjur-authn-k8s-client/pull/480)
+
+### [cyberark/secrets-provider-for-k8s v1.4.4](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.4) (2022-07-12)
+
+#### Changed
+- Updated multiple go dependencies
+[cyberark/secrets-provider-for-k8s#477](https://github.com/cyberark/secrets-provider-for-k8s/pull/477)
+
+#### Fixed
+- Fixes the following error seen on boot up when the status volumemount is not added
+"open /conjur/status/conjur-secrets-unchanged.sh: no such file or directory"
+[cyberark/secrets-provider-for-k8s#479](https://github.com/cyberark/secrets-provider-for-k8s/pull/479)
+
+#### Security
+- Add replace statements to go.mod to prune vulnerable dependency versions from the dependency tree.
+[cyberark/secrets-provider-for-k8s#478](https://github.com/cyberark/secrets-provider-for-k8s/pull/478)
