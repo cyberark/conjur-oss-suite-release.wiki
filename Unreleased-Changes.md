@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-08-17
+## Generated 2022-08-18
 
 ## Table of Contents
 
@@ -32,6 +32,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.4...HEAD)
 - [cyberark/conjur-service-broker v1.2.6 (2022-08-16)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.6)
+- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.6...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.23.7 (2022-07-12)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.7)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.23.7...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.4.4 (2022-07-12)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.4)
@@ -41,11 +42,11 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/ansible-conjur-collection @HEAD](https://github.com/cyberark/ansible-conjur-collection/compare/v1.1.0...HEAD)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
-- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.6.2...HEAD)
+- [cyberark/terraform-provider-conjur v0.6.3 (2022-08-17)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.3)
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.13...HEAD)
+- [cyberark/secretless-broker v1.7.14 (2022-08-17)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.14)
 
 ### Summon
 
@@ -163,3 +164,25 @@ and bin/test-workflow/test-app-summon/Dockerfile.oc
 #### Security
 - Add replace statements to go.mod to prune vulnerable dependency versions from the dependency tree.
 [cyberark/secrets-provider-for-k8s#478](https://github.com/cyberark/secrets-provider-for-k8s/pull/478)
+
+### [cyberark/terraform-provider-conjur v0.6.3](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.3) (2022-08-17)
+
+#### Changed
+- Updated Terraform Plugin SDK to v2. This removes support for Terraform 0.11.
+[cyberark/terraform-provider-conjur#106](https://github.com/cyberark/terraform-provider-conjur/pull/106)
+- Updated direct dependencies (conjur-api-go -> 0.10.1 and github.com/hashicorp/terraform-plugin-sdk -> 1.17.2)
+[cyberark/terraform-provider-conjur#102](https://github.com/cyberark/terraform-provider-conjur/pull/102)
+
+#### Security
+- Add replace statements to go.mod to remove 3rd party dependencies with known vulnerabilities from our
+dependency tree. [cyberark/terraform-provider-conjur#103](https://github.com/cyberark/terraform-provider-conjur/pull/103)
+[cyberark/terraform-provider-conjur#104](https://github.com/cyberark/terraform-provider-conjur/pull/104)
+[cyberark/terraform-provider-conjur#105](https://github.com/cyberark/terraform-provider-conjur/pull/105)
+[cyberark/terraform-provider-conjur#107](https://github.com/cyberark/terraform-provider-conjur/pull/107)
+
+### [cyberark/secretless-broker v1.7.14](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.14) (2022-08-17)
+
+#### Security
+- Added replace & exclude statements to go.mod to remove dependency on
+github.com/emicklei/go-restful v2.8.5 to resolve CVE-2022-1996
+[cyberark/secretless-broker#1473](https://github.com/cyberark/secretless-broker/pull/1473)
