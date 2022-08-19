@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-08-18
+## Generated 2022-08-19
 
 ## Table of Contents
 
@@ -18,7 +18,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.18.0 (2022-08-01)](https://github.com/cyberark/conjur/releases/tag/v1.18.0)
 - [cyberark/conjur v1.18.1 (2022-08-01)](https://github.com/cyberark/conjur/releases/tag/v1.18.1)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.18.1...HEAD)
-- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.4...HEAD)
+- [cyberark/conjur-oss-helm-chart v2.0.5 (2022-08-17)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.5)
 
 ### Conjur SDK
 
@@ -50,7 +50,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Summon
 
-- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.9.3...HEAD)
+- [cyberark/summon v0.9.4 (2022-08-18)](https://github.com/cyberark/summon/releases/tag/v0.9.4)
 
 ## Unreleased Changes
 
@@ -103,6 +103,11 @@ Gemfile.lock and in docs/Gemfile.lock)
 endpoint. This is not a concern as logins using this endpoint already
 display the redirect endpoint on the login page.
 [cyberark/conjur#2625](https://github.com/cyberark/conjur/pull/2625)
+
+### [cyberark/conjur-oss-helm-chart v2.0.5](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.5) (2022-08-17)
+
+#### Added
+- Support for authn-jwt flow. [cyberark/conjur-oss-helm-chart#169](https://github.com/cyberark/conjur-oss-helm-chart/pull/169)
 
 ### [cyberark/conjur-cli v6.2.6](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.6) (2022-01-31)
 
@@ -186,3 +191,10 @@ dependency tree. [cyberark/terraform-provider-conjur#103](https://github.com/cyb
 - Added replace & exclude statements to go.mod to remove dependency on
 github.com/emicklei/go-restful v2.8.5 to resolve CVE-2022-1996
 [cyberark/secretless-broker#1473](https://github.com/cyberark/secretless-broker/pull/1473)
+
+### [cyberark/summon v0.9.4](https://github.com/cyberark/summon/releases/tag/v0.9.4) (2022-08-18)
+
+#### Security
+- Replaced gopkg.in/yaml.v2 v2.2.2 with v2.2.8 to address
+SNYK-GOLANG-GOPKGINYAMLV2-1533594 and CVE-2019-11254
+[cyberark/summon#236](https://github.com/cyberark/summon/pull/236)
