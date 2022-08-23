@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-08-22
+## Generated 2022-08-23
 
 ## Table of Contents
 
@@ -24,7 +24,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur-cli v6.2.6 (2022-01-31)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.6)
 - [cyberark/conjur-cli v6.2.7 (2022-05-09)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.7)
-- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/cyberark-conjur-cli-docker-based/compare/v6.2.7...HEAD)
+- [cyberark/conjur-cli v6.2.8 (2022-08-16)](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.8)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/cyberark-conjur-cli/compare/v7.1.0...HEAD)
 - [cyberark/conjur-api-ruby v5.4.0 (2022-08-16)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.4.0)
 
@@ -124,6 +124,11 @@ display the redirect endpoint on the login page.
 
 #### Changed
 - Remove support for Ruby versions 2.5 and 2.6 [cyberark/cyberark-conjur-cli-docker-based#351](https://github.com/cyberark/cyberark-conjur-cli-docker-based/pull/351)
+
+### [cyberark/conjur-cli v6.2.8](https://github.com/cyberark/conjur-cli/releases/tag/v6.2.8) (2022-08-16)
+
+#### Fixed
+- Fixed rubygems delivery [cyberark/cyberark-conjur-cli-docker-based#354](https://github.com/cyberark/cyberark-conjur-cli-docker-based/pull/354)
 
 ### [cyberark/conjur-api-ruby v5.4.0](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.4.0) (2022-08-16)
 
