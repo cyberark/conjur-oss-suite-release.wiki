@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-09-01
+## Generated 2022-09-02
 
 ## Table of Contents
 
@@ -15,7 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.18.1 (2022-08-01)](https://github.com/cyberark/conjur/releases/tag/v1.18.1)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.18.1...HEAD)
+- [cyberark/conjur v1.18.2 (2022-09-01)](https://github.com/cyberark/conjur/releases/tag/v1.18.2)
 
 ### Conjur SDK
 
@@ -54,3 +54,9 @@ as part of the OSS Suite:
 endpoint. This is not a concern as logins using this endpoint already
 display the redirect endpoint on the login page.
 [cyberark/conjur#2625](https://github.com/cyberark/conjur/pull/2625)
+
+### [cyberark/conjur v1.18.2](https://github.com/cyberark/conjur/releases/tag/v1.18.2) (2022-09-01)
+
+#### Changed
+- Reduces debug log verbosity.
+[cyberark/conjur#2639](https://github.com/cyberark/conjur/pull/2639)
