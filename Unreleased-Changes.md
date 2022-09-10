@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-09-09
+## Generated 2022-09-10
 
 ## Table of Contents
 
@@ -31,7 +31,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### DevOps Tools
 
-- [cyberark/ansible-conjur-collection @HEAD](https://github.com/cyberark/ansible-conjur-collection/compare/v1.1.0...HEAD)
+- [cyberark/ansible-conjur-collection v1.2.0 (2020-09-01)](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.0)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
 
@@ -66,3 +66,19 @@ display the redirect endpoint on the login page.
 #### Security
 - Remove code and state from the debug logs
 [conjurinc/conjur-ui#2644](https://github.com/cyberark/conjur/pull/2644)
+
+### [cyberark/ansible-conjur-collection v1.2.0](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.0) (2020-09-01)
+
+#### Added
+- Add state variable to Conjur Ansible role, which can be used to cleanup
+configuration and identity artifacts created on managed nodes.
+[cyberark/ansible-conjur-collection#176](https://github.com/cyberark/ansible-conjur-collection/pull/176)
+
+#### Changed
+- Lookup plugin now retries variable retrieval 5 times before accepting a
+failure response.
+[cyberark/ansible-conjur-collection#60](https://github.com/cyberark/ansible-conjur-collection/pull/60)
+
+#### Removed
+- End support for Python 2.
+[cyberark/ansible-conjur-collection#69](https://github.com/cyberark/ansible-conjur-collection/pull/69)
