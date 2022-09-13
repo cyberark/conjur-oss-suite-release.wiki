@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-09-12
+## Generated 2022-09-13
 
 ## Table of Contents
 
@@ -17,7 +17,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.18.1 (2022-08-01)](https://github.com/cyberark/conjur/releases/tag/v1.18.1)
 - [cyberark/conjur v1.18.2 (2022-09-01)](https://github.com/cyberark/conjur/releases/tag/v1.18.2)
 - [cyberark/conjur v1.18.3 (2022-09-07)](https://github.com/cyberark/conjur/releases/tag/v1.18.3)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.18.3...HEAD)
+- [cyberark/conjur v1.18.4 (2022-09-11)](https://github.com/cyberark/conjur/releases/tag/v1.18.4)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.18.4...HEAD)
 
 ### Conjur SDK
 
@@ -26,6 +27,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
+- [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.5...HEAD)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.6...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.23.7...HEAD)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.4...HEAD)
@@ -67,6 +69,12 @@ display the redirect endpoint on the login page.
 #### Security
 - Remove code and state from the debug logs
 [conjurinc/conjur-ui#2644](https://github.com/cyberark/conjur/pull/2644)
+
+### [cyberark/conjur v1.18.4](https://github.com/cyberark/conjur/releases/tag/v1.18.4) (2022-09-11)
+
+#### Added
+- Adds support for authorization token in header in OIDC authenticator.
+[cyberark/conjur#2637](https://github.com/cyberark/conjur/pull/2637)
 
 ### [cyberark/ansible-conjur-collection v1.2.0](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.0) (2020-09-01)
 
