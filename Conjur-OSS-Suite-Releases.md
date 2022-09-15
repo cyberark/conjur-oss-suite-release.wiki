@@ -15,6 +15,11 @@ We're aiming to:
 - Release (step (5)) by the first week of each month.
 
 ### Releases
+- [[v1.18.4+suite.1|v1.18.4-suite.1]]
+- [[v1.18.0+suite.1|v1.18.0-suite.1]]
+- [[v1.17.6+suite.1|v1.17.6-suite.1]]
+- [[v1.15.0+suite.1|v1.15.0-suite.1]]
+- [[v1.14.1+suite.1|v1.14.1-suite.1]]
 - [[v1.13.1+suite.1|v1.13.1-suite.1]]
 - [[v1.13.0+suite.1|v1.13.0-suite.1]]
 - [[v1.11.7+suite.1|v1.11.7+suite.1]]
