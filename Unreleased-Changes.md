@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-09-16
+## Generated 2022-09-17
 
 ## Table of Contents
 
@@ -29,7 +29,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.5...HEAD)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.6...HEAD)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.23.7...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.23.8 (2022-08-31)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.8)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.4...HEAD)
 
 ### DevOps Tools
@@ -75,6 +75,12 @@ display the redirect endpoint on the login page.
 #### Added
 - Adds support for authorization token in header in OIDC authenticator.
 [cyberark/conjur#2637](https://github.com/cyberark/conjur/pull/2637)
+
+### [cyberark/conjur-authn-k8s-client v0.23.8](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.23.8) (2022-08-31)
+
+#### Changed
+- Update Cluster Prep Helm chart to support namespace label-based authentication.
+[cyberark/conjur-authn-k8s-client#482](https://github.com/cyberark/conjur-authn-k8s-client/pull/482)
 
 ### [cyberark/ansible-conjur-collection v1.2.0](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.0) (2020-09-01)
 
