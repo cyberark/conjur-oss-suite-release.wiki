@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-10-26
+## Generated 2022-10-27
 
 ## Table of Contents
 
@@ -18,6 +18,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur SDK
 
+- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/cyberark-conjur-cli-docker-based/compare/v6.2.8...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.10.1...HEAD)
 - [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/cyberark-conjur-cli/compare/v7.1.0...HEAD)
 
