@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-11-23
+## Generated 2022-11-24
 
 ## Table of Contents
 
@@ -26,7 +26,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
-- [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.5...HEAD)
+- [cyberark/cloudfoundry-conjur-buildpack v2.2.6 (2022-11-23)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.6)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.6...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.23.8...HEAD)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.4...HEAD)
@@ -55,6 +55,20 @@ as part of the OSS Suite:
 #### Fixed
 - Fixed bug with CONJUR_AUTHN_JWT_HOST_ID environment variable not being read
 [cyberark/conjur-api-go#136](https://github.com/cyberark/conjur-api-go/pull/136)
+
+### [cyberark/cloudfoundry-conjur-buildpack v2.2.6](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.6) (2022-11-23)
+
+#### Changed
+- Added replace statement to prune gopkg.in/yaml.v2 v2.2.2 in favor of v2.2.8
+[cyberark/cloudfoundry-conjur-buildpack#153](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/153)
+- Added replace statement to prune gopkg.in/yaml.v3 v3.0.0-20200313102051-9f266ea9e77c from
+dependency tree in favor of v3.0.1 [cyberark/cloudfoundry-conjur-buildpack#152](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/152)
+
+#### Security
+- Updated Summon, golang.org/x/net, and golang.org/x/text dependencies
+[cyberark/cloudfoundry-conjur-buildpack#156](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/156)
+- Updated tests/integration/apps/java to use Spring Framework 2.7.5
+[cyberark/cloudfoundry-conjur-buildpack#155](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/155)
 
 ### [cyberark/terraform-provider-conjur v0.6.4](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.4) (2022-11-14)
 
