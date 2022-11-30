@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2022-11-29
+## Generated 2022-11-30
 
 ## Table of Contents
 
@@ -27,9 +27,10 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack v2.2.6 (2022-11-23)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.6)
-- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.6...HEAD)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.23.8...HEAD)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.4...HEAD)
+- [cyberark/conjur-service-broker v1.2.7 (2022-11-27)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.7)
+- [cyberark/conjur-authn-k8s-client v0.24.0 (2022-11-23)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.24.0)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.24.0...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.4.5 (2022-09-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.5)
 
 ### DevOps Tools
 
@@ -69,6 +70,39 @@ dependency tree in favor of v3.0.1 [cyberark/cloudfoundry-conjur-buildpack#152](
 [cyberark/cloudfoundry-conjur-buildpack#156](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/156)
 - Updated tests/integration/apps/java to use Spring Framework 2.7.5
 [cyberark/cloudfoundry-conjur-buildpack#155](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/155)
+
+### [cyberark/conjur-service-broker v1.2.7](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.7) (2022-11-27)
+
+#### Security
+- Upgrade nokogiri to v1.3.9 to resolve GHSA-2qc6-mcvw-92cw
+[cyberark/conjur-service-broker#296](https://github.com/cyberark/conjur-service-broker/pull/296)
+- Upgrade cucumber (2.99.0 -> 7.1.0) and aruba (1.1.2 -> 2.0.0)
+to resolve medium severity security issue on Snyk
+[cyberark/conjur-service-broker#294](https://github.com/cyberark/conjur-service-broker/pull/294)
+
+### [cyberark/conjur-authn-k8s-client v0.24.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.24.0) (2022-11-23)
+
+#### Changed
+- Add service account secret to Conjur Config Cluster Prep chart
+[cyberark/conjur-authn-k8s-client#486](https://github.com/cyberark/conjur-authn-k8s-client/pull/486)
+
+### [cyberark/secrets-provider-for-k8s v1.4.5](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.5) (2022-09-26)
+
+#### Changed
+- Updated Go to 1.19
+[cyberark/secrets-provider-for-k8s#484](https://github.com/cyberark/secrets-provider-for-k8s/pull/484)
+- Updated go.opentelmetry.io/otel to 1.10.0 and k8s.io/api, k8s.io/apimachinery,
+and k8s.io/client-go to latest versions
+[cyberark/secrets-provider-for-k8s#484](https://github.com/cyberark/secrets-provider-for-k8s/pull/484)
+
+#### Security
+- More replace statements for golang.org/x/crypto, gopkg.in/yaml.v2, and golang.org/x/net
+[cyberark/secrets-provider-for-k8s#486](https://github.com/cyberark/secrets-provider-for-k8s/pull/486)
+- Updated replace statements in go.mod to remove vulnerable versions of golang.org/x/net
+[cyberark/secrets-provider-for-k8s#484](https://github.com/cyberark/secrets-provider-for-k8s/pull/484)
+[cyberark/secrets-provider-for-k8s#485](https://github.com/cyberark/secrets-provider-for-k8s/pull/485)
+- Updated replace statements in go.mod to remove vulnerable versions of golang.org/x/text
+[cyberark/secrets-provider-for-k8s#484](https://github.com/cyberark/secrets-provider-for-k8s/pull/488)
 
 ### [cyberark/terraform-provider-conjur v0.6.4](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.4) (2022-11-14)
 
