@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-01-13
+## Generated 2023-01-14
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.0...HEAD)
+- [cyberark/conjur v1.19.1 (2022-12-08)](https://github.com/cyberark/conjur/releases/tag/v1.19.1)
 
 ### Conjur SDK
 
@@ -47,6 +47,41 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.19.1](https://github.com/cyberark/conjur/releases/tag/v1.19.1) (2022-12-08)
+
+#### Added
+- Provides support for PKCE in the OIDC Authenticator code redirect workflow.
+This is enabled by default. If needed, it can be disabled using the
+CONJUR_FEATURE_PKCE_SUPPORT_ENABLED feature flag.
+[cyberark/conjur#2678](https://github.com/cyberark/conjur/pull/2678)
+- OIDC Authenticator can now be configured to distribute access tokens with a
+custom time-to-live.
+[cyberark/conjur#2683](https://github.com/cyberark/conjur/pull/2683)
+- List members request (GET /roles/conjur/{kind}/{identifier}?members) now produce audit events.
+[cyberark/conjur#2691](https://github.com/cyberark/conjur/pull/2691)
+- Show resource request (GET /resources/:account/:kind/*identifier) now produce audit events.
+[cyberark/conjur#2695](https://github.com/cyberark/conjur/pull/2695)
+- List memberships request (GET /roles/:account/:kind/*identifier?memberships) now produce audit events.
+[cyberark/conjur#2693](https://github.com/cyberark/conjur/pull/2693)
+
+#### Fixed
+- Previously, if an OIDC authenticator was configured with a Status webservice,
+the OIDC provider endpoint would include duplicate OIDC authenticators. This change resolves ONYX-25530.
+[cyberark/conjur#2678](https://github.com/cyberark/conjur/pull/2678)
+- Allows V2 OIDC authenticators to be checked through the authenticator status
+endpoint.  This change resolves ONYX-25531.
+[cyberark/conjur#2692](https://github.com/cyberark/conjur/pull/2692)
+- Previously, if an OIDC provider endpoint was incorrect, the provider list endpoint
+would raise an exception. This change resolves ONYX-30387
+[cyberark/conjur#2688](https://github.com/cyberark/conjur/pull/2688)
+
+#### Security
+- Update loofah to 2.19.1 for CVE-2022-23514, CVE-2022-23515 and CVE-2022-23516 (all Not Vulnerable)
+and rails-html-sanitizr to 1.4.4 for CVE-2022-23517, CVE-2022-23518, CVE-2022-23519, and CVE-2022-23520 (Not vulnerable)
+[cyberark/conjur#2686](https://github.com/cyberark/conjur/pull/2686)
+- Updated nokogiri in root and docs Gemfile.lock files to resolve GHSA-qv4q-mr5r-qprj
+[cyberark/conjur#2684](https://github.com/cyberark/conjur/pull/2684)
 
 ### [cyberark/terraform-provider-conjur v0.6.5](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.5) (2022-11-30)
 
