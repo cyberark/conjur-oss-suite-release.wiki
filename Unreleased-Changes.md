@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-01-23
+## Generated 2023-01-24
 
 ## Table of Contents
 
@@ -15,7 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.19.1 (2022-12-08)](https://github.com/cyberark/conjur/releases/tag/v1.19.1)
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.1...HEAD)
+- [cyberark/conjur v1.19.2 (2022-01-13)](https://github.com/cyberark/conjur/releases/tag/v1.19.2)
 
 ### Conjur SDK
 
@@ -83,6 +83,18 @@ and rails-html-sanitizr to 1.4.4 for CVE-2022-23517, CVE-2022-23518, CVE-2022-23
 [cyberark/conjur#2686](https://github.com/cyberark/conjur/pull/2686)
 - Updated nokogiri in root and docs Gemfile.lock files to resolve GHSA-qv4q-mr5r-qprj
 [cyberark/conjur#2684](https://github.com/cyberark/conjur/pull/2684)
+
+### [cyberark/conjur v1.19.2](https://github.com/cyberark/conjur/releases/tag/v1.19.2) (2022-01-13)
+
+#### Fixed
+- Previously, including limit or offset parameters to a resource list request
+resulted in the returned list being unexpectedly sorted. Now, all resource list
+request results are sorted by resource ID.
+[cyberark/conjur#2702](https://github.com/cyberark/conjur/pull/2702)
+
+#### Security
+- Upgraded Rails to 6.1.7.1 to resolve CVE-2023-22794 (not vulnerable)
+[cyberark/conjur#2703](https://github.com/cyberark/conjur/pull/2703)
 
 ### [cyberark/terraform-provider-conjur v0.6.5](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.5) (2022-11-30)
 
