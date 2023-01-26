@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-01-25
+## Generated 2023-01-26
 
 ## Table of Contents
 
@@ -16,6 +16,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur v1.19.1 (2022-12-08)](https://github.com/cyberark/conjur/releases/tag/v1.19.1)
 - [cyberark/conjur v1.19.2 (2022-01-13)](https://github.com/cyberark/conjur/releases/tag/v1.19.2)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.2...HEAD)
 
 ### Conjur SDK
 
