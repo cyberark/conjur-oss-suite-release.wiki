@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-01-27
+## Generated 2023-01-28
 
 ## Table of Contents
 
@@ -30,7 +30,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.6...HEAD)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.7...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.24.0...HEAD)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.5...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.4.6 (2023-01-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6)
 
 ### DevOps Tools
 
@@ -40,7 +40,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.14...HEAD)
+- [cyberark/secretless-broker v1.7.16 (2022-12-27)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.16)
 
 ### Summon
 
@@ -97,7 +97,27 @@ request results are sorted by resource ID.
 - Upgraded Rails to 6.1.7.1 to resolve CVE-2023-22794 (not vulnerable)
 [cyberark/conjur#2703](https://github.com/cyberark/conjur/pull/2703)
 
+### [cyberark/secrets-provider-for-k8s v1.4.6](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6) (2023-01-26)
+
+#### Security
+- Updated replace statements in go.mod to remove vulnerable versions of golang.org/x/net
+[cyberark/secrets-provider-for-k8s#496](https://github.com/cyberark/secrets-provider-for-k8s/pull/496)
+
 ### [cyberark/terraform-provider-conjur v0.6.5](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.5) (2022-11-30)
 
 #### Changed
 - Added support for Conjur Cloud by appending appliance_url with /api [cyberark/terraform-provider-conjur#115](https://github.com/cyberark/terraform-provider-conjur/pull/115)
+
+### [cyberark/secretless-broker v1.7.16](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.16) (2022-12-27)
+
+#### Security
+- Updated direct dependencies in bin/juxtaposer/go.mod and go.mod and add replace statements
+for known vulnerable third-party versions.
+[cyberark/secretless-broker#1479](https://github.com/cyberark/secretless-broker/pull/1479)]
+- Upgrade golang.org/x/text and golange.org/x/net to reolve CVE-2022-32149
+and CVE-2022-27664
+[cyberark/secretless-broker#1478](https://github.com/cyberark/secretless-broker/pull/1478)
+- Upgrade website Dockerfiles to Ruby 3 to resolve CVE-2022-0778.
+[cyberark/secretless-broker#1475](https://github.com/cyberark/secretless-broker/pull/1475)
+- Update go-mssqldb submodule to resolve CVE-2022-41717 and CVE-2022-41721
+[cyberark/secretless-broker#1483](https://github.com/cyberark/secretless-broker/pull/1483)
