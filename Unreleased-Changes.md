@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-02-01
+## Generated 2023-02-23
 
 ## Table of Contents
 
@@ -17,12 +17,15 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur v1.19.1 (2022-12-08)](https://github.com/cyberark/conjur/releases/tag/v1.19.1)
 - [cyberark/conjur v1.19.2 (2022-01-13)](https://github.com/cyberark/conjur/releases/tag/v1.19.2)
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.2...HEAD)
+- [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.3.0...HEAD)
 
 ### Conjur SDK
 
-- [cyberark/conjur-cli @HEAD](https://github.com/cyberark/cyberark-conjur-cli-docker-based/compare/v6.2.8...HEAD)
+- [cyberark/conjur-cli-go v8.0.1 (2023-02-15)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.1)
+- [cyberark/conjur-cli-go v8.0.2 (2023-02-16)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.2)
+- [cyberark/conjur-cli-go v8.0.3 (2023-02-21)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.3)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.10.2...HEAD)
-- [cyberark/conjur-api-python3 @HEAD](https://github.com/cyberark/cyberark-conjur-cli/compare/v7.1.0...HEAD)
+- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.3...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
 
 ### Platform Integrations
@@ -31,6 +34,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.7...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.24.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.4.6 (2023-01-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.6...HEAD)
 
 ### DevOps Tools
 
@@ -41,6 +45,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.16 (2022-12-27)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.16)
+- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.16...HEAD)
 
 ### Summon
 
@@ -96,6 +101,30 @@ request results are sorted by resource ID.
 #### Security
 - Upgraded Rails to 6.1.7.1 to resolve CVE-2023-22794 (not vulnerable)
 [cyberark/conjur#2703](https://github.com/cyberark/conjur/pull/2703)
+
+### [cyberark/conjur-cli-go v8.0.1](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.1) (2023-02-15)
+
+#### Added
+- Update Hostfactory help as the fully qualified hostfactory name is no longer required.
+[cyberark/conjur-cli-go#104](https://github.com/cyberark/conjur-cli-go/pull/104)
+
+### [cyberark/conjur-cli-go v8.0.2](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.2) (2023-02-16)
+
+#### Fixed
+- Fix default value of hostfactory tokens create --cidr parameter.
+[cyberark/conjur-cli-go#105](https://github.com/cyberark/conjur-cli-go/pull/105)
+
+### [cyberark/conjur-cli-go v8.0.3](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.3) (2023-02-21)
+
+#### Added
+- Added Transition guide from the Docker based CLI
+[cyberark/conjur-cli-go#86](https://github.com/cyberark/conjur-cli-go/pull/86)
+
+#### Fixed
+- Fix rotating api key of the logged-in user
+[cyberark/conjur-cli-go#107](https://github.com/cyberark/conjur-cli-go/pull/107)
+- Support fully- and partially-qualified IDs for API key rotation
+[cyberark/conjur-cli-go#111](https://github.com/cyberark/conjur-cli-go/pull/111)
 
 ### [cyberark/secrets-provider-for-k8s v1.4.6](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6) (2023-01-26)
 
