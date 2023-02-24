@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-02-23
+## Generated 2023-02-24
 
 ## Table of Contents
 
@@ -24,6 +24,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-cli-go v8.0.1 (2023-02-15)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.1)
 - [cyberark/conjur-cli-go v8.0.2 (2023-02-16)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.2)
 - [cyberark/conjur-cli-go v8.0.3 (2023-02-21)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.3)
+- [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.3...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.10.2...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.3...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
