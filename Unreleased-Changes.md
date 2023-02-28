@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-02-27
+## Generated 2023-02-28
 
 ## Table of Contents
 
@@ -26,7 +26,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-cli-go v8.0.3 (2023-02-21)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.3)
 - [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.3...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.10.2...HEAD)
-- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.3...HEAD)
+- [cyberark/conjur-api-java v3.0.4 (2023-02-27)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.4)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
 
 ### Platform Integrations
@@ -42,6 +42,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
 - [cyberark/terraform-provider-conjur v0.6.5 (2022-11-30)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.5)
+- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.6.5...HEAD)
 
 ### Secretless Broker
 
@@ -50,6 +51,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Summon
 
+- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.9.5...HEAD)
+- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.6.4...HEAD)
 
 ## Unreleased Changes
 
@@ -126,6 +129,12 @@ request results are sorted by resource ID.
 [cyberark/conjur-cli-go#107](https://github.com/cyberark/conjur-cli-go/pull/107)
 - Support fully- and partially-qualified IDs for API key rotation
 [cyberark/conjur-cli-go#111](https://github.com/cyberark/conjur-cli-go/pull/111)
+
+### [cyberark/conjur-api-java v3.0.4](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.4) (2023-02-27)
+
+#### Security
+- Update Dockerfile base images, bump Apache cxf to 3.5.5
+[cyberark/conjur-api-java#113](https://github.com/cyberark/conjur-api-java/issues/113)
 
 ### [cyberark/secrets-provider-for-k8s v1.4.6](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6) (2023-01-26)
 
