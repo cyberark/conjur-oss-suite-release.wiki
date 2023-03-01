@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-02-28
+## Generated 2023-03-01
 
 ## Table of Contents
 
@@ -25,7 +25,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-cli-go v8.0.2 (2023-02-16)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.2)
 - [cyberark/conjur-cli-go v8.0.3 (2023-02-21)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.3)
 - [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.3...HEAD)
-- [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.10.2...HEAD)
+- [cyberark/conjur-api-go v0.11.0 (2023-02-28)](https://github.com/cyberark/conjur-api-go/releases/tag/v0.11.0)
 - [cyberark/conjur-api-java v3.0.4 (2023-02-27)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.4)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
 
@@ -129,6 +129,35 @@ request results are sorted by resource ID.
 [cyberark/conjur-cli-go#107](https://github.com/cyberark/conjur-cli-go/pull/107)
 - Support fully- and partially-qualified IDs for API key rotation
 [cyberark/conjur-cli-go#111](https://github.com/cyberark/conjur-cli-go/pull/111)
+
+### [cyberark/conjur-api-go v0.11.0](https://github.com/cyberark/conjur-api-go/releases/tag/v0.11.0) (2023-02-28)
+
+#### Added
+- Added support for Conjur's LDAP authenticator
+[cyberark/conjur-api-go#141](https://github.com/cyberark/conjur-api-go/pull/141)
+- Added support for Conjur's OIDC authenticator
+[cyberark/conjur-api-go#144](https://github.com/cyberark/conjur-api-go/pull/144)
+- Added CONJUR_AUTHN_JWT_TOKEN to support authenticating via authn-jwt with the contents of a JSON Web Token (JWT) [cyberark/conjur-api-go#143](https://github.com/cyberark/conjur-api-go/pull/140)
+- Added new API method CheckPermissionForRole
+[cyberark/conjur-api-go#153](https://github.com/cyberark/conjur-api-go/pull/153)
+
+#### Changed
+- Resource IDs can now be partially-qualified, adhering to the form
+[<account>:]<kind>:<identifier>.
+[cyberark/conjur-api-go#153](https://github.com/cyberark/conjur-api-go/pull/153)
+- User and Host IDs passed to their respective API key rotation functions can
+now be fully-qualified, adhering to the form [[<account>:]<kind>:]<identifier>.
+[cyberark/conjur-api-go#166](https://github.com/cyberark/conjur-api-go/pull/166)
+- The Hostfactory id is no longer required to be a fully qualified id.
+[cyberark/conjur-api-go#164](https://github.com/cyberark/conjur-api-go/pull/164)
+
+#### Removed
+- Remove all usage of Conjur v4
+[cyberark/conjur-api-go#139](https://github.com/cyberark/conjur-api-go/pull/139)
+
+#### Security
+- Upgrade gopkg.in/yaml.v3 indirect dependencies to v3.0.1 and Dockerfile to golang:1.19.5
+[cyberark/conjur-api-go#158](https://github.com/cyberark/conjur-api-go/pull/158)
 
 ### [cyberark/conjur-api-java v3.0.4](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.4) (2023-02-27)
 
