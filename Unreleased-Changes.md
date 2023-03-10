@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-03-09
+## Generated 2023-03-10
 
 ## Table of Contents
 
@@ -16,6 +16,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.2...HEAD)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.3.0...HEAD)
+- [cyberark/conjur-oss-helm-chart v2.0.6 (2023-03-09)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.6)
 
 ### Conjur SDK
 
@@ -49,6 +50,12 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-oss-helm-chart v2.0.6](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.6) (2023-03-09)
+
+#### Changed
+- Updated notices to use Conjur CLI v8.0.
+[cyberark/conjur-oss-helm-chart#179](https://github.com/cyberark/conjur-oss-helm-chart/pull/179)
 
 ### [cyberark/secrets-provider-for-k8s v1.4.6](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6) (2023-01-26)
 
