@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-04-12
+## Generated 2023-04-13
 
 ## Table of Contents
 
@@ -28,10 +28,10 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.7...HEAD)
-- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.8...HEAD)
+- [cyberark/conjur-service-broker v1.2.9 (2023-04-10)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.9)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.24.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.4.6 (2023-01-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.4.6...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.5.0 (2023-02-13)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.0)
 
 ### DevOps Tools
 
@@ -70,11 +70,41 @@ as part of the OSS Suite:
 - Reject OIDC login if configured port is in use
 [cyberark/conjur-cli-go#117](https://github.com/cyberark/conjur-cli-go/pull/117)
 
+### [cyberark/conjur-service-broker v1.2.9](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.9) (2023-04-10)
+
+#### Security
+- Update rack in Gemfile.lock and tests/integration/test-app/Gemfile.lock to 2.2.6.4 to address CVE-2023-27539,
+and activesupport in Gemfile.lock and tests/integration/test-app/Gemfile.lock to 6.1.7.3 for CVE-2023-28120 (not vulnerable)
+[cyberark/conjur-service-broker#323](https://github.com/cyberark/conjur-service-broker/pull/323)
+- Update rack in Gemfile.lock and tests/integration/test-app/Gemfile.lock to 2.2.6.3
+for CVE-2023-27630 (not vulnerable)
+[cyberark/conjur-service-broker#320](https://github.com/cyberark/conjur-service-broker/pull/320)
+
 ### [cyberark/secrets-provider-for-k8s v1.4.6](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6) (2023-01-26)
 
 #### Security
 - Updated replace statements in go.mod to remove vulnerable versions of golang.org/x/net
 [cyberark/secrets-provider-for-k8s#496](https://github.com/cyberark/secrets-provider-for-k8s/pull/496)
+
+### [cyberark/secrets-provider-for-k8s v1.5.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.0) (2023-02-13)
+
+#### Added
+- Convert cmd/secrets-provider to unit testable entrypoint package.
+[cyberark/secrets-provider-for-k8s#507](https://github.com/cyberark/secrets-provider-for-k8s/pull/507)
+- Adds support for binary secret values and values with special characters.
+[cyberark/secrets-provider-for-k8s#500](https://github.com/cyberark/secrets-provider-for-k8s/pull/500)
+- Adds support for content-type annotation and base64 secrets decoding feature.
+[cyberark/secrets-provider-for-k8s#508](https://github.com/cyberark/secrets-provider-for-k8s/pull/508)
+[cyberark/secrets-provider-for-k8s#511](https://github.com/cyberark/secrets-provider-for-k8s/pull/511)
+[cyberark/secrets-provider-for-k8s#513](https://github.com/cyberark/secrets-provider-for-k8s/pull/513)
+[cyberark/secrets-provider-for-k8s#512](https://github.com/cyberark/secrets-provider-for-k8s/pull/512)
+[cyberark/secrets-provider-for-k8s#509](https://github.com/cyberark/secrets-provider-for-k8s/pull/509)
+[cyberark/secrets-provider-for-k8s#504](https://github.com/cyberark/secrets-provider-for-k8s/pull/504)
+[cyberark/secrets-provider-for-k8s#506](https://github.com/cyberark/secrets-provider-for-k8s/pull/506)
+- Use Conjur CLI v8.0.
+[cyberark/secrets-provider-for-k8s#505](https://github.com/cyberark/secrets-provider-for-k8s/pull/505)
+- Add ImagePullSecret to Helm deployment.
+[cyberark/secrets-provider-for-k8s#503](https://github.com/cyberark/secrets-provider-for-k8s/pull/503)
 
 ### [cyberark/secretless-broker v1.7.16](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.16) (2022-12-27)
 
