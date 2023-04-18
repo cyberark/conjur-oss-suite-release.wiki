@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-04-17
+## Generated 2023-04-18
 
 ## Table of Contents
 
@@ -21,7 +21,8 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur SDK
 
 - [cyberark/conjur-cli-go v8.0.5 (2023-03-24)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.5)
-- [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.5...HEAD)
+- [cyberark/conjur-cli-go v8.0.6 (2023-04-17)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.6)
+- [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.6...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.11.0...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
 
@@ -31,7 +32,8 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker v1.2.9 (2023-04-10)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.9)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.24.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.4.6 (2023-01-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6)
-- [cyberark/secrets-provider-for-k8s v1.5.0 (2023-02-13)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.0)
+- [cyberark/secrets-provider-for-k8s v1.5.0 (2023-04-12)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.0)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.5.0...HEAD)
 
 ### DevOps Tools
 
@@ -70,6 +72,14 @@ as part of the OSS Suite:
 - Reject OIDC login if configured port is in use
 [cyberark/conjur-cli-go#117](https://github.com/cyberark/conjur-cli-go/pull/117)
 
+### [cyberark/conjur-cli-go v8.0.6](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.6) (2023-04-17)
+
+#### Fixed
+- Improved error message when using self-signed certificates
+[cyberark/conjur-cli-go#119](https://github.com/cyberark/conjur-cli-go/pull/119)
+- Fix double prompt in Windows
+[cyberark/conjur-cli-go#120](https://github.com/cyberark/conjur-cli-go/pull/120)
+
 ### [cyberark/conjur-service-broker v1.2.9](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.9) (2023-04-10)
 
 #### Security
@@ -86,7 +96,7 @@ for CVE-2023-27630 (not vulnerable)
 - Updated replace statements in go.mod to remove vulnerable versions of golang.org/x/net
 [cyberark/secrets-provider-for-k8s#496](https://github.com/cyberark/secrets-provider-for-k8s/pull/496)
 
-### [cyberark/secrets-provider-for-k8s v1.5.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.0) (2023-02-13)
+### [cyberark/secrets-provider-for-k8s v1.5.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.0) (2023-04-12)
 
 #### Added
 - Convert cmd/secrets-provider to unit testable entrypoint package.
