@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-04-18
+## Generated 2023-04-19
 
 ## Table of Contents
 
@@ -22,7 +22,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur-cli-go v8.0.5 (2023-03-24)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.5)
 - [cyberark/conjur-cli-go v8.0.6 (2023-04-17)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.6)
-- [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.6...HEAD)
+- [cyberark/conjur-cli-go v8.0.7 (2023-04-18)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.7)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.11.0...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
 
@@ -79,6 +79,12 @@ as part of the OSS Suite:
 [cyberark/conjur-cli-go#119](https://github.com/cyberark/conjur-cli-go/pull/119)
 - Fix double prompt in Windows
 [cyberark/conjur-cli-go#120](https://github.com/cyberark/conjur-cli-go/pull/120)
+
+### [cyberark/conjur-cli-go v8.0.7](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.7) (2023-04-18)
+
+#### Fixed
+- Fixed not using hosts file on Windows
+[cyberark/conjur-cli-go#121](https://github.com/cyberark/conjur-cli-go/pull/121)
 
 ### [cyberark/conjur-service-broker v1.2.9](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.9) (2023-04-10)
 
