@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-04-19
+## Generated 2023-04-20
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.2...HEAD)
+- [cyberark/conjur v1.19.3 (2023-04-17)](https://github.com/cyberark/conjur/releases/tag/v1.19.3)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.3.0...HEAD)
 - [cyberark/conjur-oss-helm-chart v2.0.6 (2023-03-09)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.6)
 
@@ -23,6 +23,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-cli-go v8.0.5 (2023-03-24)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.5)
 - [cyberark/conjur-cli-go v8.0.6 (2023-04-17)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.6)
 - [cyberark/conjur-cli-go v8.0.7 (2023-04-18)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.7)
+- [cyberark/conjur-cli-go v8.0.8 (2023-04-19)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.8)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.11.0...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
 
@@ -44,7 +45,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.16 (2022-12-27)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.16)
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.16...HEAD)
+- [cyberark/secretless-broker v1.7.17 (2023-04-17)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.17)
 
 ### Summon
 
@@ -55,6 +56,49 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.19.3](https://github.com/cyberark/conjur/releases/tag/v1.19.3) (2023-04-17)
+
+#### Added
+- Conjur now logs when it detects that the Conjur configuration file
+(conjur.yml) or directory permissions prevent the Conjur server from
+successfully reading it. Conjur also now logs at the DEBUG level when it
+detects that either the directory or file do not exist.
+[cyberark/conjur#2715](https://github.com/cyberark/conjur/pull/2715)
+- Account admin roles now have a corresponding resource. This ensures that
+access controls work as expected for this role to access itself.
+[cyberark/conjur#2757](https://github.com/cyberark/conjur/pull/2757)
+
+#### Changed
+- Removes support for disabling the CONJUR_FEATURE_PKCE_SUPPORT_ENABLED flag.
+[cyberark/conjur#2713](https://github.com/cyberark/conjur/pull/2713)
+- Routes on the /roles/ API endpoints now correctly verify the existing of
+a Role and return 404 when it doesn't exist or the caller has insufficient
+privilege.
+[cyberark/conjur#2755](https://github.com/cyberark/conjur/pull/2755)
+
+#### Fixed
+- Fixed a thread-safety bug in secret retrieval when multiple threads attempt
+to decrypt a secret value with Slosilo/OpenSSL.
+[cyberark/slosilo#31](https://github.com/cyberark/slosilo/pull/31)
+[cyberark/conjur#2718](https://github.com/cyberark/conjur/pull/2718)
+- Incomplete HTTP proxy support in the Kubernetes Authenticator is fixed. This
+allows for an HTTP proxy between Conjur and the Kubernetes API.
+[cyberark/conjur#2766](https://github.com/cyberark/conjur/pull/2766)
+
+#### Security
+- Updated github-pages version in docs/Gemfile to allow upgrading activesupport
+to v7.0.4.2 to resolve CVE-2022-22796
+[cyberark/conjur#2729](https://github.com/cyberark/conjur/pull/2729)
+- Upgraded rack to v2.2.6.3 to resolve CVE-2023-27530
+[cyberark/conjur#2739](https://github.com/cyberark/conjur/pull/2739)
+- Upgraded rack to v2.2.6.4 to resolve CVE-2023-27539
+[cyberark/conjur#2750](https://github.com/cyberark/conjur/pull/2750)
+- Updated nokogiri to 1.14.3 for CVE-2023-29469 and CVE-2023-28484 and rails to
+6.1.7.3 for CVE-2023-28120 in Gemfile.lock, nokogiri to 1.1.4.3 for CVE-2023-29469
+and commonmarker to 0.23.9 for CVE-2023-24824 and CVE-2023-26485 in docs/Gemfile.lock
+(all Medium severity issues flagged by Dependabot)
+[cyberark/conjur#2776](https://github.com/cyberark/conjur/pull/2776)
 
 ### [cyberark/conjur-oss-helm-chart v2.0.6](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.6) (2023-03-09)
 
@@ -85,6 +129,14 @@ as part of the OSS Suite:
 #### Fixed
 - Fixed not using hosts file on Windows
 [cyberark/conjur-cli-go#121](https://github.com/cyberark/conjur-cli-go/pull/121)
+
+### [cyberark/conjur-cli-go v8.0.8](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.8) (2023-04-19)
+
+#### Fixed
+- Fixed piping input to conjur init confirmation prompts
+[cyberark/conjur-cli-go#127](https://github.com/cyberark/conjur-cli-go/pull/127)
+- Made command help text more consistent
+[cyberark/conjur-cli-go#123](https://github.com/cyberark/conjur-cli-go/pull/123)
 
 ### [cyberark/conjur-service-broker v1.2.9](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.9) (2023-04-10)
 
@@ -135,6 +187,18 @@ and CVE-2022-27664
 [cyberark/secretless-broker#1475](https://github.com/cyberark/secretless-broker/pull/1475)
 - Update go-mssqldb submodule to resolve CVE-2022-41717 and CVE-2022-41721
 [cyberark/secretless-broker#1483](https://github.com/cyberark/secretless-broker/pull/1483)
+
+### [cyberark/secretless-broker v1.7.17](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.17) (2023-04-17)
+
+#### Changed
+- Updated Go version to 1.19
+[cyberark/secretless-broker#1491](https://github.com/cyberark/secretless-broker/pull/1491)
+
+#### Security
+- Updated github.com/aws/aws-sdk-go to v1.44.0 to remove security issues
+[cyberark/secretless-broker#1490](https://github.com/cyberark/secretless-broker/pull/1490)
+- Updated golang.org/x/net to v0.7.0 to remove CVE-2022-41723
+[cyberark/secretless-broker#1488](https://github.com/cyberark/secretless-broker/pull/1488)
 
 ### [cyberark/summon-conjur v0.7.0](https://github.com/cyberark/summon-conjur/releases/tag/v0.7.0) (2023-03-10)
 
