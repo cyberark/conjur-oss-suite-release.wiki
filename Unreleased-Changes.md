@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-04-20
+## Generated 2023-04-21
 
 ## Table of Contents
 
@@ -31,7 +31,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.7...HEAD)
 - [cyberark/conjur-service-broker v1.2.9 (2023-04-10)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.9)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.24.0...HEAD)
+- [cyberark/conjur-authn-k8s-client v0.25.0 (2023-03-17)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.25.0)
 - [cyberark/secrets-provider-for-k8s v1.4.6 (2023-01-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6)
 - [cyberark/secrets-provider-for-k8s v1.5.0 (2023-04-12)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.0)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.5.0...HEAD)
@@ -147,6 +147,24 @@ and activesupport in Gemfile.lock and tests/integration/test-app/Gemfile.lock to
 - Update rack in Gemfile.lock and tests/integration/test-app/Gemfile.lock to 2.2.6.3
 for CVE-2023-27630 (not vulnerable)
 [cyberark/conjur-service-broker#320](https://github.com/cyberark/conjur-service-broker/pull/320)
+
+### [cyberark/conjur-authn-k8s-client v0.25.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.25.0) (2023-03-17)
+
+#### Changed
+- Upgrade ruby from 2.4 to 3.1 in bin/test-workflow/test_app_summon/Dockerfile
+[cyberark/conjur-authn-k8s-client#508](https://github.com/cyberark/conjur-authn-k8s-client/pull/508)
+- Upgrade base image in Dockerfiles to 1.19 and necessary dependencies
+[cyberark/conjur-authn-k8s-client#502](https://github.com/cyberark/conjur-authn-k8s-client/pull/502)
+- Add a wait for the master before provisioning the follower in the CI tests.
+[cyberark/conjur-authn-k8s-client#499](https://github.com/cyberark/conjur-authn-k8s-client/pull/499)
+- The version from the automated release should be used in the start up logs
+[cyberark/conjur-authn-k8s-client#503](https://github.com/cyberark/conjur-authn-k8s-client/pull/503)
+- Update the docs for service account secret
+[cyberark/conjur-authn-k8s-client#509](https://github.com/cyberark/conjur-authn-k8s-client/pull/509)
+
+#### Removed
+- Removed support for Conjur v4 and the CONJUR_VERSION env variable
+[cyberark/conjur-authn-k8s-client#505](https://github.com/cyberark/conjur-authn-k8s-client/pull/505)
 
 ### [cyberark/secrets-provider-for-k8s v1.4.6](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.4.6) (2023-01-26)
 
