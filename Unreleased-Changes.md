@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-06-08
+## Generated 2023-06-09
 
 ## Table of Contents
 
@@ -33,6 +33,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.9...HEAD)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.25.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.5.1 (2023-05-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.1)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.5.1...HEAD)
 
 ### DevOps Tools
 
