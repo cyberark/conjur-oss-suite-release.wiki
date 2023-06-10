@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-06-09
+## Generated 2023-06-10
 
 ## Table of Contents
 
@@ -23,7 +23,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.9...HEAD)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.1...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.11.0...HEAD)
-- [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.4...HEAD)
+- [cyberark/conjur-api-java v3.0.5 (2023-06-08)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.5)
 - [cyberark/conjur-api-python @HEAD](https://github.com/cyberark/conjur-api-python/compare/v0.1.0...HEAD)
 - [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
 
@@ -55,6 +55,22 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-api-java v3.0.5](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.5) (2023-06-08)
+
+#### Changed
+- Migrate JAX-RS to latest Jakarta version
+[cyberark/conjur-api-java#119](https://github.com/cyberark/conjur-api-java/issues/119)
+- Avoid calling login for host
+[cyberark/conjur-api-java#117](https://github.com/cyberark/conjur-api-java/pull/117)
+
+#### Fixed
+- Fix dependency information stripped from non-shaded jar
+[cyberark/conjur-api-java#119](https://github.com/cyberark/conjur-api-java/issues/119)
+
+#### Security
+- Update nginx to 1.24 in Dockerfile.nginx
+[cyberark/conjur-api-java#118](https://github.com/cyberark/conjur-api-java/issues/118)
 
 ### [cyberark/secrets-provider-for-k8s v1.5.1](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.1) (2023-05-26)
 
