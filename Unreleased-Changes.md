@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-06-14
+## Generated 2023-06-15
 
 ## Table of Contents
 
@@ -25,7 +25,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.11.0...HEAD)
 - [cyberark/conjur-api-java v3.0.5 (2023-06-08)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.5)
 - [cyberark/conjur-api-python @HEAD](https://github.com/cyberark/conjur-api-python/compare/v0.1.0...HEAD)
-- [cyberark/conjur-api-ruby @HEAD](https://github.com/cyberark/conjur-api-ruby/compare/v5.4.0...HEAD)
+- [cyberark/conjur-api-ruby v5.4.1 (2023-06-14)](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.4.1)
 
 ### Platform Integrations
 
@@ -71,6 +71,14 @@ as part of the OSS Suite:
 #### Security
 - Update nginx to 1.24 in Dockerfile.nginx
 [cyberark/conjur-api-java#118](https://github.com/cyberark/conjur-api-java/issues/118)
+
+### [cyberark/conjur-api-ruby v5.4.1](https://github.com/cyberark/conjur-api-ruby/releases/tag/v5.4.1) (2023-06-14)
+
+#### Added
+- Added authenticate wrapper to access unparsed response object (including headers).
+[cyberark/conjur-api-ruby#213](https://github.com/cyberark/conjur-api-ruby/pull/213)
+- Support Ruby v3.1 and v3.2.
+[cyberark/conjur-api-ruby#220](https://github.com/cyberark/conjur-api-ruby/pull/220)
 
 ### [cyberark/secrets-provider-for-k8s v1.5.1](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.1) (2023-05-26)
 
