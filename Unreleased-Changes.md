@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-06-15
+## Generated 2023-06-16
 
 ## Table of Contents
 
@@ -48,8 +48,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Summon
 
-- [cyberark/summon @HEAD](https://github.com/cyberark/summon/compare/v0.9.5...HEAD)
-- [cyberark/summon-conjur @HEAD](https://github.com/cyberark/summon-conjur/compare/v0.7.0...HEAD)
+- [cyberark/summon v0.9.6 (2023-06-14)](https://github.com/cyberark/summon/releases/tag/v0.9.6)
+- [cyberark/summon-conjur v0.7.1 (2023-06-14)](https://github.com/cyberark/summon-conjur/releases/tag/v0.7.1)
 
 ## Unreleased Changes
 
@@ -87,3 +87,19 @@ as part of the OSS Suite:
 and updated versions of gotelemetry.io/otel (to 1.16.0), github.com/stretchr/testify (to 1.8.3), and
 the k8s.io libraries (to 0.27.2)
 [cyberark/secrets-provider-for-k8s#526](https://github.com/cyberark/secrets-provider-for-k8s/pull/526)
+
+### [cyberark/summon v0.9.6](https://github.com/cyberark/summon/releases/tag/v0.9.6) (2023-06-14)
+
+#### Security
+- Upgrade golang.org/x/net to v0.10.0, golang.org/x/crypto to v0.9.0,
+golang.org/x/sys to v0.8.0, and Go to 1.20
+[cyberark/summon#247](https://github.com/cyberark/summon/pull/247)
+- Upgrade golang.org/x/net to v0.7.0 for CVE-2022-41721 and CVE-2022-41722 (not vulnerable)
+[cyberark/summon#245](https://github.com/cyberark/summon/pull/245)
+
+### [cyberark/summon-conjur v0.7.1](https://github.com/cyberark/summon-conjur/releases/tag/v0.7.1) (2023-06-14)
+
+#### Security
+- Update golang.org/x/sys to v0.8.0, gopkg.in/yaml.v3 to v3.0.1, and Go to 1.20
+in Dockerfile.text
+[cyberark/summon-conjur#112](https://github.com/cyberark/summon-conjur/pull/112)
