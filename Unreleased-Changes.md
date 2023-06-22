@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-06-20
+## Generated 2023-06-22
 
 ## Table of Contents
 
@@ -30,8 +30,8 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.7...HEAD)
-- [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.9...HEAD)
-- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.25.0...HEAD)
+- [cyberark/conjur-service-broker v1.2.10 (2023-06-21)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.10)
+- [cyberark/conjur-authn-k8s-client v0.25.1 (2023-06-12)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.25.1)
 - [cyberark/secrets-provider-for-k8s v1.5.1 (2023-05-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.1)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.5.1...HEAD)
 
@@ -40,7 +40,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/ansible-conjur-collection @HEAD](https://github.com/cyberark/ansible-conjur-collection/compare/v1.2.0...HEAD)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
-- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.6.5...HEAD)
+- [cyberark/terraform-provider-conjur v0.6.6 (2023-06-21)](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.6)
 
 ### Secretless Broker
 
@@ -80,6 +80,24 @@ as part of the OSS Suite:
 - Support Ruby v3.1 and v3.2.
 [cyberark/conjur-api-ruby#220](https://github.com/cyberark/conjur-api-ruby/pull/220)
 
+### [cyberark/conjur-service-broker v1.2.10](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.10) (2023-06-21)
+
+#### Security
+- Upgrade ruby to 3.2, Go image to 1.20-alpine, and golang.org/x/sys to v0.8.0
+[cyberark/conjur-service-broker#331](https://github.com/cyberark/conjur-service-broker/pull/331)
+- Update nokogiri to 1.14.3 to address [https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-pxvg-2qj5-37jq](https://github.com/sparklemotion/nokogiri/security/advisories/GHSA-pxvg-2qj5-37jq)
+[cyberark/conjur-service-broker#326](https://github.com/cyberark/conjur-service-broker/pull/326)
+
+### [cyberark/conjur-authn-k8s-client v0.25.1](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.25.1) (2023-06-12)
+
+#### Security
+- Upgrade Dockerfile base images to golang:1.20 and golang.org/x/sys dependency to 0.8.0
+[cyberark/conjur-authn-k8s-client#516](https://github.com/cyberark/conjur-authn-k8s-client/pull/516)
+- Update ruby fom 2.5 to 3.1 in bin/parse-changelog.sh
+[cyberark/conjur-authn-k8s-client#514](https://github.com/cyberark/conjur-authn-k8s-client/pull/514)
+- Upgrade container security settings
+[cyberark/conjur-authn-k8s-client#518](https://github.com/cyberark/conjur-authn-k8s-client/pull/518)
+
 ### [cyberark/secrets-provider-for-k8s v1.5.1](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.1) (2023-05-26)
 
 #### Security
@@ -87,6 +105,15 @@ as part of the OSS Suite:
 and updated versions of gotelemetry.io/otel (to 1.16.0), github.com/stretchr/testify (to 1.8.3), and
 the k8s.io libraries (to 0.27.2)
 [cyberark/secrets-provider-for-k8s#526](https://github.com/cyberark/secrets-provider-for-k8s/pull/526)
+
+### [cyberark/terraform-provider-conjur v0.6.6](https://github.com/cyberark/terraform-provider-conjur/releases/tag/v0.6.6) (2023-06-21)
+
+#### Security
+- Updated golang.org/x/sys to v0.8.0 and golang.org/x/text to v0.9.0
+[cyberark/terraform-provider-conjur#123](https://github.com/cyberark/terraform-provider-conjur/pull/123)
+- Updated golang.org/x/net to v0.7.0 for CVE-2022-41721 and CVE-2022-41723, and
+golang.org/x/text to v0.3.8 for CVE_2022-32149
+[cyberark/terraform-provider-conjur#117](https://github.com/cyberark/terraform-provider-conjur/pull/117)
 
 ### [cyberark/summon v0.9.6](https://github.com/cyberark/summon/releases/tag/v0.9.6) (2023-06-14)
 
