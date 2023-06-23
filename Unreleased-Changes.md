@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-06-22
+## Generated 2023-06-23
 
 ## Table of Contents
 
@@ -20,7 +20,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur SDK
 
-- [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.9...HEAD)
+- [cyberark/conjur-cli-go v8.0.10 (2023-06-29)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.10)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.1...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.11.0...HEAD)
 - [cyberark/conjur-api-java v3.0.5 (2023-06-08)](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.5)
@@ -29,7 +29,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
-- [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.7...HEAD)
+- [cyberark/cloudfoundry-conjur-buildpack v2.2.8 (2023-06-21)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.8)
 - [cyberark/conjur-service-broker v1.2.10 (2023-06-21)](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.10)
 - [cyberark/conjur-authn-k8s-client v0.25.1 (2023-06-12)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.25.1)
 - [cyberark/secrets-provider-for-k8s v1.5.1 (2023-05-26)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.5.1)
@@ -56,6 +56,19 @@ These are the component versions that have yet not been included in the Conjur O
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
 
+### [cyberark/conjur-cli-go v8.0.10](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.10) (2023-06-29)
+
+#### Fixed
+- Fixed missing example commands in help output
+[cyberark/conjur-cli-go#134](https://github.com/cyberark/conjur-cli-go/pull/134)
+
+#### Security
+- Upgrade golang.org/x/net to v0.10.0
+[cyberark/conjur-cli-go#139](https://github.com/cyberark/conjur-cli-go/pull/139)
+- Upgrade golang.org/x/net to v0.10.0, golang.org/x/crypto to v0.9.0,
+golang.org/x/sys to v0.8.0, golang.org/x/text to v0.9.0, and Go to 1.20
+[cyberark/conjur-cli-go#138](https://github.com/cyberark/conjur-cli-go/pull/138)
+
 ### [cyberark/conjur-api-java v3.0.5](https://github.com/cyberark/conjur-api-java/releases/tag/v3.0.5) (2023-06-08)
 
 #### Changed
@@ -79,6 +92,15 @@ as part of the OSS Suite:
 [cyberark/conjur-api-ruby#213](https://github.com/cyberark/conjur-api-ruby/pull/213)
 - Support Ruby v3.1 and v3.2.
 [cyberark/conjur-api-ruby#220](https://github.com/cyberark/conjur-api-ruby/pull/220)
+
+### [cyberark/cloudfoundry-conjur-buildpack v2.2.8](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.2.8) (2023-06-21)
+
+#### Security
+- Upgrade golang.org/x/net to v0.10.0, golang.org/x/text to v0.9.0, golang.org/x/sys to v0.8.0, rack to 3.0.1,
+spring-boot to 3.0.6, and java to 17
+[cyberark/cloudfoundry-conjur-buildpack#172](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/172)
+- Update ruby in ci/parse-changelog.sh from 2.5 to 3.1
+[cyberark/cloudfoundry-conjur-buildpack#170](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/170)
 
 ### [cyberark/conjur-service-broker v1.2.10](https://github.com/cyberark/conjur-service-broker/releases/tag/v1.2.10) (2023-06-21)
 
