@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-06-28
+## Generated 2023-06-29
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.3...HEAD)
+- [cyberark/conjur v1.19.5 (2023-06-29)](https://github.com/cyberark/conjur/releases/tag/v1.19.5)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.3.0...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.6...HEAD)
 
@@ -55,6 +55,22 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.19.5](https://github.com/cyberark/conjur/releases/tag/v1.19.5) (2023-06-29)
+
+#### Changed
+- OIDC tokens will now have a default ttl of 60 mins
+[cyberark/conjur#2800](https://github.com/cyberark/conjur/pull/2800)
+
+#### Fixed
+- AuthnJWT now supports claims that include hyphens and inline namespaces.
+[cyberark/conjur#2792](https://github.com/cyberark/conjur/pull/2792)
+- Authn-IAM now uses the host in the signed headers to determine which STS endpoint
+(global or regional) to use for validation.
+
+#### Security
+- Update bundler to 2.2.33 to remove CVE-2021-43809
+[cyberark/conjur#2804](https://github.com/cyberark/conjur/pull/2804/files)
 
 ### [cyberark/conjur-cli-go v8.0.10](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.10) (2023-06-29)
 
