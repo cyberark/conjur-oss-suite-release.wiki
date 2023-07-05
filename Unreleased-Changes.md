@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-07-04
+## Generated 2023-07-05
 
 ## Table of Contents
 
@@ -14,6 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.5...HEAD)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.3.0...HEAD)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.6...HEAD)
 
