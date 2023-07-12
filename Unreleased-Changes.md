@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-07-11
+## Generated 2023-07-12
 
 ## Table of Contents
 
@@ -15,7 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.5...HEAD)
-- [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.3.0...HEAD)
+- [cyberark/conjur-openapi-spec v5.3.1 (2023-07-11)](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.3.1)
 - [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.6...HEAD)
 
 ### Conjur SDK
@@ -45,3 +45,11 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur-openapi-spec v5.3.1](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.3.1) (2023-07-11)
+
+#### Removed
+- Removed possible 403 response code from Roles API endpoints. As of Conjur
+v1.19.3, requests to the Roles API return 404 when the caller has insufficient
+privilege - see [cyberark/conjur#2755](https://github.com/cyberark/conjur/pull/2755).
+[cyberark/conjur-openapi-spec#225](https://github.com/cyberark/conjur-openapi-spec/pull/225)
