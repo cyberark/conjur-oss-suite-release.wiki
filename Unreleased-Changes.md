@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-07-12
+## Generated 2023-07-13
 
 ## Table of Contents
 
@@ -26,6 +26,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
+- [cyberark/conjur-authn-k8s-client v0.25.2 (2023-06-26)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.25.2)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.5.1...HEAD)
 
 ### DevOps Tools
@@ -53,3 +54,9 @@ as part of the OSS Suite:
 v1.19.3, requests to the Roles API return 404 when the caller has insufficient
 privilege - see [cyberark/conjur#2755](https://github.com/cyberark/conjur/pull/2755).
 [cyberark/conjur-openapi-spec#225](https://github.com/cyberark/conjur-openapi-spec/pull/225)
+
+### [cyberark/conjur-authn-k8s-client v0.25.2](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.25.2) (2023-06-26)
+
+#### Fixed
+- Update RH base image to ubi9/ubi to match the libc version of the authenticator-client-builder image.
+[cyberark/conjur-authn-k8s-client#520](https://github.com/cyberark/conjur-authn-k8s-client/pull/520)
