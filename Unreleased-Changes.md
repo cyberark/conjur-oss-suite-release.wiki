@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-07-20
+## Generated 2023-07-21
 
 ## Table of Contents
 
@@ -27,7 +27,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-authn-k8s-client v0.26.0 (2023-07-18)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.26.0)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.5.1...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.6.0 (2023-07-19)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.6.0)
 
 ### DevOps Tools
 
@@ -65,3 +65,16 @@ The existing DEBUG environment variable and conjur.org/debug-logging annotation 
 #### Fixed
 - Update RH base image to ubi9/ubi to match the libc version of the authenticator-client-builder image.
 [cyberark/conjur-authn-k8s-client#520](https://github.com/cyberark/conjur-authn-k8s-client/pull/520)
+
+### [cyberark/secrets-provider-for-k8s v1.6.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.6.0) (2023-07-19)
+
+#### Added
+- Log level is now configurable using the LOG_LEVEL environment variable or conjur.org/log-level annotation.
+The existing DEBUG environment variable and conjur.org/debug-logging annotation is deprecated and will be removed in a future update.
+[cyberark/secrets-provider-for-k8s#534](https://github.com/cyberark/secrets-provider-for-k8s/pull/534)
+
+#### Security
+- Upgrade google/cloud-sdk to v437.0.0-slim
+[cyberark/secrets-provider-for-k8s#533](https://github.com/cyberark/secrets-provider-for-k8s/pull/533)
+- Upgrade google/cloud-sdk to v435.0.1 and google.golang.org/protobuf to v1.29.1
+[cyberark/secrets-provider-for-k8s#531](https://github.com/cyberark/secrets-provider-for-k8s/pull/531)
