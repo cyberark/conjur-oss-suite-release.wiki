@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-07-27
+## Generated 2023-07-28
 
 ## Table of Contents
 
@@ -20,6 +20,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur SDK
 
+- [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.10...HEAD)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.1...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.11.0...HEAD)
 - [cyberark/conjur-api-python @HEAD](https://github.com/cyberark/conjur-api-python/compare/v0.1.0...HEAD)
@@ -28,6 +29,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur-authn-k8s-client v0.26.0 (2023-07-18)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.26.0)
 - [cyberark/secrets-provider-for-k8s v1.6.0 (2023-07-19)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.6.0)
+- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.6.0...HEAD)
 
 ### DevOps Tools
 
