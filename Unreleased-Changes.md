@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-07-31
+## Generated 2023-08-01
 
 ## Table of Contents
 
@@ -28,6 +28,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Platform Integrations
 
 - [cyberark/conjur-authn-k8s-client v0.26.0 (2023-07-18)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.26.0)
+- [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.26.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.6.0 (2023-07-19)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.6.0)
 - [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.6.0...HEAD)
 
@@ -67,6 +68,10 @@ The existing DEBUG environment variable and conjur.org/debug-logging annotation 
 #### Fixed
 - Update RH base image to ubi9/ubi to match the libc version of the authenticator-client-builder image.
 [cyberark/conjur-authn-k8s-client#520](https://github.com/cyberark/conjur-authn-k8s-client/pull/520)
+
+#### Security
+- Update YAML files to include extra security layers to reduce Snyk vulnerabilities
+[cyberark/conjur-authn-k8s-client#523](https://github.com/cyberark/conjur-authn-k8s-client/pull/523)
 
 ### [cyberark/secrets-provider-for-k8s v1.6.0](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.6.0) (2023-07-19)
 
