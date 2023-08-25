@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-08-24
+## Generated 2023-08-25
 
 ## Table of Contents
 
@@ -36,7 +36,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/ansible-conjur-collection @HEAD](https://github.com/cyberark/ansible-conjur-collection/compare/v1.2.0...HEAD)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
-- [cyberark/conjur-puppet @HEAD](https://github.com/cyberark/conjur-puppet/compare/v3.1.0...HEAD)
+- [cyberark/conjur-puppet v3.1.1 (2023-08-23)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.1)
 
 ### Secretless Broker
 
@@ -85,3 +85,13 @@ The existing DEBUG environment variable and conjur.org/debug-logging annotation 
 [cyberark/secrets-provider-for-k8s#533](https://github.com/cyberark/secrets-provider-for-k8s/pull/533)
 - Upgrade google/cloud-sdk to v435.0.1 and google.golang.org/protobuf to v1.29.1
 [cyberark/secrets-provider-for-k8s#531](https://github.com/cyberark/secrets-provider-for-k8s/pull/531)
+
+### [cyberark/conjur-puppet v3.1.1](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.1) (2023-08-23)
+
+#### Security
+- Upgrade Ruby base image version to 3.3-rc-slim
+[cyberark/conjur-puppet#259](https://github.com/cyberark/conjur-puppet/pull/259)
+- Upgrade PDK and Ruby base image version to 3.2.2
+[cyberark/conjur-puppet#256](https://github.com/cyberark/conjur-puppet/pull/256)
+- Upgrade PDK and Ruby base image version
+[cyberark/conjur-puppet#253](https://github.com/cyberark/conjur-puppet/pull/253)
