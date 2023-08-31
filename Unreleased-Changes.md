@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-08-30
+## Generated 2023-08-31
 
 ## Table of Contents
 
@@ -16,7 +16,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 - [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.5...HEAD)
 - [cyberark/conjur-openapi-spec v5.3.1 (2023-07-11)](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.3.1)
-- [cyberark/conjur-oss-helm-chart @HEAD](https://github.com/cyberark/conjur-oss-helm-chart/compare/v2.0.6...HEAD)
+- [cyberark/conjur-oss-helm-chart v2.0.7 (2023-08-30)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.7)
 
 ### Conjur SDK
 
@@ -57,6 +57,12 @@ as part of the OSS Suite:
 v1.19.3, requests to the Roles API return 404 when the caller has insufficient
 privilege - see [cyberark/conjur#2755](https://github.com/cyberark/conjur/pull/2755).
 [cyberark/conjur-openapi-spec#225](https://github.com/cyberark/conjur-openapi-spec/pull/225)
+
+### [cyberark/conjur-oss-helm-chart v2.0.7](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.7) (2023-08-30)
+
+#### Changed
+- The default Postgres server version is incremented to 15.4 from 10.16.
+[cyberark/conjur-oss-helm-chart#185](https://github.com/cyberark/conjur-oss-helm-chart/pull/185)
 
 ### [cyberark/conjur-authn-k8s-client v0.26.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.26.0) (2023-07-18)
 
