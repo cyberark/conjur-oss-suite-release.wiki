@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-09-20
+## Generated 2023-09-21
 
 ## Table of Contents
 
@@ -39,7 +39,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### DevOps Tools
 
-- [cyberark/ansible-conjur-collection @HEAD](https://github.com/cyberark/ansible-conjur-collection/compare/v1.2.0...HEAD)
+- [cyberark/ansible-conjur-collection v1.2.1 (2023-09-20)](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.1)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet v3.1.1 (2023-08-23)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.1)
 
@@ -96,6 +96,22 @@ The existing DEBUG environment variable and conjur.org/debug-logging annotation 
 [cyberark/secrets-provider-for-k8s#533](https://github.com/cyberark/secrets-provider-for-k8s/pull/533)
 - Upgrade google/cloud-sdk to v435.0.1 and google.golang.org/protobuf to v1.29.1
 [cyberark/secrets-provider-for-k8s#531](https://github.com/cyberark/secrets-provider-for-k8s/pull/531)
+
+### [cyberark/ansible-conjur-collection v1.2.1](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.1) (2023-09-20)
+
+#### Added
+- Tests against Ansible versions 6, 7 and 8.
+[cyberark/ansible-conjur-collection#195](https://github.com/cyberark/ansible-conjur-collection/pull/195)
+
+#### Fixed
+- Restore custom error messages for missing required variables.
+[cyberark/ansible-conjur-collection#197](https://github.com/cyberark/ansible-conjur-collection/pull/197)
+
+#### Security
+- Upgrade dev/test nginx base images to 1.24.0, ubuntu base image to 22.04.
+[cyberark/ansible-conjur-collection#189](https://github.com/cyberark/ansible-conjur-collection/pull/189)
+- Clean up unused Python imports.
+[cyberark/ansible-conjur-collection#194](https://github.com/cyberark/ansible-conjur-collection/pull/194)
 
 ### [cyberark/conjur-puppet v3.1.1](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.1) (2023-08-23)
 
