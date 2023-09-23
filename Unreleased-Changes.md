@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-09-22
+## Generated 2023-09-23
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur Server
 
-- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.19.5...HEAD)
+- [cyberark/conjur v1.20.0 (2023-09-21)](https://github.com/cyberark/conjur/releases/tag/v1.20.0)
 - [cyberark/conjur-openapi-spec v5.3.1 (2023-07-11)](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.3.1)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.3.1...HEAD)
 - [cyberark/conjur-oss-helm-chart v2.0.7 (2023-08-30)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.7)
@@ -45,7 +45,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Secretless Broker
 
-- [cyberark/secretless-broker @HEAD](https://github.com/cyberark/secretless-broker/compare/v1.7.17...HEAD)
+- [cyberark/secretless-broker v1.7.18 (2023-08-22)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.18)
 
 ### Summon
 
@@ -54,6 +54,54 @@ These are the component versions that have yet not been included in the Conjur O
 
 The following are changes that have been released in components but not yet released
 as part of the OSS Suite:
+
+### [cyberark/conjur v1.20.0](https://github.com/cyberark/conjur/releases/tag/v1.20.0) (2023-09-21)
+
+#### Added
+- Support an optionalca-cert variable for providing custom certs/chains to verify
+OIDC providers or proxies when using the OIDC authenticator
+[cyberark/conjur#2933](https://github.com/cyberark/conjur/pull/2933)
+- New flag to conjurctl server command called --no-migrate which allows for skipping
+the database migration step when starting the server.
+[cyberark/conjur#2895](https://github.com/cyberark/conjur/pull/2895)
+- Telemetry support
+[cyberark/conjur#2854](https://github.com/cyberark/conjur/pull/2854)
+- Introduces support for Policy Factory, which enables resource creation
+through a new factories API.
+[cyberark/conjur#2855](https://github.com/cyberark/conjur/pull/2855/files)
+- Use base images with newer Ubuntu and UBI.
+Display FIPS Mode status in the UI (requires temporary fix for OpenSSL gem).
+[cyberark/conjur#2874](https://github.com/cyberark/conjur/pull/2874)
+
+#### Changed
+- The database thread pool max connection size is now based on the number of
+web worker threads per process, rather than an arbitrary fixed number. This
+mitigates the possibility of a web worker becoming starved while waiting for
+a connection to become available.
+[cyberark/conjur#2875](https://github.com/cyberark/conjur/pull/2875)
+- Changed base-image tagging strategy
+[cyberark/conjur#2926](https://github.com/cyberark/conjur/pull/2926)
+
+#### Fixed
+- Allow Factories with optional variables to save without error
+[cyberark/conjur#2956](https://github.com/cyberark/conjur/pull/2956)
+- OIDC authenticators support https_proxy and HTTPS_PROXY environment variables
+[cyberark/conjur#2902](https://github.com/cyberark/conjur/pull/2902)
+- Support plural syntax for revoke and deny
+[cyberark/conjur#2901](https://github.com/cyberark/conjur/pull/2901)
+- Support Authn-IAM regional requests when host value is missing from signed headers.
+[cyberark/conjur#2827](https://github.com/cyberark/conjur/pull/2827)
+
+#### Security
+- Support plural syntax for revoke and deny
+[cyberark/conjur#2901](https://github.com/cyberark/conjur/pull/2901)
+- Previously, attempting to add and remove a privilege in the same policy load
+resulted in only the positive privilege (grant, permit) taking effect. Now we
+fail safe and the negative privilege statement (revoke, deny) is the final
+outcome
+[cyberark/conjur#2907](https://github.com/cyberark/conjur/pull/2907)
+- Update puma to 6.3.1 to address CVE-2023-40175.
+[cyberark/conjur#2925](https://github.com/cyberark/conjur/pull/2925)
 
 ### [cyberark/conjur-openapi-spec v5.3.1](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.3.1) (2023-07-11)
 
@@ -122,3 +170,16 @@ The existing DEBUG environment variable and conjur.org/debug-logging annotation 
 [cyberark/conjur-puppet#256](https://github.com/cyberark/conjur-puppet/pull/256)
 - Upgrade PDK and Ruby base image version
 [cyberark/conjur-puppet#253](https://github.com/cyberark/conjur-puppet/pull/253)
+
+### [cyberark/secretless-broker v1.7.18](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.18) (2023-08-22)
+
+#### Added
+- Added support for SCRAM-SHA-256 to postgres connector (CONJSE-1801)
+
+#### Changed
+- Update CRD test script.
+[cyberark/secretless-broker#1499](https://github.com/cyberark/secretless-broker/pull/1499)
+
+#### Security
+- Updated jquery to v3.7.1
+- Updated github.com/docker/docker to v24.0.5 (CONJSE-1798)
