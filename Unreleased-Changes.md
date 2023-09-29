@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-09-28
+## Generated 2023-09-29
 
 ## Table of Contents
 
@@ -40,6 +40,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### DevOps Tools
 
 - [cyberark/ansible-conjur-collection v1.2.1 (2023-09-20)](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.1)
+- [cyberark/ansible-conjur-collection v1.2.2 (2023-09-28)](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.2)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet v3.1.1 (2023-08-23)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.1)
 
@@ -160,6 +161,14 @@ The existing DEBUG environment variable and conjur.org/debug-logging annotation 
 [cyberark/ansible-conjur-collection#189](https://github.com/cyberark/ansible-conjur-collection/pull/189)
 - Clean up unused Python imports.
 [cyberark/ansible-conjur-collection#194](https://github.com/cyberark/ansible-conjur-collection/pull/194)
+
+### [cyberark/ansible-conjur-collection v1.2.2](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.2) (2023-09-28)
+
+#### Changed
+- Bump required Ansible version to >= 2.13
+[cyberark/ansible-conjur-collection#198](https://github.com/cyberark/ansible-conjur-collection/pull/198)
+- Ignore dev folder when building the collection
+[cyberark/ansible-conjur-collection#198](https://github.com/cyberark/ansible-conjur-collection/pull/198)
 
 ### [cyberark/conjur-puppet v3.1.1](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.1) (2023-08-23)
 
