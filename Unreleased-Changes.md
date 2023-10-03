@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-10-02
+## Generated 2023-10-03
 
 ## Table of Contents
 
@@ -15,6 +15,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Conjur Server
 
 - [cyberark/conjur v1.20.0 (2023-09-21)](https://github.com/cyberark/conjur/releases/tag/v1.20.0)
+- [cyberark/conjur @HEAD](https://github.com/cyberark/conjur/compare/v1.20.0...HEAD)
 - [cyberark/conjur-openapi-spec v5.3.1 (2023-07-11)](https://github.com/cyberark/conjur-openapi-spec/releases/tag/v5.3.1)
 - [cyberark/conjur-openapi-spec @HEAD](https://github.com/cyberark/conjur-openapi-spec/compare/v5.3.1...HEAD)
 - [cyberark/conjur-oss-helm-chart v2.0.7 (2023-08-30)](https://github.com/cyberark/conjur-oss-helm-chart/releases/tag/v2.0.7)
@@ -94,6 +95,9 @@ a connection to become available.
 [cyberark/conjur#2827](https://github.com/cyberark/conjur/pull/2827)
 
 #### Security
+- Upgrade google/cloud-sdk in ci/test_suites/authenticators_k8s/dev/Dockerfile/test
+to use latest version (448.0.0)
+[cyberark/conjur#2972](https://github.com/cyberark/conjur/pull/2972)
 - Support plural syntax for revoke and deny
 [cyberark/conjur#2901](https://github.com/cyberark/conjur/pull/2901)
 - Previously, attempting to add and remove a privilege in the same policy load
