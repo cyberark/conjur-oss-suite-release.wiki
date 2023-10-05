@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-10-04
+## Generated 2023-10-05
 
 ## Table of Contents
 
@@ -48,6 +48,7 @@ These are the component versions that have yet not been included in the Conjur O
 ### Secretless Broker
 
 - [cyberark/secretless-broker v1.7.18 (2023-08-22)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.18)
+- [cyberark/secretless-broker v1.7.19 (2023-11-02)](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.19)
 
 ### Summon
 
@@ -194,5 +195,9 @@ The existing DEBUG environment variable and conjur.org/debug-logging annotation 
 [cyberark/secretless-broker#1499](https://github.com/cyberark/secretless-broker/pull/1499)
 
 #### Security
-- Updated jquery to v3.7.1
 - Updated github.com/docker/docker to v24.0.5 (CONJSE-1798)
+
+### [cyberark/secretless-broker v1.7.19](https://github.com/cyberark/secretless-broker/releases/tag/v1.7.19) (2023-11-02)
+
+#### Added
+- Add support for caching_sha256_password to mysql connector (CONJSE-1801)
