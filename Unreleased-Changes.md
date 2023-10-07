@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-10-06
+## Generated 2023-10-07
 
 ## Table of Contents
 
@@ -44,6 +44,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/ansible-conjur-collection v1.2.2 (2023-09-28)](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.2)
 - [cyberark/ansible-conjur-host-identity @HEAD](https://github.com/cyberark/ansible-conjur-host-identity/compare/v0.3.2...HEAD)
 - [cyberark/conjur-puppet v3.1.1 (2023-08-23)](https://github.com/cyberark/conjur-puppet/releases/tag/v3.1.1)
+- [cyberark/terraform-provider-conjur @HEAD](https://github.com/cyberark/terraform-provider-conjur/compare/v0.6.6...HEAD)
 
 ### Secretless Broker
 
