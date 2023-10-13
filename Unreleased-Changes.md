@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-10-12
+## Generated 2023-10-13
 
 ## Table of Contents
 
@@ -76,6 +76,8 @@ through a new factories API.
 - Use base images with newer Ubuntu and UBI.
 Display FIPS Mode status in the UI (requires temporary fix for OpenSSL gem).
 [cyberark/conjur#2874](https://github.com/cyberark/conjur/pull/2874)
+- Support for the no_proxy & NO_PROXY environment variables for the k8s authenticator.
+[CNJR-2759](https://ca-il-jira.il.cyber-ark.com:8443/browse/CNJR-2759)
 
 #### Changed
 - The database thread pool max connection size is now based on the number of
