@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-10-13
+## Generated 2023-10-14
 
 ## Table of Contents
 
@@ -76,8 +76,6 @@ through a new factories API.
 - Use base images with newer Ubuntu and UBI.
 Display FIPS Mode status in the UI (requires temporary fix for OpenSSL gem).
 [cyberark/conjur#2874](https://github.com/cyberark/conjur/pull/2874)
-- Support for the no_proxy & NO_PROXY environment variables for the k8s authenticator.
-[CNJR-2759](https://ca-il-jira.il.cyber-ark.com:8443/browse/CNJR-2759)
 
 #### Changed
 - The database thread pool max connection size is now based on the number of
@@ -99,9 +97,6 @@ a connection to become available.
 [cyberark/conjur#2827](https://github.com/cyberark/conjur/pull/2827)
 
 #### Security
-- Upgrade google/cloud-sdk in ci/test_suites/authenticators_k8s/dev/Dockerfile/test
-to use latest version (448.0.0)
-[cyberark/conjur#2972](https://github.com/cyberark/conjur/pull/2972)
 - Support plural syntax for revoke and deny
 [cyberark/conjur#2901](https://github.com/cyberark/conjur/pull/2901)
 - Previously, attempting to add and remove a privilege in the same policy load
