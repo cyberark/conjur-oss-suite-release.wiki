@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-10-17
+## Generated 2023-10-18
 
 ## Table of Contents
 
@@ -22,7 +22,8 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Conjur SDK
 
-- [cyberark/conjur-cli-go @HEAD](https://github.com/cyberark/conjur-cli-go/compare/v8.0.10...HEAD)
+- [cyberark/conjur-cli-go v8.0.11 (2023-08-25)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.11)
+- [cyberark/conjur-cli-go v8.0.12 (2023-10-17)](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.12)
 - [cyberark/conjur-api-dotnet @HEAD](https://github.com/cyberark/conjur-api-dotnet/compare/v2.1.1...HEAD)
 - [cyberark/conjur-api-go @HEAD](https://github.com/cyberark/conjur-api-go/compare/v0.11.0...HEAD)
 - [cyberark/conjur-api-java @HEAD](https://github.com/cyberark/conjur-api-java/compare/v3.0.5...HEAD)
@@ -31,7 +32,7 @@ These are the component versions that have yet not been included in the Conjur O
 
 ### Platform Integrations
 
-- [cyberark/cloudfoundry-conjur-buildpack @HEAD](https://github.com/cyberark/cloudfoundry-conjur-buildpack/compare/v2.2.8...HEAD)
+- [cyberark/cloudfoundry-conjur-buildpack v2.3.0 (2023-10-06)](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.3.0)
 - [cyberark/conjur-service-broker @HEAD](https://github.com/cyberark/conjur-service-broker/compare/v1.2.10...HEAD)
 - [cyberark/conjur-authn-k8s-client v0.26.0 (2023-07-18)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.26.0)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.26.0...HEAD)
@@ -121,6 +122,32 @@ privilege - see [cyberark/conjur#2755](https://github.com/cyberark/conjur/pull/2
 #### Changed
 - The default Postgres server version is incremented to 15.4 from 10.16.
 [cyberark/conjur-oss-helm-chart#185](https://github.com/cyberark/conjur-oss-helm-chart/pull/185)
+
+### [cyberark/conjur-cli-go v8.0.11](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.11) (2023-08-25)
+
+#### Fixed
+- Handle trailing slash on appliance URL
+[cyberark/conjur-cli-go#142](https://github.com/cyberark/conjur-cli-go/pull/142)
+- Allow API key rotation for logged-in host
+[cyberark/conjur-cli-go#143](https://github.com/cyberark/conjur-cli-go/pull/143)
+- Make amd64 binary FIPS compliant on FIPS-enabled systems
+[cyberark/conjur-cli-go#145](https://github.com/cyberark/conjur-cli-go/pull/145)
+
+### [cyberark/conjur-cli-go v8.0.12](https://github.com/cyberark/conjur-cli-go/releases/tag/v8.0.12) (2023-10-17)
+
+#### Fixed
+- Update busybox container image to 1.36.1
+[cyberark/conjur-cli-go#147](https://github.com/cyberark/conjur-cli-go/pull/147)
+
+### [cyberark/cloudfoundry-conjur-buildpack v2.3.0](https://github.com/cyberark/cloudfoundry-conjur-buildpack/releases/tag/v2.3.0) (2023-10-06)
+
+#### Added
+- Support for TAS 4.0 and 5.0, and associated cflinuxfs4 stack.
+[cyberark/cloudfoundry-conjur-buildpack#178](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/178)
+
+#### Changed
+- Project Go version bumped to 1.20, and support for deprecated Go version 1.17 removed.
+[cyberark/cloudfoundry-conjur-buildpack#178](https://github.com/cyberark/cloudfoundry-conjur-buildpack/pull/178)
 
 ### [cyberark/conjur-authn-k8s-client v0.26.0](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.26.0) (2023-07-18)
 
