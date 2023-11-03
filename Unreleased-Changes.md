@@ -1,7 +1,7 @@
 # Unreleased Changes
 This file documents all changes that have not been released yet
 
-## Generated 2023-11-02
+## Generated 2023-11-03
 
 ## Table of Contents
 
@@ -37,7 +37,7 @@ These are the component versions that have yet not been included in the Conjur O
 - [cyberark/conjur-authn-k8s-client v0.26.0 (2023-07-18)](https://github.com/cyberark/conjur-authn-k8s-client/releases/tag/v0.26.0)
 - [cyberark/conjur-authn-k8s-client @HEAD](https://github.com/cyberark/conjur-authn-k8s-client/compare/v0.26.0...HEAD)
 - [cyberark/secrets-provider-for-k8s v1.6.0 (2023-07-19)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.6.0)
-- [cyberark/secrets-provider-for-k8s @HEAD](https://github.com/cyberark/secrets-provider-for-k8s/compare/v1.6.0...HEAD)
+- [cyberark/secrets-provider-for-k8s v1.6.1 (2023-07-27)](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.6.1)
 
 ### DevOps Tools
 
@@ -176,6 +176,12 @@ The existing DEBUG environment variable and conjur.org/debug-logging annotation 
 [cyberark/secrets-provider-for-k8s#533](https://github.com/cyberark/secrets-provider-for-k8s/pull/533)
 - Upgrade google/cloud-sdk to v435.0.1 and google.golang.org/protobuf to v1.29.1
 [cyberark/secrets-provider-for-k8s#531](https://github.com/cyberark/secrets-provider-for-k8s/pull/531)
+
+### [cyberark/secrets-provider-for-k8s v1.6.1](https://github.com/cyberark/secrets-provider-for-k8s/releases/tag/v1.6.1) (2023-07-27)
+
+#### Security
+- Updated go to 1.20, alpine to latest, and redhat UBI to ubi9 in main Dockerfile
+[cyberark/secrets-provider-for-k8s#541](https://github.com/cyberark/secrets-provider-for-k8s/pull/541)
 
 ### [cyberark/ansible-conjur-collection v1.2.1](https://github.com/cyberark/ansible-conjur-collection/releases/tag/v1.2.1) (2023-09-20)
 
